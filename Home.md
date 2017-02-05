@@ -1,0 +1,3 @@
+Welcome to the YuGiOh-PoC-ModTools wiki!
+
+More comming soon here...
