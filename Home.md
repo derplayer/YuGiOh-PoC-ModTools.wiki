@@ -1,5 +1,5 @@
-Welcome to the YuGiOh-PoC-ModTools wiki!
+## Welcome to the YuGiOh-PoC-ModTools wiki!
 
 Dirty copy and paste from my notes
 
-Formattingis very ugly so sorry
+Formatting is very ugly so sorry
