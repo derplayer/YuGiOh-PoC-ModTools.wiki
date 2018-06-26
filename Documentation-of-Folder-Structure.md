@@ -9,3 +9,8 @@
 * list - Collected Cards List
 * mini - Minature Cards used in Battle/Deck Constructor/Deck View
 * title - Title Screen Graphics & Positions
+
+Notes
+
+* data.dat/Voice/joey/[language]
+one is enough and will be used as a fallback when other one is not there but selected over region.dat
