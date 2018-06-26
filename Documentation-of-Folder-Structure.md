@@ -1,4 +1,4 @@
-################### Documentation of Folder Structure in data.dat/J ###################
+### Documentation of Folder Structure in data.dat/J ###
 
 * bust_up - Animation Engine Graphics (Joey)
 * card - 1:1 Big Resolution Card Pictures (For Description Picture)
