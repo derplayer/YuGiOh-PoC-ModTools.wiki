@@ -3,10 +3,10 @@
 **DDraw Init Resolution Patch**
 
 (Render RES Y)
-00011361/00011362 --> 58 02 (600) --> Our Y Resolution || D0 02 (720) or 00 03 (768)
+00011361/00011362 --> 58 02 (600) --> D0 02 (720) or 00 03 (768)
 
 (Render RES X)
-00011369/0001136A --> 20 03 (800) --> Our X Resolution || 00 05 (1280)
+00011369/0001136A --> 20 03 (800) --> 00 05 (1280)
 
 //Masterpatch for Resolution (Beta)	
 From:
