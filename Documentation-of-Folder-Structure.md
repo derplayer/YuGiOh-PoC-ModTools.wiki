@@ -1,10 +1,10 @@
-################### Documentation of Folder Structure ###################
+################### Documentation of Folder Structure in data.dat/J ###################
 
 * bust_up - Animation Engine Graphics (Joey)
 * card - 1:1 Big Resolution Card Pictures (For Description Picture)
 * deck_c - Deck Managment Files, Replay Windows, & Other! (reused?)
 * duel - The Duel Engine
-* janken - Schere Stein Papier Engine
+* janken - scissors stone paper minigame
 * lan_duel - Lan Mode Graphics
 * list - Collected Cards List
 * mini - Minature Cards used in Battle/Deck Constructor/Deck View
