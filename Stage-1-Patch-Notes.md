@@ -1,6 +1,7 @@
 ################### Patch List ###################
 
 **DDraw Init Resolution Patch**
+
 (Render RES Y)
 00011361/00011362 --> 58 02 (600) --> Our Y Resolution || D0 02 (720) or 00 03 (768)
 
