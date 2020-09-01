@@ -12,5 +12,3 @@
   NOTES:
     - Assuming 4 Channel Image Format (RGBA)
     - Some kind of compression
-    - If you find some decompressed .yga let me know
-      breddy much needed for reverse cause i dont know much compression algos
