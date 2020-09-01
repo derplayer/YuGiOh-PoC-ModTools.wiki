@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="24">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>38</ID>
+      <Description>"Field"</Description>
+      <Options moManualExpandCollapse="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>39</ID>
+          <Description>"Player Magic 1 X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB510</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>40</ID>
+          <Description>"Player Magic 1 Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB514</Address>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>37</ID>
+      <Description>"Deck Editor"</Description>
+      <Options moManualExpandCollapse="1" moAllowManualCollapseAndExpand="1"/>
+      <LastState Value="" RealAddress="00000000"/>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>0</ID>
+          <Description>"Deck X Start"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB660</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>1</ID>
+          <Description>"Deck Y Start"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB664</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>2</ID>
+          <Description>"Deck X End"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB668</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>3</ID>
+          <Description>"Deck Y End"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB66C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>4</ID>
+          <Description>"Side X Start"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB670</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>5</ID>
+          <Description>"Side Y Start"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB674</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>6</ID>
+          <Description>"Side X End"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB678</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>7</ID>
+          <Description>"Side Y End"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB67C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>8</ID>
+          <Description>"Fusion X Start"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB680</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>9</ID>
+          <Description>"Fusion Y Start"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB684</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>10</ID>
+          <Description>"Fusion X End"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB688</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>11</ID>
+          <Description>"Fusion Y End"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB68C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>12</ID>
+          <Description>"Card List X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB690</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>13</ID>
+          <Description>"Card List Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB694</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>14</ID>
+          <Description>"Card List Text X Offset"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB698</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>15</ID>
+          <Description>"Card List Text Y Offset"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB69C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>16</ID>
+          <Description>"Big Blue Button X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6A0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>17</ID>
+          <Description>"Big Blue Button Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6A4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>18</ID>
+          <Description>"Yellow Button X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6A8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>19</ID>
+          <Description>"Yellow Button Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6AC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>20</ID>
+          <Description>"Orange Button X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6B0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>21</ID>
+          <Description>"Orange Button Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6B4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>22</ID>
+          <Description>"Purple Button X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6B8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>23</ID>
+          <Description>"Purple Button Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6BC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>24</ID>
+          <Description>"Green Button X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6C0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>25</ID>
+          <Description>"Green Button Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6C4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>26</ID>
+          <Description>"Red Button X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6C8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>27</ID>
+          <Description>"Red Button Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6CC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>28</ID>
+          <Description>"Blue Button X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6D0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>29</ID>
+          <Description>"Blue Button Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6D4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>30</ID>
+          <Description>"Close Button X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6D8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>31</ID>
+          <Description>"Close Button Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6DC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>32</ID>
+          <Description>"Yellow Number X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6E0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>33</ID>
+          <Description>"Yellow Number Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6E4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>34</ID>
+          <Description>"Orange Number X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6E8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>35</ID>
+          <Description>"Orange Number Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6EC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>36</ID>
+          <Description>"Green Number X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6F0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>41</ID>
+          <Description>"Green Number Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6F4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>42</ID>
+          <Description>"Pink Number X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6F8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>43</ID>
+          <Description>"Pink Number Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB6FC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>44</ID>
+          <Description>"Blue Number X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB700</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>45</ID>
+          <Description>"Blue Number Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB704</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>46</ID>
+          <Description>"Deck Number X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB708</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>47</ID>
+          <Description>"Deck Number Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB70C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>48</ID>
+          <Description>"Side Number X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB710</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>49</ID>
+          <Description>"Side Number Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB714</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>50</ID>
+          <Description>"Fusion Number X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB718</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>51</ID>
+          <Description>"Fusion Number Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB71C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>52</ID>
+          <Description>"Deck Filter Button Name X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB720</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>53</ID>
+          <Description>"Deck Filter Button Name Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB724</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>54</ID>
+          <Description>"Deck Filter Button ATK X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB728</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>55</ID>
+          <Description>"Deck Filter Button ATK Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB72C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>56</ID>
+          <Description>"Deck Filter Button DEF X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB730</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>57</ID>
+          <Description>"Deck Filter Button DEF Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB734</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>58</ID>
+          <Description>"Deck Filter Button Typ X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB738</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>59</ID>
+          <Description>"Deck Filter Button Typ Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB73C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>60</ID>
+          <Description>"Deck Filter Button Attribut X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB740</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>61</ID>
+          <Description>"Deck Filter Button Attribut Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB744</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>62</ID>
+          <Description>"Deck Filter Button Level X"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB748</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>63</ID>
+          <Description>"Deck Filter Button Level Y"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>5DB74C</Address>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>64</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB750</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>65</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB754</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>66</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB758</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>67</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB75C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>68</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB760</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>69</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB764</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>70</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB768</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>71</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB76C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>72</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB770</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>73</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB774</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>74</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB778</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>75</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB77C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>76</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB780</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>77</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB784</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>78</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB788</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>79</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB78C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>80</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB790</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>81</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB794</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>82</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB798</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>83</ID>
+      <Description>"No description"</Description>
+      <VariableType>4 Bytes</VariableType>
+      <Address>5DB79C</Address>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+</CheatTable>
