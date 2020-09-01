@@ -11,4 +11,4 @@
   
   NOTES:
     - Assuming 4 Channel Image Format (RGBA)
-    - Some kind of compression
+    - LZSS compression (code in repo for decompression)
