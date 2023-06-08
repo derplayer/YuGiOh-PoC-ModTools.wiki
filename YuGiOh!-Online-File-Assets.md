@@ -7,19 +7,23 @@ This tool also supports "Yu-Gi-Oh! Online" *.dat Files. The compile time of the 
 Yu-Gi-Oh! Online: Duel Evolution is a major engine update, but the core codebase is still the same.
 Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 
-## Build Version Table of known clients
+## Version table of known full client builds
+> The game updater was capable of downloading incremental updates, this is only a full client list. They contain the incremental updates as separate files (but not the executable). Sometimes the updates were merged together.
 
 ### PoC V1:
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2004-09 (US Shounen Jump preview)
-* Yu-Gi-Oh! ONLINE 20050121_01.exe (21.01.2005, EU open beta start)
-* Yu-Gi-Oh! ONLINE 20050201_01.exe
-* Yu-Gi-Oh! ONLINE 20050410_01.exe (also sometimes named ygo20050410_01.exe)
-* Yu-Gi-Oh! ONLINE 20050410_01j.exe (Separate japanese client)
-* Yu-Gi-Oh! ONLINE 20050824_01.exe
-* Yu-Gi-Oh! ONLINE 20050824_01j.exe (Separate japanese client)
-* Yu-Gi-Oh! ONLINE 20051020_01.exe
-* Yu-Gi-Oh! ONLINE 20051020_01j.exe (Separate japanese client)
-* yugioh_korea20051107.exe (Separate korean client, also named 유희왕온라인20051107.exe)
+* (Missing) Yu-Gi-Oh! ONLINE 20050121_01.exe (EU open beta start)
+* (Missing) Yu-Gi-Oh! ONLINE 20050201_01.exe
+* (CD ONLY) Yu-Gi-Oh! ONLINE 2005-03
+* Yu-Gi-Oh! ONLINE 20050410_01.exe (also sometimes named ygo20050410_01.exe, March update is merged together with april patch here)
+* (Missing) Yu-Gi-Oh! ONLINE 20050410_01j.exe (Separate japanese client)
+* (CD ONLY) Yu-Gi-Oh! ONLINE 2004-06
+* (Missing) Yu-Gi-Oh! ONLINE 20050824_01.exe
+* (Missing)  Yu-Gi-Oh! ONLINE 20050824_01j.exe (Separate japanese client)
+* (Missing) Yu-Gi-Oh! ONLINE 20051020_01.exe
+* (Missing) Yu-Gi-Oh! ONLINE 20051020_01j.exe (Separate japanese client)
+* (CD ONLY) Yu-Gi-Oh! ONLINE 2005-11 (ALL UPDATE MERGED)
+* (Missing) yugioh_korea20051107.exe (Separate korean client, also named 유희왕온라인20051107.exe)
 
 ### PoC V2:
 * yo2setup_061213_e.exe
