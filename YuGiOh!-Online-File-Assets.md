@@ -27,9 +27,15 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 * (Missing) Yu-Gi-Oh! ONLINE incremental updates from 2005-12 to 2006-12
 
 ### PoC V2:
-* yo2setup_061213_e.exe (Betatest, sometimes named yo2setup_1213_e.exe)
-* yo2setup_061228_e.exe
+* yo2setup_061213_e.exe (Betatest start, sometimes named yo2setup_1213_e.exe, contains debug stuff in TestData.dat)
+* (Missing) yo2setup_061228_e.exe (Beta)
+* (Missing) yo2setup_070221_e.exe
+* (Missing) yo2setup_070328_e.exe
+* (Missing) yo2setup_20070613v.exe
+* (Missing) yo2setup_20080117v.exe
+* (Missing) yo2setup_20081120v.exe
 
 ### PoC V3:
+* (Missing) DUEL ACCELERATOR BETA START (2008-12-18)
 * yo3setup_20100709en.exe
 * yo3setup_20110728.exe
