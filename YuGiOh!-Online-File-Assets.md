@@ -15,7 +15,7 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 * (Missing) Yu-Gi-Oh! ONLINE 20050121_01.exe (EU open beta start)
 * (Missing) Yu-Gi-Oh! ONLINE 20050201_01.exe
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2005-03
-* Yu-Gi-Oh! ONLINE 20050410_01.exe (also sometimes named ygo20050410_01.exe, March update is merged together with april patch here)
+* Yu-Gi-Oh! ONLINE 20050410_01.exe (also sometimes named "ygo20050410_01.exe", 2005-04 update is merged together with 2005-03 update)
 * (Missing) Yu-Gi-Oh! ONLINE 20050410_01j.exe (Separate japanese client)
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2004-06
 * (Missing) Yu-Gi-Oh! ONLINE 20050824_01.exe
@@ -24,9 +24,11 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 * (Missing) Yu-Gi-Oh! ONLINE 20051020_01j.exe (Separate japanese client)
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2005-11 (ALL UPDATE MERGED)
 * (Missing) yugioh_korea20051107.exe (Separate korean client, also named 유희왕온라인20051107.exe)
+* (Missing) Yu-Gi-Oh! ONLINE incremental updates from 2005-12 to 2006-12
 
 ### PoC V2:
-* yo2setup_061213_e.exe
+* yo2setup_061213_e.exe (Betatest, sometimes named yo2setup_1213_e.exe)
+* yo2setup_061228_e.exe
 
 ### PoC V3:
 * yo3setup_20100709en.exe
