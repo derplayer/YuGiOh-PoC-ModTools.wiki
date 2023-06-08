@@ -13,7 +13,7 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2004-09 (US Shounen Jump preview)
 * Yu-Gi-Oh! ONLINE 20050121_01.exe (21.01.2005, EU open beta start)
 * Yu-Gi-Oh! ONLINE 20050201_01.exe
-* Yu-Gi-Oh! ONLINE 20050410_01.exe
+* Yu-Gi-Oh! ONLINE 20050410_01.exe (also sometimes named ygo20050410_01.exe)
 * Yu-Gi-Oh! ONLINE 20050410_01j.exe (Separate japanese client)
 * Yu-Gi-Oh! ONLINE 20050824_01.exe
 * Yu-Gi-Oh! ONLINE 20050824_01j.exe (Separate japanese client)
