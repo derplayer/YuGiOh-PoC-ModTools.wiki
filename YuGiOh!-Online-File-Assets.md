@@ -32,7 +32,7 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 * (Missing) yo2setup_070221_e.exe
 * (Missing) yo2setup_070328_e.exe
 * (Missing) yo2setup_20070613v.exe
-* (Missing) yo2setup_20080117v.exe
+* (Missing) yo2setup_20080117v.exe (Incomplete dump exists)
 * (Missing) yo2setup_20081120v.exe
 
 ### PoC V3:
