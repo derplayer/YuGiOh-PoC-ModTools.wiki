@@ -22,7 +22,7 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 * (Missing) Yu-Gi-Oh! ONLINE 20050824_01j.exe (Separate japanese client)
 * (Missing) Yu-Gi-Oh! ONLINE 20051020_01.exe
 * (Missing) Yu-Gi-Oh! ONLINE 20051020_01j.exe (Separate japanese client)
-* (CD ONLY) Yu-Gi-Oh! ONLINE 2005-11 (ALL UPDATE MERGED)
+* (CD ONLY) Yu-Gi-Oh! ONLINE 2005-11 (ALL UPDATE MERGED, Phase 2)
 * (Missing) yugioh_korea20051107.exe (Separate korean client, also named 유희왕온라인20051107.exe)
 * (Missing) Yu-Gi-Oh! ONLINE incremental updates from 2005-12 to 2006-12
 
