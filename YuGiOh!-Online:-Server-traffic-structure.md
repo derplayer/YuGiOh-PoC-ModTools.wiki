@@ -5,6 +5,12 @@ It's very nice, that every server related call has a debug output message.
 > Server endpoint: "yugi-gate01.yugioh-online.net"
 
 ## CLIENT TCP OUT
+
+// SPECIAL
+> * request \'YG_MSG_GETTRUNK\' sent
+
+***
+
 > * request \'YG_MSG_REQCCODE\' sent.\n
 > * request \'YG_MSG_PSELECT\' sent.\n
 > * request \'YG_MSG_REQBLOCKLIST\' sent.\n
@@ -28,6 +34,19 @@ It's very nice, that every server related call has a debug output message.
 > * request \'YG_MSG_SENDMAIL\' sent.\n
 
 ## CLIENT TCP IN
+
+// SPECIAL
+> * get msg:YG_MSG_TRUNKDATASTART
+> * get msg:YG_MSG_TRUNKDATA
+> * get msg:YG_MSG_TRUNKDATAEND
+> * get msg:YG_MSG_DELPLAYERRESULT
+> * get msg:YG_MSG_PLAYERLIST
+> * get msg:YG_MSG_REGPLAYERRESULT
+> * get msg:YG_MSG_AUTHRESULT
+> * get msg:YG_MSG_CHALLENGE
+
+***
+
 > * get msg:YG_MSG_CARDPACKLISTNOTICE\n
 > * get msg:YG_MSG_SELECTCARDPACKRESULT\n
 > * get msg:YG_MSG_GETMAILCOUNTRESULT\n
