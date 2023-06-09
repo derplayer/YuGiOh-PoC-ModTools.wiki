@@ -2,6 +2,30 @@ Potential info for server emu? Those messages would be need to be implemented fo
 
 Server structure for 2004-09 build:
 
+## TCP OUT
+> * request \'YG_MSG_REQCCODE\' sent.\n
+> * request \'YG_MSG_PSELECT\' sent.\n
+> * request \'YG_MSG_REQBLOCKLIST\' sent.\n
+> * request \'YG_MSG_ENTERBLOCK\' sent.\n
+> * request \'YG_MSG_REQBLOCKPLAYERLIST\' sent.\n
+> * request \'YG_MSG_REQDUELROOMLIST\' sent.\n
+> * request \'YG_MSG_REQCREATEROOM\' sent.\n
+> * request \'YG_MSG_REQDELETEROOM\' sent.\n
+> * request \'YG_MSG_REQMATCH\' sent.\n
+> * request \'YG_MSG_MATCHOFFERREPLY\' sent.\n
+> * request \'YG_MSG_CANCELREQMATCH\' sent.\n
+> * request \'YG_MSG_CHAT\' sent.\n
+> * request \'YG_MSG_REQWATCH\' sent.\n
+> * request \'YG_MSG_REQCHATROOMLIST\' sent.\n
+> * request \'YG_MSG_REQCREATECHATROOM\' sent.\n
+> * request \'YG_MSG_REQENTERCHATROOM\' sent.\n
+> * request \'YG_MSG_REQCHATMEMBERLIST\' sent.\n
+> * request \'YG_MSG_REQEXITCHATROOM\' sent.\n
+> * request \'YG_MSG_SELECTCARDPACK\' sent.\n
+> * request \'YG_MSG_RESETAUTOWAIT\' sent.\n
+> * request \'YG_MSG_SENDMAIL\' sent.\n
+
+## TCP IN
 > * get msg:YG_MSG_CARDPACKLISTNOTICE\n
 > * get msg:YG_MSG_SELECTCARDPACKRESULT\n
 > * get msg:YG_MSG_GETMAILCOUNTRESULT\n
@@ -47,25 +71,3 @@ Server structure for 2004-09 build:
 > * get msg:YG_MSG_PLAYERDATAUPDATE\n
 > * get msg:YG_MSG_BLOCKLIST\n
 > * get msg:YG_MSG_PSELECTRESULT\n
-
-> * request \'YG_MSG_REQCCODE\' sent.\n
-> * request \'YG_MSG_PSELECT\' sent.\n
-> * request \'YG_MSG_REQBLOCKLIST\' sent.\n
-> * request \'YG_MSG_ENTERBLOCK\' sent.\n
-> * request \'YG_MSG_REQBLOCKPLAYERLIST\' sent.\n
-> * request \'YG_MSG_REQDUELROOMLIST\' sent.\n
-> * request \'YG_MSG_REQCREATEROOM\' sent.\n
-> * request \'YG_MSG_REQDELETEROOM\' sent.\n
-> * request \'YG_MSG_REQMATCH\' sent.\n
-> * request \'YG_MSG_MATCHOFFERREPLY\' sent.\n
-> * request \'YG_MSG_CANCELREQMATCH\' sent.\n
-> * request \'YG_MSG_CHAT\' sent.\n
-> * request \'YG_MSG_REQWATCH\' sent.\n
-> * request \'YG_MSG_REQCHATROOMLIST\' sent.\n
-> * request \'YG_MSG_REQCREATECHATROOM\' sent.\n
-> * request \'YG_MSG_REQENTERCHATROOM\' sent.\n
-> * request \'YG_MSG_REQCHATMEMBERLIST\' sent.\n
-> * request \'YG_MSG_REQEXITCHATROOM\' sent.\n
-> * request \'YG_MSG_SELECTCARDPACK\' sent.\n
-> * request \'YG_MSG_RESETAUTOWAIT\' sent.\n
-> * request \'YG_MSG_SENDMAIL\' sent.\n
