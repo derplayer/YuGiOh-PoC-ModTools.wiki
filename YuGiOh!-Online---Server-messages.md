@@ -1,4 +1,4 @@
-Potential info for server emu?
+Potential info for server emu? Those messages would be need to be implemented for working server emu.
 
 Server structure for 2004-09 build:
 
