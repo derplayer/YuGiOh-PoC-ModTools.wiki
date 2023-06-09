@@ -7,7 +7,7 @@ Joey the Passion has various regional releases, that contain all languages. What
 * data\bin#\card_desc###.bin (Fixed many card desc. typos, etc. | JAPANESE VERSION unmodified)
 ![2023-06-09_16-00-33](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/349b2707-f556-487b-90ee-d16a9d953525)
 * data\bin#\card_indx###.bin (unknown changes, major | JAPANESE VERSION unmodified)
-* data\bin#\card_nameger.bin/card_nameita.bin (minor typos)
+* data\bin#\card_nameger.bin & card_nameita.bin (minor typos)
 ![2023-06-09_16-08-23](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/8700db92-78ab-4c90-9501-fcf01b8fdb62)
 * data\bin#\dlg_text###.bin (major differences?)
 * data\j\bust_up\start\stato_i_0#.bmp (Dialogue changes in Joey bubbles)
