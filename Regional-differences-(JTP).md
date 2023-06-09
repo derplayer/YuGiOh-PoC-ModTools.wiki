@@ -4,7 +4,7 @@ Joey the Passion has various regional releases, that contain all languages. What
 ## Files that differ
 * joey_pc.exe (Contains many unknown changes and is compiled about two weeks later.)
 * exporter.exe (Unknown changes, major)
-* data\bin#\card_desc###.bin (Fixed card desc. typos, etc. | JAPANESE VERSION unmodified)
+* data\bin#\card_desc###.bin (Fixed many card desc. typos, etc. | JAPANESE VERSION unmodified)
 ![2023-06-09_16-00-33](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/349b2707-f556-487b-90ee-d16a9d953525)
 * data\bin#\card_indx###.bin (unknown changes, major | JAPANESE VERSION unmodified)
 * data\bin#\card_nameger.bin/card_nameita.bin (minor typos)
