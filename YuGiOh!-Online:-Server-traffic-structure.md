@@ -3,7 +3,7 @@ It's very nice, that every server related call has a debug output message.
 
 Server message structure for 2004-09 build:
 
-## TCP OUT
+## CLIENT TCP OUT
 > * request \'YG_MSG_REQCCODE\' sent.\n
 > * request \'YG_MSG_PSELECT\' sent.\n
 > * request \'YG_MSG_REQBLOCKLIST\' sent.\n
@@ -26,7 +26,7 @@ Server message structure for 2004-09 build:
 > * request \'YG_MSG_RESETAUTOWAIT\' sent.\n
 > * request \'YG_MSG_SENDMAIL\' sent.\n
 
-## TCP IN
+## CLIENT TCP IN
 > * get msg:YG_MSG_CARDPACKLISTNOTICE\n
 > * get msg:YG_MSG_SELECTCARDPACKRESULT\n
 > * get msg:YG_MSG_GETMAILCOUNTRESULT\n
