@@ -4,7 +4,7 @@ It's very nice, that every server related call has a debug output message.
 # Server message structure for 2004-09 build:
 > Server endpoint: "yugi-gate01.yugioh-online.net"
 
-## CLIENT TCP OUT
+## CLIENT GET
 
 // SPECIAL
 > * request \'YG_MSG_GETTRUNK\' sent
@@ -33,7 +33,7 @@ It's very nice, that every server related call has a debug output message.
 > * request \'YG_MSG_RESETAUTOWAIT\' sent.\n
 > * request \'YG_MSG_SENDMAIL\' sent.\n
 
-## CLIENT TCP IN
+## CLIENT POST
 
 // SPECIAL
 > * get msg:YG_MSG_TRUNKDATASTART
