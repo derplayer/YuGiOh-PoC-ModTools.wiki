@@ -2,7 +2,7 @@
 Joey the Passion has various regional releases, that contain all languages. What many don't know is, that the files differ between the US and European release, due to additional development time. The executable and assets contain various fixes. The last version to release after the US was the German one (~6 weeks). So we will focus on that one. This version contains all fixes. Inbetween versions (like the france one are ignored)
 
 ## Files that differ (US vs GER)
-* joey_pc.exe (Contains many unknown changes and is compiled about two weeks later.)
+* joey_pc.exe (Contains many unknown changes and is compiled about two weeks later than the US one.)
 * exporter.exe (Unknown changes, major)
 * data\bin#\card_desc###.bin (Fixed many card desc. typos, etc. | JAPANESE VERSION unmodified)
 ![2023-06-09_16-00-33](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/349b2707-f556-487b-90ee-d16a9d953525)
