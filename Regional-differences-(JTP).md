@@ -21,8 +21,8 @@ INFO: "###" means that all regional sub-files are affected (to not write them al
 * data\j\file\cpu_024.ydc (AI deck cardset was modified)
 * data\j\lan_duel\2p_duel#i.bmp	& data\j\lan_duel\2p_duel#s.bmp (In US italian image and the spanish one are swapped wrongly)
 * data\j\title\menu_g_ani#.bmp (German menu in US version has wrong Exit game label)
-> ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/b417c430-786a-46ff-b94e-a7308c00db5d) US Ver
-> ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/a4e46614-bf55-4adb-b82a-91405d5ca730) DE Ver
+> ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/b417c430-786a-46ff-b94e-a7308c00db5d) US
+> ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/a4e46614-bf55-4adb-b82a-91405d5ca730) DE
 * data\j\title\menu_i_d_ani0.bmp (Spanish LAN label is swapped with italian in US ver)
 * data\j\title\menu_s_d_ani0.bmp (Italian LAN label is swapped with spanish in US ver)
 
