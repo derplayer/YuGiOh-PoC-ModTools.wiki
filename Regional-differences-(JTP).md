@@ -1,6 +1,8 @@
 # Regional differences
 Joey the Passion has various regional releases, that contain all languages. What many don't know is, that the files differ between the US and European release, due to additional development time. The executable and assets contain various fixes. The last version to release after the US was the German one (~6 weeks). So we will focus on that one. This version contains all fixes. Inbetween versions (like the france one are ignored)
 
+INFO: "###" means that all regional sub-files are affected (to not write them all out here).
+
 ## Files with differences (US vs GER)
 * joey_pc.exe (Contains many unknown changes and is compiled about two weeks later than the US one.)
 * exporter.exe (Unknown changes, major)
