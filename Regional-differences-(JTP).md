@@ -9,7 +9,22 @@ Joey the Passion has various regional releases, that contain all languages. What
 * data\bin#\card_nameger.bin/card_nameita.bin (minor typos)
 ![2023-06-09_16-08-23](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/8700db92-78ab-4c90-9501-fcf01b8fdb62)
 * data\bin#\dlg_text###.bin (major differences?)
-* data\j\bust_up\start\stato_i_0#.bmp (Dialogue changes for Joey bubbles)
+* data\j\bust_up\start\stato_i_0#.bmp (Dialogue changes in Joey bubbles)
+* data\j\bust_up\win\fukidashi\* (Add top padding to for Joey bubbles)
+* data\j\deck_c\icon\icon_syurui_i.bmp & icon_syurui_s.bmp (Text changes)
+> ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/093adff4-b9e1-4515-8dfb-fb5e529fd49a) US icon_syurui_i
+> ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/a20db69b-fee5-4ef7-b7a3-948bdc47f961) DE icon_syurui_i
+* data\j\file\cpu_022.ydc (AI deck cardset was modified)
+* data\j\file\cpu_024.ydc (AI deck cardset was modified)
+* data\j\lan_duel\2p_duel#i.bmp	& data\j\lan_duel\2p_duel#s.bmp (In US italian image and the spanish one are swapped wrongly)
+* data\j\title\menu_g_ani#.bmp (German menu in US version has wrong Exit game label)
+> ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/b417c430-786a-46ff-b94e-a7308c00db5d) US Ver
+> ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/a4e46614-bf55-4adb-b82a-91405d5ca730) DE Ver
+
+
+
+
+
 
 
  
