@@ -25,10 +25,10 @@ Joey the Passion has various regional releases, that contain all languages. What
 * data\j\title\menu_s_d_ani0.bmp (Italian LAN label is swapped with spanish in US ver)
 
 ## Files that do not exist in US ver
-data\j\title\load_deck_#.bmp
-data\j\title\loadon_other_#.bmp
-data\j\title\loadon_this_#.bmp
-data\j\title\lv_#_down.bmp
+* data\j\title\load_deck_#.bmp
+* data\j\title\loadon_other_#.bmp
+* data\j\title\loadon_this_#.bmp
+* data\j\title\lv_#_down.bmp
 
 
 
