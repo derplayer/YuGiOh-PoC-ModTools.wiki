@@ -2,10 +2,11 @@
 Joey the Passion has various regional releases, that contain all languages. What many don't know is that the files differ between the US and European release, due to additional development time. The executable and assets contain various fixes. The first version to release after the US was the German one. So we will focus on that one. The versions after that contain only minor changes.
 
 ## Files that differ
-* joey_pc.exe (German version contains many unknown changes and is compiled about two weeks later.)
-* data\bin#\card_desc###.bin (Fixed card desc. typos, etc. | JAPANESE VERSION identical)
+* joey_pc.exe (Contains many unknown changes and is compiled about two weeks later.)
+* exporter.exe (Unknown changes, major)
+* data\bin#\card_desc###.bin (Fixed card desc. typos, etc. | JAPANESE VERSION unmodified)
 ![2023-06-09_16-00-33](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/349b2707-f556-487b-90ee-d16a9d953525)
-* data\bin#\card_indx###.bin (unknown changes, major | JAPANESE VERSION identical)
+* data\bin#\card_indx###.bin (unknown changes, major | JAPANESE VERSION unmodified)
 * data\bin#\card_nameger.bin/card_nameita.bin (minor typos)
 ![2023-06-09_16-08-23](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/8700db92-78ab-4c90-9501-fcf01b8fdb62)
 * data\bin#\dlg_text###.bin (major differences?)
@@ -20,6 +21,19 @@ Joey the Passion has various regional releases, that contain all languages. What
 * data\j\title\menu_g_ani#.bmp (German menu in US version has wrong Exit game label)
 > ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/b417c430-786a-46ff-b94e-a7308c00db5d) US Ver
 > ![image](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/a4e46614-bf55-4adb-b82a-91405d5ca730) DE Ver
+* data\j\title\menu_i_d_ani0.bmp (Spanish LAN label is swapped with italian in US ver)
+* data\j\title\menu_s_d_ani0.bmp (Italian LAN label is swapped with spanish in US ver)
+
+## Files that do not exist in US ver
+data\j\title\load_deck_#.bmp
+data\j\title\loadon_other_#.bmp
+data\j\title\loadon_this_#.bmp
+data\j\title\lv_#_down.bmp
+
+
+
+
+
 
 
 
