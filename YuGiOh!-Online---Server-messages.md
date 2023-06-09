@@ -2,70 +2,70 @@ Potential info for server emu?
 
 Server structure for 2004-09 build:
 
-> get msg:YG_MSG_CARDPACKLISTNOTICE\n
-> get msg:YG_MSG_SELECTCARDPACKRESULT\n
-> get msg:YG_MSG_GETMAILCOUNTRESULT\n
-> get msg:YG_MSG_RCVMAILLISTDATA\n
-> get msg:YG_MSG_RCVMAILLISTEND\n
-> get msg:YG_MSG_RCVMAILLISTSTART\n
-> get msg:YG_MSG_SHORTMAILNOTICE\n
-> get msg:YG_MSG_SENDMAILRESULT\n
-> get msg:YG_MSG_REQFRIENDSEARCHRESULT\n
-> get msg:YG_MSG_FRIENDNOTICE\n
-> get msg:YG_MSG_FRIENDOFFER\n
-> get msg:YG_MSG_REQFRIENDRESULT\n
-> get msg:YG_MSG_GETPIDBYPNAMERESULT\n
-> get msg:YG_MSG_EXITCHATROOMRESULT\n
-> get msg:YG_MSG_CHATMEMBERLISTEND\n
-> get msg:YG_MSG_ENTERCHATROOM\n
-> get msg:YG_MSG_CREATECHATROOMRESULT\n
-> get msg:YG_MSG_CHATMEMBERLIST\n
-> get msg:YG_MSG_CHATMEMBERLISTSTART\n
-> get msg:YG_MSG_CHATROOMLISTEND\n
-> get msg:YG_MSG_CHATROOMLIST\n
-> get msg:YG_MSG_CHATROOMLISTSTART\n
-> get msg:YG_MSG_CHATNOTICE\n
-> get msg:YG_MSG_AUTODUELSTART\n
-> get msg:YG_MSG_RESETAUTOWAITRESULT\n
-> get msg:YG_MSG_REQWATCHRESULT\n
-> get msg:YG_MSG_DUELSERVERNOTICE\n
-> get msg:YG_MSG_DUELABORT\n
-> get msg:YG_MSG_CANCELREQMATCHRESULT\n
-> get msg:YG_MSG_CANCELREQMATCH\n
-> get msg:YG_MSG_OFFERTIMEOUT\n
-> get msg:YG_MSG_MATCHOFFER\n
-> get msg:YG_MSG_REQMATCHRESULT\n
-> get msg:YG_MSG_DELETEROOMRESULT\n
-> get msg:YG_MSG_CREATEROOMRESULT\n
-> get msg:YG_MSG_DUELROOMLISTEND\n
-> get msg:YG_MSG_DUELROOMLIST\n
-> get msg:YG_MSG_DUELROOMLISTSTART\n
-> get msg:YG_MSG_BLOCKPLAYERLISTEND\n
-> get msg:YG_MSG_BLOCKPLAYERLISTDATA\n
-> get msg:YG_MSG_BLOCKPLAYERLISTSTART\n
-> get msg:YG_MSG_ENTERBLOCKRESULT\n
-> get msg:YG_MSG_PLAYERDATAUPDATE\n
-> get msg:YG_MSG_BLOCKLIST\n
-> get msg:YG_MSG_PSELECTRESULT\n
+> * get msg:YG_MSG_CARDPACKLISTNOTICE\n
+> * get msg:YG_MSG_SELECTCARDPACKRESULT\n
+> * get msg:YG_MSG_GETMAILCOUNTRESULT\n
+> * get msg:YG_MSG_RCVMAILLISTDATA\n
+> * get msg:YG_MSG_RCVMAILLISTEND\n
+> * get msg:YG_MSG_RCVMAILLISTSTART\n
+> * get msg:YG_MSG_SHORTMAILNOTICE\n
+> * get msg:YG_MSG_SENDMAILRESULT\n
+> * get msg:YG_MSG_REQFRIENDSEARCHRESULT\n
+> * get msg:YG_MSG_FRIENDNOTICE\n
+> * get msg:YG_MSG_FRIENDOFFER\n
+> * get msg:YG_MSG_REQFRIENDRESULT\n
+> * get msg:YG_MSG_GETPIDBYPNAMERESULT\n
+> * get msg:YG_MSG_EXITCHATROOMRESULT\n
+> * get msg:YG_MSG_CHATMEMBERLISTEND\n
+> * get msg:YG_MSG_ENTERCHATROOM\n
+> * get msg:YG_MSG_CREATECHATROOMRESULT\n
+> * get msg:YG_MSG_CHATMEMBERLIST\n
+> * get msg:YG_MSG_CHATMEMBERLISTSTART\n
+> * get msg:YG_MSG_CHATROOMLISTEND\n
+> * get msg:YG_MSG_CHATROOMLIST\n
+> * get msg:YG_MSG_CHATROOMLISTSTART\n
+> * get msg:YG_MSG_CHATNOTICE\n
+> * get msg:YG_MSG_AUTODUELSTART\n
+> * get msg:YG_MSG_RESETAUTOWAITRESULT\n
+> * get msg:YG_MSG_REQWATCHRESULT\n
+> * get msg:YG_MSG_DUELSERVERNOTICE\n
+> * get msg:YG_MSG_DUELABORT\n
+> * get msg:YG_MSG_CANCELREQMATCHRESULT\n
+> * get msg:YG_MSG_CANCELREQMATCH\n
+> * get msg:YG_MSG_OFFERTIMEOUT\n
+> * get msg:YG_MSG_MATCHOFFER\n
+> * get msg:YG_MSG_REQMATCHRESULT\n
+> * get msg:YG_MSG_DELETEROOMRESULT\n
+> * get msg:YG_MSG_CREATEROOMRESULT\n
+> * get msg:YG_MSG_DUELROOMLISTEND\n
+> * get msg:YG_MSG_DUELROOMLIST\n
+> * get msg:YG_MSG_DUELROOMLISTSTART\n
+> * get msg:YG_MSG_BLOCKPLAYERLISTEND\n
+> * get msg:YG_MSG_BLOCKPLAYERLISTDATA\n
+> * get msg:YG_MSG_BLOCKPLAYERLISTSTART\n
+> * get msg:YG_MSG_ENTERBLOCKRESULT\n
+> * get msg:YG_MSG_PLAYERDATAUPDATE\n
+> * get msg:YG_MSG_BLOCKLIST\n
+> * get msg:YG_MSG_PSELECTRESULT\n
 
-> request \'YG_MSG_REQCCODE\' sent.\n
-> request \'YG_MSG_PSELECT\' sent.\n
-> request \'YG_MSG_REQBLOCKLIST\' sent.\n
-> request \'YG_MSG_ENTERBLOCK\' sent.\n
-> request \'YG_MSG_REQBLOCKPLAYERLIST\' sent.\n
-> request \'YG_MSG_REQDUELROOMLIST\' sent.\n
-> request \'YG_MSG_REQCREATEROOM\' sent.\n
-> request \'YG_MSG_REQDELETEROOM\' sent.\n
-> request \'YG_MSG_REQMATCH\' sent.\n
-> request \'YG_MSG_MATCHOFFERREPLY\' sent.\n
-> request \'YG_MSG_CANCELREQMATCH\' sent.\n
-> request \'YG_MSG_CHAT\' sent.\n
-> request \'YG_MSG_REQWATCH\' sent.\n
-> request \'YG_MSG_REQCHATROOMLIST\' sent.\n
-> request \'YG_MSG_REQCREATECHATROOM\' sent.\n
-> request \'YG_MSG_REQENTERCHATROOM\' sent.\n
-> request \'YG_MSG_REQCHATMEMBERLIST\' sent.\n
-> request \'YG_MSG_REQEXITCHATROOM\' sent.\n
-> request \'YG_MSG_SELECTCARDPACK\' sent.\n
-> request \'YG_MSG_RESETAUTOWAIT\' sent.\n
-> request \'YG_MSG_SENDMAIL\' sent.\n
+> * request \'YG_MSG_REQCCODE\' sent.\n
+> * request \'YG_MSG_PSELECT\' sent.\n
+> * request \'YG_MSG_REQBLOCKLIST\' sent.\n
+> * request \'YG_MSG_ENTERBLOCK\' sent.\n
+> * request \'YG_MSG_REQBLOCKPLAYERLIST\' sent.\n
+> * request \'YG_MSG_REQDUELROOMLIST\' sent.\n
+> * request \'YG_MSG_REQCREATEROOM\' sent.\n
+> * request \'YG_MSG_REQDELETEROOM\' sent.\n
+> * request \'YG_MSG_REQMATCH\' sent.\n
+> * request \'YG_MSG_MATCHOFFERREPLY\' sent.\n
+> * request \'YG_MSG_CANCELREQMATCH\' sent.\n
+> * request \'YG_MSG_CHAT\' sent.\n
+> * request \'YG_MSG_REQWATCH\' sent.\n
+> * request \'YG_MSG_REQCHATROOMLIST\' sent.\n
+> * request \'YG_MSG_REQCREATECHATROOM\' sent.\n
+> * request \'YG_MSG_REQENTERCHATROOM\' sent.\n
+> * request \'YG_MSG_REQCHATMEMBERLIST\' sent.\n
+> * request \'YG_MSG_REQEXITCHATROOM\' sent.\n
+> * request \'YG_MSG_SELECTCARDPACK\' sent.\n
+> * request \'YG_MSG_RESETAUTOWAIT\' sent.\n
+> * request \'YG_MSG_SENDMAIL\' sent.\n
