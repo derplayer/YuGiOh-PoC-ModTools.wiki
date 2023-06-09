@@ -1,7 +1,7 @@
 # Regional differences
 Joey the Passion has various regional releases, that contain all languages. What many don't know is, that the files differ between the US and European release, due to additional development time. The executable and assets contain various fixes. The last version to release after the US was the German one (~6 weeks). So we will focus on that one. This version contains all fixes. Inbetween versions (like the france one are ignored)
 
-## Files that differ (US vs GER)
+## Files with differences (US vs GER)
 * joey_pc.exe (Contains many unknown changes and is compiled about two weeks later than the US one.)
 * exporter.exe (Unknown changes, major)
 * data\bin#\card_desc###.bin (Fixed many card desc. typos, etc. | JAPANESE VERSION unmodified)
@@ -24,7 +24,7 @@ Joey the Passion has various regional releases, that contain all languages. What
 * data\j\title\menu_i_d_ani0.bmp (Spanish LAN label is swapped with italian in US ver)
 * data\j\title\menu_s_d_ani0.bmp (Italian LAN label is swapped with spanish in US ver)
 
-## Files that do not exist in US ver  (US vs GER)
+## Files that do not exist in the US version
 * data\j\title\load_deck_#.bmp
 * data\j\title\loadon_other_#.bmp
 * data\j\title\loadon_this_#.bmp
