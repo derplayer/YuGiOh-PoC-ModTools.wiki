@@ -1,7 +1,8 @@
 Potential info for server emu? Those messages would be need to be implemented for working server emu.
 It's very nice, that every server related call has a debug output message.
 
-Server message structure for 2004-09 build:
+# Server message structure for 2004-09 build:
+> Server endpoint: "yugi-gate01.yugioh-online.net"
 
 ## CLIENT TCP OUT
 > * request \'YG_MSG_REQCCODE\' sent.\n
