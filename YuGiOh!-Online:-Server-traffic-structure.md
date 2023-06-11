@@ -1,6 +1,8 @@
 Potential info for server emu? Those messages would be need to be implemented for working server emu.
 It's very nice, that every server related call has a debug output message.
 
+Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (but server pipeline is bigger.)
+
 # Server message structure for 2004-09 build:
 > Server endpoint: "yugi-gate01.yugioh-online.net"
 
