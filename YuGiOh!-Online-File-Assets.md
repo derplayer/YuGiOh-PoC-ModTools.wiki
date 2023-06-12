@@ -13,10 +13,12 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries. The engi
 
 ### PoC V1:
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2004-09 (US Shounen Jump preview)
+* (DAMAGED) Yu-Gi-Oh! ONLINE 2004-12 (dump damaged)
+* (CD ONLY) Yu-Gi-Oh! ONLINE 2005-01
 * (Missing) Yu-Gi-Oh! ONLINE 20050121_01.exe (EU open beta start)
 * (Missing) Yu-Gi-Oh! ONLINE 20050201_01.exe
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2005-03
-* Yu-Gi-Oh! ONLINE 20050410_01.exe (also sometimes named "ygo20050410_01.exe", 2005-04 update is merged together with 2005-03 update)
+* (ONLINE)  Yu-Gi-Oh! ONLINE 20050410_01.exe (also sometimes named "ygo20050410_01.exe", 2005-04 update is merged together with 2005-03 update)
 * (Missing) Yu-Gi-Oh! ONLINE 20050410_01j.exe (Separate japanese client)
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2004-06
 * (Missing) Yu-Gi-Oh! ONLINE 20050824_01.exe
