@@ -4,8 +4,9 @@ This tool also supports "Yu-Gi-Oh! Online" *.dat Files. The compile time of the 
 * Yu-Gi-Oh! Online: Duel Evolution is ~75% supported. (no support for flash files)
 * Yu-Gi-Oh! Online: Duel Accelerator is not supported (yet, they are about ~10% similar).
 
-Yu-Gi-Oh! Online: Duel Evolution is a major engine update, but the core codebase is still the same.
-Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
+Yu-Gi-Oh! Online: Duel Evolution is a major engine upgrade, but the core codebase and networking is still the same.
+
+Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries. The engine was rewritten with the help of the opensource engine [Irrlicht Engine](https://irrlicht.sourceforge.io/). "easyMultiPlay" lib is used for network communication.
 
 ## Version table of known full client builds
 > The game updater was capable of downloading incremental updates, this is only a full client list. They contain the incremental updates as separate files (but not the executable). Sometimes the updates were merged together.
