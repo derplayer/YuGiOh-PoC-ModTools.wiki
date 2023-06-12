@@ -35,8 +35,62 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 * (Missing) yo2setup_20080117v.exe (Incomplete dump exists)
 * (Missing) yo2setup_20081120v.exe
 
-### PoC V3:
+### PoC V3 (Irlicht Engine):
 * (Missing) DUEL ACCELERATOR BETA START (2008-12-18)
 * yo3setup_20100709en.exe
 * yo3setup_20101015sp.exe
 * yo3setup_20110728.exe
+
+### List of incremental updates (YGO3)
+> I could recover a log from a copy that someone used. All incremental updates are always getting applied over base files in YGO3 at runtime. So those files are probably forever lost?
+1. p09122900.ypt
+1. p10011500.ypt
+1. p10012100.ypt
+1. p10020300.ypt
+1. p10021600.ypt
+1. p10021700.ypt
+1. p10030500.ypt
+1. p10031100.ypt
+1. p10032300.ypt
+1. p10040200.ypt
+1. p10041600.ypt
+1. p10041601.ypt
+1. p10042301.ypt
+1. p10042302.ypt
+1. p10042800.ypt
+1. p10042801.ypt
+1. p10051200.ypt
+1. p10051901.ypt
+1. p10052701.ypt
+1. p10061100.ypt
+1. p10061101.ypt
+1. p10062101.ypt
+1. p10062102.ypt
+1. p10062400.ypt
+1. p10070800.ypt
+1. p10071500.ypt
+1. p10072901.ypt
+1. p10080300.ypt
+1. p10080500.ypt
+1. p10080600.ypt
+1. p10081000.ypt
+1. p10082600.ypt
+1. p10090300.ypt
+1. p10090302.ypt
+1. p10090900.ypt
+1. p10092900.ypt
+1. p10101500.ypt
+1. p10110100.ypt
+1. p10111600.ypt
+1. p10111900.ypt
+1. p10112500.ypt
+1. p10113000.ypt
+1. p10120300.ypt
+1. p10120303.ypt
+1. p10120300.ypt
+1. p10121600.ypt
+1. p10121601.ypt
+1. p10122400.ypt
+1. p11010400.ypt
+1. p11010700.ypt
+1. p11011300.ypt
