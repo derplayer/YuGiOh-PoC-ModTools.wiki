@@ -42,7 +42,7 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 * yo3setup_20110728.exe
 
 ### List of incremental updates (YGO3)
-> I could recover a log from a copy that someone used. All incremental updates are always getting applied over base files in YGO3 at runtime. So those files are probably forever lost?
+> I could recover a log (up until 2011-01) from a copy that someone used back in the days. All incremental updates are always getting applied over base files in YGO3 at runtime. So those files are probably forever lost?
 1. p09122900.ypt
 1. p10011500.ypt
 1. p10012100.ypt
