@@ -6,7 +6,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 # Server message structure for 2004-09 build:
 > Server endpoint: "yugi-gate01.yugioh-online.net"
 
-## CLIENT GET
+## TCP OUT
 
 // SPECIAL
 > * request \'YG_MSG_GETTRUNK\' sent
@@ -35,7 +35,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 > * request \'YG_MSG_RESETAUTOWAIT\' sent.\n
 > * request \'YG_MSG_SENDMAIL\' sent.\n
 
-## CLIENT POST
+## TCP IN
 
 // SPECIAL
 > * get msg:YG_MSG_TRUNKDATASTART
