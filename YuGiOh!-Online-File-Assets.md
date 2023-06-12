@@ -36,7 +36,7 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries.
 * (Missing) yo2setup_20081120v.exe
 
 ### PoC V3 (Irlicht Engine):
-* (Missing) DUEL ACCELERATOR BETA START (2008-12-18)
+* (Missing) DUEL ACCELERATOR BETA START (2009-12-18)
 * yo3setup_20100709en.exe
 * yo3setup_20101015sp.exe
 * yo3setup_20110728.exe
