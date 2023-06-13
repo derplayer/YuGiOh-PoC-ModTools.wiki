@@ -8,7 +8,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 
 > Server endpoint: "yugi-gate01.yugioh-online.net"
 
-## Traffic flow (with domain redirect, without it causes an infinite loop)
+## Traffic flow (with domain redirect, without it will wait for a server answer forever until timeout kicks in (minutes))
 > * prepare socket for endpoint (005DB2EC)
 > * try to connect to namespace via wsocket32 (005DB310)
 > * domain does not exist anymore, addres cant be resolved (duh)
