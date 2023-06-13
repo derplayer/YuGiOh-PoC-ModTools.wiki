@@ -4,7 +4,7 @@ It's very nice, that every server related call has a debug output message.
 Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (but server pipeline is bigger.)
 
 # Server message structure for 2004-09 build:
-> Compiled with: Visual C++ .NET 2002 or Visual C++ .NET 2003
+> Compiled with: Visual C (.NET 2002) or Visual C (.NET 2003)
 > Server endpoint: "yugi-gate01.yugioh-online.net"
 
 ## TCP OUT
