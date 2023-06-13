@@ -5,6 +5,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 
 # Server message structure for 2004-09 build:
 > Compiled with: Visual C (.NET 2002) or Visual C (.NET 2003)
+
 > Server endpoint: "yugi-gate01.yugioh-online.net"
 
 ## TCP OUT
