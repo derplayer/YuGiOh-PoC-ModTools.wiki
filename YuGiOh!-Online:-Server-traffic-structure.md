@@ -7,6 +7,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 > Compiled with: Visual C (.NET 2002) or Visual C (.NET 2003)
 
 > Server endpoint: "yugi-gate01.yugioh-online.net"
+> Server port: "5730"
 
 ## Traffic flow (with domain redirect, without it will wait for a server answer forever until timeout kicks in (minutes))
 > * prepare socket for endpoint (005DB2EC)
@@ -14,6 +15,12 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 > * domain does not exist anymore, addres cant be resolved (duh)
 > * set succesfull_connection flag to -1 (at success it would be 2, set at 005DB32B)
 > * return error code -812
+
+> * when success = 2
+> * use wsocet32 send/recv
+> * prepare a 0x18 (24) long message request
+> * send it (at 005DA9B6)
+> * Content: "7A A0 5A 55 5A A5 5A 54 9A 87 E2 B0 41 7C CD 96 E0 53 FF D2 E0 9C 07 DA"
 
 ## TCP OUT
 
