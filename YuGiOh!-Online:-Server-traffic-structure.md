@@ -16,7 +16,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 > * set succesfull_connection flag to -1 (at success it would be 2, set at 005DB32B)
 > * return error code -812
 
-> * when success = 2
+> * when success = 2 (hosts.txt - yugi-gate01.yugioh-online.net 127.0.0.1)
 > * use wsocet32 send/recv
 > * prepare a 0x18 (24) long message request
 > * send it (at 005DA9B6)
