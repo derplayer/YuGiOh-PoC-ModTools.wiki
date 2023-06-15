@@ -10,6 +10,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 > * Server port: "5730"
 
 ## Traffic flow (with domain redirect, without it will wait for a server answer forever until timeout kicks in (minutes))
+### Used tool: IDA Free 8.3
 > * prepare socket for endpoint (005DB2EC)
 > * try to connect to namespace via wsocket32 (005DB310)
 > * domain does not exist anymore, addres cant be resolved (duh)
@@ -21,6 +22,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 > * prepare a 0x18 (24) long message request
 > * send it (at 005DA9B6)
 > * Content: "7A A0 5A 55 5A A5 5A 54 9A 87 E2 B0 41 7C CD 96 E0 53 FF D2 E0 9C 07 DA"
+> * recv parse (005DA500)(from our tcp fake server) 
 
 ## TCP OUT
 
