@@ -25,6 +25,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 > * recv parse secret key (005DA500)(from our tcp fake server) 
 > * validate length (not 0x00, not bigger than 0x24)(005DA56C)
 > * validate secret key ("ZUABCD") (modulo 4 & ^=)?
+> * atuh failed (005DA6F0) return error code -50
 
 ## TCP OUT
 
