@@ -1,7 +1,9 @@
 ## Welcome to the YuGiOh-PoC-ModTools wiki!
 
-Mostly a dirty copy and paste from my research notes
-Formatting is sometimes ugly (sorry)
+Dirty-ish copy and paste from my research notes.
+Formatting the formatting is ugly because of it. (sorry)
+
+If you want to play around with the game/files but don't have it, you can download a demo version of it [here](https://archive.org/details/yugi-poc-jtp-demo).
 
 Useful Power of Chaos Modding Resources
 * [Kaiba Corporation Workstation with offline patch](https://archive.org/details/kaiba-corporation-workstation-yu-gi-oh-poc) (not implemented yet into ModTools)
