@@ -1,4 +1,4 @@
-At one time (late 2009) the game server API was wrongly configured, and one world leaked duel data blobs(?, world 8/A) and those were captured by archive.org. Useful for server res eng?
+At one time (late 2009) the game server API was wrongly configured, and one world leaked duel data blobs(?, world 8/A) and those were captured by archive.org. One log contains 500 matches. Useful for server res eng?
 
 [20091116092940_list.txt](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/11939684/20091116092940_list.txt)
 
