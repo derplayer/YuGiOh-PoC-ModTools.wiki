@@ -1,4 +1,7 @@
-At one time (late 2009, shutdown preparations for YGO3?) the [game server API duel endpoint](https://web.archive.org/web/20091116092940/http://download.yugioh-online.net/duellogs/last/World/8/A/list.txt) was wrongly configured, and one world leaked duel data blobs (world 8/A) and those were captured by archive.org. One log contains 500 matches. Useful for server res eng?
+At one time (late 2009, shutdown preparations for YGO3?) the [game server API duel endpoint](https://web.archive.org/web/20091116092940/http://download.yugioh-online.net/duellogs/last/World/8/A/list.txt) was wrongly configured, and one world leaked duel data blobs (world 8/A, "global world") and those were captured by archive.org. One log contains 500 matches. Useful for server res eng?
+
+![2023-07-03_21-03-03](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/82b10f06-a8c1-4958-8b27-28550b3d4c1a)
+![2023-07-03_21-03-43](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/459f0bc7-db82-4d25-8861-98ab9a2cd62c)
 
 [20091116092940_list.txt](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/11939684/20091116092940_list.txt)
 
