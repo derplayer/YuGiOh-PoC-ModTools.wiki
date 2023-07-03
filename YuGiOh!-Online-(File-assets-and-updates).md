@@ -45,7 +45,7 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries. The engi
 * yo3setup_20110728.exe
 
 ### List of incremental updates (YGO2)
-> I could recover a update list from konami servers up until last update before they switched to YGO3.
+> I could recover a update list from konami update server api endpoint [(here)](https://web.archive.org/web/20091117054937/http://download.yugioh-online.net:80/yo2/root.txt) up until last update before they switched to YGO3.
 
 | Date     | Time     | Size      | Hash                             | Name          |
 | -------- | -------- | --------- | -------------------------------- | ------------- |
