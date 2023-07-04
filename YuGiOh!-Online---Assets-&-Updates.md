@@ -11,7 +11,7 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries. The engi
 ## Version table of known full client builds
 > The game updater was capable of downloading incremental updates, this is a full client list. They contain the incremental updates as separate files (but not the executable). Sometimes the updates were merged together by KONAMI, when the file count grew too big over the time.
 
-### PoC V1:
+### List of full client releases (YGO1):
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2004-09 (US Shounen Jump preview)
 * (DAMAGED) Yu-Gi-Oh! ONLINE 2004-12 (dump damaged)
 * (CD ONLY) Yu-Gi-Oh! ONLINE 2005-01
@@ -29,7 +29,7 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries. The engi
 * (Missing) yugioh_korea20051107.exe (Separate korean client, also named 유희왕온라인20051107.exe)
 * (Missing) Yu-Gi-Oh! ONLINE incremental updates from 2005-12 to 2006-12
 
-### PoC V2:
+### List of full client releases (YGO2):
 * yo2setup_061213_e.exe (Betatest start, sometimes named yo2setup_1213_e.exe, contains debug stuff in EXE/TestData.dat, "release.2006.10.10.001")
 * (Missing) yo2setup_061228_e.exe (Beta)
 * (Missing) yo2setup_070221_e.exe
@@ -38,11 +38,24 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries. The engi
 * (Missing) yo2setup_20080117v.exe (Incomplete dump exists)
 * (Missing) yo2setup_20081120v.exe
 
-### PoC V3 (Irlicht Engine):
+### List of full client releases (YGO3, Irrlicht engine):
 * (Missing) yo3setup_20091218de.exe (DUEL ACCELERATOR BETA START)
 * yo3setup_20100709en.exe
 * yo3setup_20101015sp.exe
 * yo3setup_20110728.exe
+
+### List of incremental updates (YGO1)
+> This is incomplete! (built out of known files from CD releases)
+* p04092701.dat
+* p04110500.dat
+* p04121700.dat
+* p05012701.dat
+* p05022401.dat
+* p05030800.dat
+* p05040700.dat
+* p05053000.dat
+* p05062300.dat
+* ...?
 
 ### List of incremental updates (YGO2)
 > I could recover a update list from konami update server api endpoint [(here)](https://web.archive.org/web/20091117054937/http://download.yugioh-online.net:80/yo2/root.txt) up until last update before they switched to YGO3.
