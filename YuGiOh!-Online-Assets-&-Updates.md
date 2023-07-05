@@ -9,6 +9,12 @@ Its the best version for reserve engineering, because it is full of debug stuff 
 
 Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries. The engine was rewritten with the help of the opensource engine [Irrlicht Engine](https://irrlicht.sourceforge.io/). "easyMultiPlay" lib(?) is used for network communication.
 
+[The page is outdated, i moved it over to lostmedia for better visibility.](https://lostmediawiki.com/Yu-Gi-Oh_Online_(partially_found_defunct_online_game;_2004-2012))
+
+***
+...
+***
+
 ## Version table of known full client builds
 > The game updater was capable of downloading incremental updates, this is a full client list. They contain the incremental updates as separate files (but not the executable). Sometimes the updates were merged together by KONAMI, when the file count grew too big over the time.
 
@@ -226,3 +232,5 @@ Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries. The engi
 1. p11010400.ypt
 1. p11010700.ypt
 1. p11011300.ypt
+
+***
