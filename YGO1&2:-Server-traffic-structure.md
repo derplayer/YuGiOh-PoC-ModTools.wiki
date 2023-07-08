@@ -9,6 +9,9 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 > * Server endpoint: "yugi-gate01.yugioh-online.net"
 > * Server port: "5730"
 
+> * Server endpoint (YGO2 2008-01 version only): "yugi-gate02.yugioh-online.net"
+> * Server port: "5730"
+
 ## Traffic flow (with domain redirect, without it will wait for a server answer forever until timeout kicks in (minutes))
 ### Used tool: IDA Free 8.3
 > * prepare socket for endpoint (005DB2EC)
