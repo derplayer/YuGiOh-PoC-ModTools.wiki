@@ -2,6 +2,7 @@
 
 Dirty-ish copy and paste from my research notes.
 Formatting the formatting is ugly because of it. (sorry)
+All JTP asm offsets on this wiki are for the "german" JTP v1.1 EXE by "genesis"!
 
 If you want to play around with the game/files but don't have it, you can download a demo version of it [here](https://archive.org/details/yugi-poc-jtp-demo).
 
