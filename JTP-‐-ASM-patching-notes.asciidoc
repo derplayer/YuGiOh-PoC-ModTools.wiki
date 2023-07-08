@@ -154,7 +154,7 @@ Phase 2 (Single Playfield Cards)
 	1DB558/9 - Magic card 5 X axis - def 71 01 -> 04 04
 	1DB55C/D - Magic card 5 Y axis - def 8C 00 (prepatched?)
 
-# Stage 3
+# Stage 3 (unfinished)
 
 
 ##### Deck Editor #####
