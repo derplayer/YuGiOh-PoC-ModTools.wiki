@@ -2,6 +2,7 @@ Potential info for server emu? Those messages would be need to be implemented fo
 It's very nice, that every server related call has a debug output message.
 
 Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (but server pipeline is bigger.)
+The Yu-Gi-Oh 2 Online 2008 ver. has gigantic RTTI signature leaks, but also the most API calls.
 
 # Server endpoint:
 > Compiled with: Visual C (.NET 2002) or Visual C (.NET 2003)
