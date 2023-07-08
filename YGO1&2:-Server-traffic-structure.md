@@ -3,7 +3,7 @@ It's very nice, that every server related call has a debug output message.
 
 Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (but server pipeline is bigger.)
 
-# Server message structure for 2004-09 build:
+# Server endpoint:
 > Compiled with: Visual C (.NET 2002) or Visual C (.NET 2003)
 
 > * Server endpoint: "yugi-gate01.yugioh-online.net"
@@ -12,7 +12,7 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 > * Server endpoint (YGO2 2008-01 version only): "yugi-gate02.yugioh-online.net"
 > * Server port: "5730"
 
-## Traffic flow (with domain redirect, without it will wait for a server answer forever until timeout kicks in (minutes))
+## Traffic flow for 2004-09 build (with domain redirect, without it will wait for a server answer forever until timeout kicks in (minutes))
 ### Used tool: IDA Free 8.3
 > * prepare socket for endpoint (005DB2EC)
 > * try to connect to namespace via wsocket32 (005DB310)
