@@ -224,3 +224,15 @@ Phase 2 (Single Playfield Cards)
     -weird shit no animation at lower value
   joey_pc_final_edit.exe+6D4E9 - B8 80000000           - mov eax,00000080 { 128 }
     -animation speed glitch
+
+# Misc/Other
+Speedy FPS Speedhack int
+`11FE8/9 -> 3C (60) to value 124 (fps) for example`
+
+`0044DFCB - Mouseposition (when mouseover over something selectable)`
+`0048005B - Actual Mouse Position X`
+`00480070 - Actual Mouse Position Y`
+
+`7547608C - Upper Health Bar?`
+`0045C910 - Spawn a Card Subroutine`
+`0045C6D0 - Card SET...(?)`
