@@ -1,6 +1,7 @@
 This tool supports extraction of "Yu-Gi-Oh! Online" *.dat Files. The compile time of the "SHOUNEN JUMP Preview of Yu-Gi-Oh! Online" and "Yu-Gi-Oh! Power of Chaos - Joey the Passion" is just 1 month apart. They share the same codebase, but have disabled the CPU duel code/assets and reworked the LAN mode into full online infrastructure. Or the other way around (they ripped apart Yu-Gi-Oh! Online and hacked together a LAN IP mode). The "Yu-Gi-Oh! Online" executable still has references to files, that don't exist anymore, but still do in "Joey the Passion". It has also intact CPU ai code, but not referenced anymore and removed in 2005+ builds (and then re-added back in YGO2).
 
 Also Power of Chaos v1/v2 engine is in reality the [yaneSDK engine. ](https://tetris.wiki/YaneuraoGameScript_2000)
+
 [Check out the archive for available installer here!](https://archive.org/details/yu-gi-oh-online-archive)
 
 * Yu-Gi-Oh! Online is 100% supported.
