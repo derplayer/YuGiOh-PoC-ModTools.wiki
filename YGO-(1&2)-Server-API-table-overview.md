@@ -1,3 +1,11 @@
+# Used Domains (YGO2)
+127.0.0.1 yugioh-online.net
+127.0.0.1 www.yugioh-online.net
+127.0.0.1 download.yugioh-online.net
+127.0.0.1 yugi-gate01.yugioh-online.net
+127.0.0.1 yugi-gate02.yugioh-online.net
+127.0.0.1 diamond.konami
+
 # Request API (Out)
 
 |YGO1 (2004-09)|YGO1 (2005-11)|YGO2 (2006-12)|YGO2 (2008-01)|
