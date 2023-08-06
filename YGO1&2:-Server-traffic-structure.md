@@ -27,5 +27,5 @@ The Yu-Gi-Oh 2 Online 2008 ver. has gigantic RTTI signature leaks, but also the 
 > * Content: "7A A0 5A 55 5A A5 5A 54 9A 87 E2 B0 41 7C CD 96 E0 53 FF D2 E0 9C 07 DA"
 > * recv parse secret key (005DA500)(from our tcp fake server) 
 > * validate length (not 0x00, not bigger than 0x24)(005DA56C)
-> * validate secret key ("ZUABCD") (modulo 4 & ^=)?
+> * validate secret key (0x5AA55A55) (modulo 4 & ^=)?
 > * auth failed (005DA6F0) return error code -50
