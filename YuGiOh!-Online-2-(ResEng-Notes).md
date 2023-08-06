@@ -9,6 +9,49 @@ At one time (late 2009, shutdown preparations for YGO3?) the [game server API du
 
 [20091217092639_list.txt](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/11939686/20091217092639_list.txt)
 
-# Bonus: YGO2 Decks
+# YGO2 Decks
 Recovered decks from YGO2 clients.
 [YGO2 Decks.zip](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/12042995/YGO2.Decks.zip)
+
+# Scene ID List (2008-11)
+1: login_boot_scene
+2: konami_splashscreen_scene
+3: korea_rating_splashscreen
+4: sub_409575
+5: login_info_box_scene
+6: login_userpass_scene
+7: create_player_profile_scene
+8: connect_to_lobby_scene
+9: create_avatar_scene
+10: UNKNOWN
+11: deck_editor_scene
+12: deck_editor_scene_alternative
+13: tournament_scene
+14: shop_scene
+15: debug_scene
+16: UNKNOWN
+17: user_pass_dialog_scene
+18: empty_debug_scene
+19: UNKNOWN
+20: map_viewer_debug_scene
+21: debug_npc_dialog_scene
+22: UNKNOWN
+23: UNKNOWN
+24: won_card_scene
+25: UNKNOWN
+26: debug_card_type_scene
+28: prepare_duel_stuff;
+29: duel_log_download_scene
+30: jankenscene
+31: UNKNOWN
+32: duel_log_download_scene_alternative
+33: duellog_upload_test_http
+34: START_DUEL (Mode 1)
+35: UNKNOWN
+36: UNKNOWN
+37: UNKNOWN
+38: card_trade_dialog_scene
+39: player_bin_related_scene
+40: tournament_price_scene
+41: colorgrade_debug_scene
+42: avatar_create_debug_scene
