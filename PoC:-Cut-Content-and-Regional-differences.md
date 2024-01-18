@@ -1,3 +1,6 @@
+# Cut content
+TODO
+
 # Regional differences (JTP USA/GER)
 Joey the Passion has various regional releases, that contain all languages. What many don't know is, that the files differ between the US and European release, due to additional development time. The executable and assets contain various fixes. The last version to release after the US was the German one (~6 weeks). So we will focus on that one. This version contains all fixes. Inbetween versions (like the france one are ignored)
 
