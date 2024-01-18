@@ -51,7 +51,8 @@ To fix this, you just need to remove the registry entries in `Computer\HKEY_LOCA
 
 ## Scene injection
 We can hack into the card list scene. 194/256 cards are enabled by default. Many have missing placeholder card asset art.
-https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/95e74b57-57e2-4b25-a2ce-72bdf7201086
+
+[Video](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/95e74b57-57e2-4b25-a2ce-72bdf7201086)
 
 The deck editor seems to crash in this version.
 
