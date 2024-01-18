@@ -1,8 +1,9 @@
-# Monster Card Attributes
+# Info
 `Archived from powerofchaosmodding.wikia.com (was deleted in 2020, i restored what was left) - credits to Goatcheese1230`
 
 INFO: You can also use the Kaiba Workstation to generate hex codes. Check out the home page of this wiki for links.
 
+# Monster Card Attributes
 Monster Cards information can be edited through using the files located in the data.dat where all the game information, including the card names, effects, attack, defence, levels and types are located. As well as some card images, game images and many more excluding the sound and music, which would be found in the voice.dat files.
 
 ## card_prop.bin
