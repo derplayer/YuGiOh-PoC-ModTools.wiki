@@ -3,7 +3,7 @@ Joey the Passion has various regional releases, that contain all languages. What
 
 INFO: "###" means that all regional sub-files are affected (to not write them all out here).
 
-## Files with differences (US vs GER)
+## Files with differences
 * joey_pc.exe (Contains many unknown changes and is compiled about two weeks later than the US one.)
 * exporter.exe (Unknown changes, major)
 * data\bin#\card_desc###.bin (Fixed many card desc. typos, etc. | JAPANESE VERSION unmodified)
