@@ -2,7 +2,7 @@
 [The page moved over to lostmedia Wiki for better visibility.](https://lostmediawiki.com/Yu-Gi-Oh_Online_(partially_found_defunct_online_game;_2004-2012))
 
 # API duel logs
-At one time (late 2009, shutdown preparations for YGO3?) the [game server API duel endpoint](https://web.archive.org/web/20091116092940/http://download.yugioh-online.net/duellogs/last/World/8/A/list.txt) was wrongly configured, and one world leaked duel replay data blobs (world 8/A, "global world") and those were captured by archive.org. One log contains 500 matches. (Funfact: The last YGO2 duel replay ever was preserved, LOL) Useful for server res eng?
+At one time (late 2009, launch preparations for YGO3) the [game server API duel endpoint](https://web.archive.org/web/20091116092940/http://download.yugioh-online.net/duellogs/last/World/8/A/list.txt) was wrongly configured, and one world leak duel replay data blobs (world 8/A, "global world") and those were captured by archive.org. One log contains 500 matches. Those replay data could be played, but we don't have a coresponding version for those replays. An attempt to play it in an older client will just crash the game.
 
 ![2023-07-03_21-03-03](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/82b10f06-a8c1-4958-8b27-28550b3d4c1a)
 ![2023-07-03_21-03-43](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/459f0bc7-db82-4d25-8861-98ab9a2cd62c)
