@@ -1,4 +1,4 @@
-=== Archived from powerofchaosmodding.wikia.com (was deleted in 2020, i restored what was left) - credits to Goatcheese1230 ===
+` Archived from powerofchaosmodding.wikia.com (was deleted in 2020, i restored what was left) - credits to Goatcheese1230`
 ----
 INFO: You can also use the Kaiba Workstation to generate hex codes. Check out the home page of this wiki for links.
 ----
