@@ -4,7 +4,7 @@ INFO: You can also use the Kaiba Workstation to generate hex codes. Check out th
 ----
 Monster Cards information can be edited through using the files located in the data.dat where all the game information, including the card names, effects, attack, defence, levels and types are located. As well as some card images, game images and many more excluding the sound and music, which would be found in the voice.dat files.
 
-== card_prop.bin ==
+## card_prop.bin
 This file contains the attributes of the monster cards. With this file, you can access the attack, defence, types, attack modifications, and attribute as well as the amount of stars the cards have. By extracting this file and opening it up, you'll see a lot of hex values etc. Each card has its own offset which could be searched for, to demonstrate, I'll use the offset 0000083A. This offset belongs to the monster Summoned Skull.
 
 
@@ -40,7 +40,7 @@ The defence hex value is 78. Now, lets go ahead and convert this to decimal.
 
 Summoned Skull has a defence of 1200. So you multiply the decimal by 10 and you'll get the defence points of the original card. If you want to change this value, simply convert the decimal to hexadecimal and you'll get the hex value to replace those two numbers. Open the game and the value of the defence will be changed. However, the attack points work in a different way, and does not calculate and convert the same way as the defence points.
 
-== Attack Points ==
+## Attack Points
 Attack points are added up using a simple method. The image below visualizes the hex value associated with the amount of points, followed by an explanation of how the hex amount is calculated for your attack.
 
 [[File:Attack.png|centre|thumb|402x402px]]
@@ -50,7 +50,7 @@ Easiest way to remember this, the attack adds up. First 2 rows are used for the 
 Special thanks to '''kiemkhach''' for this little example Excel Spreadsheet.
 [https://www.youtube.com/playlist?list=PLFjKV3y-QNnW-YM5q28Waeok1PYb7z1qh Download the Spreadsheet here!]
 
-The attacks are added up, working from the left to the right. As mentioned above, the first to rows of the attack points are added up, they are used in the AA hex code. The last colored row, are used in the Y section of the TY. Here's a little example of how it's done. Let's say I want my monster to have an attack of 2000 points, I add up 720 (also known as 9 in this case) and then a 0 since I don't want more added from the third row. So I get 90 as a hex value, this should be added in AA (So 78 '''&lt;u&gt;90&lt;/u&gt;''' 31 4C). Now we need to add the final row into our little code for Summoned Skull. Go ahead and add 1 to the 3&lt;u&gt;'''1'''&lt;/u&gt; (Which was added by default.)
+The attacks are added up, working from the left to the right. As mentioned above, the first to rows of the attack points are added up, they are used in the AA hex code. The last colored row, are used in the Y section of the TY. Here's a little example of how it's done. Let's say I want my monster to have an attack of 2000 points, I add up 720 (also known as 9 in this case) and then a 0 since I don't want more added from the third row. So I get 90 as a hex value, this should be added in AA (So 78 '''90''' 31 4C). Now we need to add the final row into our little code for Summoned Skull. Go ahead and add 1 to the 3**1** (Which was added by default.)
 
 Save the file, import it into your Yu-Gi-Oh! Power of Chaos game using one of the file extractors, with this, you can replace the card_prop.bin, and once done, return to your game. Now, your game should look like this.
 [[File:Ssmodded.png|centre|thumb|455x455px|
