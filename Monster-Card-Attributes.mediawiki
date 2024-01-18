@@ -56,3 +56,6 @@ Save the file, import it into your Yu-Gi-Oh! Power of Chaos game using one of th
 [[File:Ssmodded.png|centre|thumb|455x455px|
 
 And we're done. You have modded the card, note, I already modded the defence and attack. As well as the type of this card. More documentation to follow.]]Defence points are the simplest to do, use points of 000 (3 numbers) and convert it to hexadecimal. So if you'd want to have a defence of 2000, simply use 200 and convert it to hexadecimal from decimal, and you'll be on your way.
+
+# Card HEX
+![244442923-681d867f-9ff7-4971-b662-7c1414d00116](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/92506697-2942-4ba4-a75f-0ce9ee119dff)
