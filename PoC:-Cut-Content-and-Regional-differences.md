@@ -35,10 +35,13 @@ INFO: "###" means that all regional sub-files are affected (to not write them al
 * data\j\title\loadon_this_#.bmp
 * data\j\title\lv_#_down.bmp
 
+# Yu-Gi-Oh! Trial Ver.
+## Date check
+After 90 days, the game will stop to work. You will get an error message in Japanese.
 
-
-
-
+![2024-01-18_16-28-08](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/ea4590e9-a04d-4fff-8842-47875e36424e)
+OCR Translation:
+![2024-01-18_16-33-00](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/4c597e2d-5f89-4e1d-8d5c-4e80604f1f86)
 
 
 
