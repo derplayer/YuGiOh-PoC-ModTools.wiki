@@ -36,6 +36,8 @@ INFO: "###" means that all regional sub-files are affected (to not write them al
 * data\j\title\lv_#_down.bmp
 
 # Yu-Gi-Oh! Trial Ver.
+The trial version is an interesting piece of history. It predates the release of the first game by almost half a year. One could say it's basically a beta version, because all assets and code are there.
+
 ## Date check
 After 90 days, the game will stop to work. You will get an error message in Japanese.
 
@@ -47,8 +49,11 @@ OCR Translation:
 
 To fix this, you just need to remove the registry entries in `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\KONAMI\Yu-Gi-Oh! Power Of Chaos Trial`
 
+## Scene injection
+We can hack into the card list scene. 194/256 cards are enabled by default. Many have missing placeholder card asset art.
+https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/95e74b57-57e2-4b25-a2ce-72bdf7201086
 
-
+The deck editor seems to crash in this version.
 
  
 
