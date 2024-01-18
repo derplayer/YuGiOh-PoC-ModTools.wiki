@@ -45,7 +45,7 @@ OCR Translation:
 
 ![2024-01-18_16-33-58](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/c54fa9c9-87cb-427a-827a-21a048c215bf)
 
-
+To fix this, you just need to remove the registry entries in `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\KONAMI\Yu-Gi-Oh! Power Of Chaos Trial`
 
 
 
