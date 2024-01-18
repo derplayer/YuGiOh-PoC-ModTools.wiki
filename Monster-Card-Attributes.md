@@ -48,7 +48,7 @@ Attack points are added up using a simple method. The image below visualizes the
 Easiest way to remember this, the attack adds up. First 2 rows are used for the AA (Or attack score which are located after DD or Defence as mentioned above.
 
 Special thanks to '''kiemkhach''' for this little example Excel Spreadsheet.
-[https://www.youtube.com/playlist?list=PLFjKV3y-QNnW-YM5q28Waeok1PYb7z1qh Download the Spreadsheet here!]
+[calculate.atk.def.xlsx](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/13977662/calculate.atk.def.xlsx)
 
 The attacks are added up, working from the left to the right. As mentioned above, the first to rows of the attack points are added up, they are used in the AA hex code. The last colored row, are used in the Y section of the TY. Here's a little example of how it's done. Let's say I want my monster to have an attack of 2000 points, I add up 720 (also known as 9 in this case) and then a 0 since I don't want more added from the third row. So I get 90 as a hex value, this should be added in AA (So 78 '''90''' 31 4C). Now we need to add the final row into our little code for Summoned Skull. Go ahead and add 1 to the 3**1** (Which was added by default.)
 
