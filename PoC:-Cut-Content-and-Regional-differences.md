@@ -40,6 +40,7 @@ INFO: "###" means that all regional sub-files are affected (to not write them al
 After 90 days, the game will stop to work. You will get an error message in Japanese.
 
 ![2024-01-18_16-28-08](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/ea4590e9-a04d-4fff-8842-47875e36424e)
+
 OCR Translation:
 
 ![2024-01-18_16-33-58](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/c54fa9c9-87cb-427a-827a-21a048c215bf)
