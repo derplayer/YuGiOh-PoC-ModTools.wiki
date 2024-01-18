@@ -1,3 +1,6 @@
+# Info
+All patches and addresses here are only meant to be used on the JTP v1.1 GER exe by Genesis!
+
 # Stage 1
 
 **DDraw Init Resolution Patch**
