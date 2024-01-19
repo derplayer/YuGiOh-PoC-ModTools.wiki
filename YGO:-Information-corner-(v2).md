@@ -16,7 +16,7 @@ At one time (late 2009, launch preparations for YGO3) the [game server API duel 
 Recovered decks from YGO2 clients.
 [YGO2 Decks.zip](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/12042995/YGO2.Decks.zip)
 
-# Scene ID List (2008-11)
+# Scene ID List (2008-11, names are thought up)
 * 1: login_boot_scene
 * 2: konami_splashscreen_scene
 * 3: korea_rating_splashscreen
