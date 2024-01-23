@@ -28,3 +28,20 @@ one is enough and will be used as a fallback when other one is not there but sel
 #### NOTES
 - Assuming 4 Channel Image Format (RGBA)
 - LZSS compression (code in repo for decompression)`
+
+### YaneSDK engine gfx effects
+
+#### YaneSDK sdk examples
+
+https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/d9672ca9-1298-45f0-a990-988051ed7952
+
+#### Power of Chaos
+
+https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/a3ac14e9-287d-4599-bb3a-7a1f953738c2
+
+https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/30e6de13-99a2-4f07-b531-8a5483483a6f
+
+
+
+
+
