@@ -73,7 +73,7 @@ Every entry has a fixed size of `0x40 - 64` bytes.
 Contains all the card properties like ATK, DEF, TYPE, etc. `4 bytes` per card entry.
 
 ## card_sort###.bin
-`TODO: UNKNOWN, contains ids?`
+`TODO: UNKNOWN, could be flags related to sorting in deck edit`
 
 ## dlg_indx###.bin
 Contains pointer table to the dlg_text###.bin strings. Every pointer is 4 bytes long.
