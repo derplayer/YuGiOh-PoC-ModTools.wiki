@@ -34,6 +34,9 @@ Example entry (Card Name, Internal Card ID, Card ID, Card graphic filename):
 token_sl.bmp
 ```
 
+## card_indx###.bin
+Contains pointer table to the card_desc###.bin strings. Every pointer is 4 bytes long.
+
 ## card_desc###.bin
 Contains card description strings in (cp-1252) encoding. Japanese variant is encoded in SJIS.
 Strings are null terminated. - `0x00`
@@ -49,9 +52,6 @@ Contains the "real" card ID as a decimal number. 2 bytes long and unsigned. The 
 SDY001.bmp
 ```
 The first entry value of the file is `65535 - 0xFFFF`, because it's a dummy entry used for the backside graphic of the card. 
-
-## card_indx###.bin
-Contains pointer table to the card_desc###.bin strings. Every pointer is 4 bytes long.
 
 ## card_intid.bin
 The "internal" card ID. One could say it's a "security by obscurity" anti-feature.
@@ -73,8 +73,16 @@ Every entry has a fixed size of `0x40 - 64` bytes.
 Contains all the card properties like ATK, DEF, TYPE, etc. `4 bytes` per card entry.
 
 ## card_sort###.bin
+`TODO: UNKNOWN, contains ids?`
+
 ## dlg_indx###.bin
+Contains pointer table to the dlg_text###.bin strings. Every pointer is 4 bytes long.
+
 ## dlg_text###.bin
+Contains dialog popup strings (`like when you tribute summon`) in (cp-1252) encoding. Japanese variant is encoded in SJIS.
+Strings are null terminated. - `0x00`
+Line break seems to be double null terminator - `0x0000`
+Pointers for every string are in the matching `dlg_text###.bin` file, so it's all a bit redundant.
 
 # YGA File Format
 
