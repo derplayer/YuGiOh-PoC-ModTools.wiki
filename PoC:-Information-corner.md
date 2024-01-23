@@ -85,9 +85,9 @@ Line break seems to be double null terminator - `0x0000`
 Pointers for every string are in the matching `dlg_text###.bin` file, so it's all a bit redundant.
 
 # Hardcoded effects in EXE
-Forbidden & Limited Banlist - [https://www.youtube.com/watch?v=yCyuiQWeIhI](https://www.youtube.com/watch?v=yCyuiQWeIhI)
-Card effect code
-and more...
+* Forbidden & Limited Banlist - [https://www.youtube.com/watch?v=yCyuiQWeIhI](https://www.youtube.com/watch?v=yCyuiQWeIhI)
+* Card effect code
+* and more...
 
 # YGA File Format
 
