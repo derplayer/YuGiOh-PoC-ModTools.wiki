@@ -15,6 +15,46 @@ Notes
 * data.dat/Voice/joey/[language]
 one is enough and will be used as a fallback when other one is not there but selected over region.dat
 
+### BIN/TXT files
+TODO, wip...
+
+#### list_card.txt
+Not in the bin folder (`data\card\list_card.txt`) but contains data from the binaries and assigns information.
+The commented out data is unused, was used probably at development just to look up faster stuff.
+The file assigns a card image to the "Internal ID" from `card_intid.bin`. Starts at ID `0000` and ends at ID `1114` in JTP.
+
+Example entry (Card Name, Internal Card ID, Card ID, Card graphic filename):
+```
+//	Slime Token
+//	1114:[1923]
+token_sl.bmp
+```
+
+#### card_desc###.bin
+Contains card description strings in (cp-1252) encoding. Japanese variant is encoded in SJIS.
+Strings are null terminated. - `0x00`
+Line break seems to be double null terminator - `0x0000`
+
+#### card_id.bin
+Contains the "real" card ID as a decimal number. 2 bytes long and unsigned. The ID is probably how the card was internal tracked in databases between all games?
+`Mystical Elf` as example has the ID `0001`, but the real ID is `0842`. The ID also appears in list_card.txt.
+```
+//	Mystical Elf
+//	0842:[0001]
+SDY001.bmp
+```
+The first entry value of the file is `65535 - 0xFFFF`, because it's a dummy entry used for the backside graphic of the card. 
+
+#### card_indx###
+#### card_intid.bin
+#### card_name###.bin
+#### card_pack.bin
+#### card_pass.bin
+#### card_prop.bin
+#### card_sort###.bin
+#### dlg_indx###.bin
+#### dlg_text###.bin
+
 ### YGA File Format
 
 #### HEADER
