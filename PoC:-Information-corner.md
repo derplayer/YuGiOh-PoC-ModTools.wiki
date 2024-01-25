@@ -93,7 +93,7 @@ Structure of the file follows the list_card.txt card list, each card's status is
 It is also interesting to note that AI decks can use cards regardless of their status in this list, the only important thing is the engine's ability to properly execute the card's effect.
 
 Notes on card functionality
-In general, vanilla monsters have no problems and most effect cards will work in all three games (if Yugi 2.0 is presumed) but even with the upgrade of the Kaiba engine, Yugi 2.0 will crash on all banishing effects. That can be fixed however by adding the required files for banishing animation, field element and list to Yugi based mimicking the same functionality in Kaiba. That will enable all banish effect in Yugi (except for the banish sound, even if it's put in the correct folder, the game doesn't play it)
+In general, vanilla monsters have no problems and most effect cards will work in all three games (if Yugi 2.0 is presumed) but even with the upgrade of the Kaiba engine, Yugi 2.0 will crash on all banishing effects. That can be fixed however by adding the required files for banishing animation, field element and list to Yugi mimicking the same functionality in Kaiba. That will enable all banish effect in Yugi (except for the banish sound, even if it's put in the correct folder, the game doesn't play it)
 
 Effects that require the selection of attribute or type will not work in Yugi 2.0 or Kaiba. It seems neither of those games shipped with the mechanics implemented in the engine.
 
