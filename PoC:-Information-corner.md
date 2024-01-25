@@ -62,7 +62,66 @@ Contains the card name strings (duh).
 Every entry has a fixed size of `0x40 - 64` bytes.
 
 ## card_pack.bin
-`TODO: Put the infos from the discussion thread here.` [Link](https://github.com/derplayer/YuGiOh-PoC-ModTools/discussions/3) 
+The file defines which cards are enabled in which of the three games fully. In principle, all three games have the same cards database which contains 1114 card out of which 8 are not meant to be played: the three Egyptian God Cards, presumably because there weren't even playable in the OCG/TCG at the time, 4 token cards used by token generating effects and 1 lore card being Glory of the King's Hand from Duelist Kingdom. Adding to that, 4 cards are unifnished in all three games - Blank spell, Obnoxious Celtic Guard, Swift Gaia the Fierce Knight and Masked Beast Des Gardius.
+
+It seems they started with the full card list and then gradually enabled and programmed their effects as the games were released. By the time Joey released, the final enabled card pool was 771. Most of the remaining cards were OCG exclusive at the time of release however there were some other like Alligator's Sword Dragon that were also OCG exclusive yet they were part of the enabled card pool.
+
+The interesting part is, all the disabled cards, including the 3 unfinished monsters are fully functional in the Joey engine, some even down to Yugi 2.0 (Yugi updated by the Kaiba Engine)
+
+Structure of the file follows the list_card.txt card list, each card's status is defined by a 4 number string without any breaks or spaced between cards and has the following syntax
+
+00 00 - Fully disabled
+01 00 - Featured in Yugi only
+02 00 - Featured in Kaiba only
+03 00 - Featured in Yugi and Kaiba
+04 00 - Featured in Joey only
+05 00 - Featured in Yugi and Joey
+06 00 - Featured in Kaiba and Joey
+07 00 - Featured in all games.
+
+It is also interesting to note that AI decks can use cards regardless of their status in this list, the only important thing is the engine's ability to properly execute the card's effect.
+
+Notes on card functionality
+In general, vanilla monsters have no problems and most effect cards will work in all three games (if Yugi 2.0 is presumed) but even with the upgrade of the Kaiba engine, Yugi 2.0 will crash on all banishing effects. That can be fixed however by adding the required files for banishing animation, field element and list to Yugi based mimicking the same functionality in Kaiba. That will enable all banish effect in Yugi (except for the banish sound, even if it's put in the correct folder, the game doesn't play it)
+
+Effects that require the selection of attribute or type will not work in Yugi 2.0 or Kaiba. It seems neither of those games shipped with the mechanics implemented in the engine.
+
+Various other effects also do not work at all or have various states of incomplete animations/effects in Yugi 2.0 and Kaiba. A good example of what I mean is Dragonic Attack. It can be equipped only to a Warrior-type, it does give the boost however the effect of changing the Warrior monster into a Dragon causes the card to self-destruct. Dark Necrofear has his full effect but the equipping animation is bugged and it ends up being invisible in your s/t zone.
+
+This is the current list of them done by ingame testing:
+Fusion Gate
+Magic-Arm Shield
+Morphing Jar 2
+Chosen One
+Magical Hats
+Cold Wave
+Dragonic Attack
+Earthshaker
+Fire Sorcerer
+DNA Surgery
+Ground Collapse
+Inspection
+Appropriate
+Forced Requisition
+Parasite Paracide
+Dimensionhole
+The Regulation of Tribe
+Scroll of Bewitchment
+Prohibition
+Shift
+Rigorous Reaver
+Major Riot
+Sword Hunter
+Multiply
+Dark Necrofear
+
+Working but*
+*Card of Safe Return (But triggers for both graveyards)
+*Jam Breeding Machine (But prevents tribute setting)
+*Bazoo the Soul-Eater (Working as it should but the in game query says "opponent's" instead of "your" graveyard so the card is functional but the ingame dialogue isn't)
+*Dark Magic Curtain (But also prevents setting monsters)
+*Kycoo the Ghost Destroyer (Removes only monsters, that is the appropriate effect but the description of the card sticks with the first TCG mistranslation of removing any card, I would consider it fully functional with an error in the effect description)
+*Tornado Bird (Effect works, but the effect dialogue is wrong)
 
 ## card_pass.bin
 `TODO: UNKNOWN`
@@ -73,7 +132,7 @@ Every entry has a fixed size of `0x40 - 64` bytes.
 Contains all the card properties like ATK, DEF, TYPE, etc. `4 bytes` per card entry.
 
 ## card_sort###.bin
-`TODO: UNKNOWN, could be flags related to sorting in deck edit`
+This file is related to the card sorting in Deck editor and Card list. All three games seem to have native capability to sort cards by ATK/DEF values, attribute, type...etc which is reflected by cards being properly sorted by those values even after you completely change their stats. Names however are a completely different thing and this file defines their sorting by names in all available languages in the game. 
 
 ## dlg_indx###.bin
 Contains pointer table to the dlg_text###.bin strings. Every pointer is 4 bytes long.
