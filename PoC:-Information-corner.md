@@ -79,7 +79,7 @@ It seems they started with the full card list and then gradually enabled and pro
 
 The interesting part is, all the disabled cards, including the 3 unfinished monsters are fully functional in the Joey engine, some even down to Yugi 2.0 (Yugi updated by the Kaiba Engine)
 
-Structure of the file follows the list_card.txt card list, each card's status is defined by a 4 number string without any breaks or spaced between cards and has the following syntax
+Structure of the file follows the list_card.txt card list, each card's status is defined by a 4 number string without any breaks or spaces between cards and has the following syntax
 
 * 00 00 - Fully disabled
 * 01 00 - Featured in Yugi only
