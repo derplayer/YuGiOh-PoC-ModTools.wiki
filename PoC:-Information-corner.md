@@ -62,7 +62,18 @@ Contains the card name strings (duh).
 Every entry has a fixed size of `0x40 - 64` bytes.
 
 ## card_pack.bin
-The file defines which cards are enabled in which of the three games fully. In principle, all three games have the same cards database which contains 1114 card out of which 8 are not meant to be played: the three Egyptian God Cards, presumably because there weren't even playable in the OCG/TCG at the time, 4 token cards used by token generating effects and 1 lore card being Glory of the King's Hand from Duelist Kingdom. Adding to that, 4 cards are unifnished in all three games - Blank spell, Obnoxious Celtic Guard, Swift Gaia the Fierce Knight and Masked Beast Des Gardius.
+The file defines which cards are enabled in which of the three games fully. In principle, all three games have the same card database which contains 1114 cards.
+
+8 of those are not meant to be played: 
+* the three Egyptian God Cards, presumably because there weren't even playable in the OCG/TCG at the time
+* 4 token cards used by token generating effects
+* 1 lore card being Glory of the King's Hand from Duelist Kingdom.
+
+Adding to that, 4 cards are unifnished in all three games 
+* Blank spell
+* Obnoxious Celtic Guard
+* Swift Gaia the Fierce Knight
+* Masked Beast Des Gardius.
 
 It seems they started with the full card list and then gradually enabled and programmed their effects as the games were released. By the time Joey released, the final enabled card pool was 771. Most of the remaining cards were OCG exclusive at the time of release however there were some other like Alligator's Sword Dragon that were also OCG exclusive yet they were part of the enabled card pool.
 
