@@ -70,14 +70,14 @@ The interesting part is, all the disabled cards, including the 3 unfinished mons
 
 Structure of the file follows the list_card.txt card list, each card's status is defined by a 4 number string without any breaks or spaced between cards and has the following syntax
 
-00 00 - Fully disabled
-01 00 - Featured in Yugi only
-02 00 - Featured in Kaiba only
-03 00 - Featured in Yugi and Kaiba
-04 00 - Featured in Joey only
-05 00 - Featured in Yugi and Joey
-06 00 - Featured in Kaiba and Joey
-07 00 - Featured in all games.
+* 00 00 - Fully disabled
+* 01 00 - Featured in Yugi only
+* 02 00 - Featured in Kaiba only
+* 03 00 - Featured in Yugi and Kaiba
+* 04 00 - Featured in Joey only
+* 05 00 - Featured in Yugi and Joey
+* 06 00 - Featured in Kaiba and Joey
+* 07 00 - Featured in all games.
 
 It is also interesting to note that AI decks can use cards regardless of their status in this list, the only important thing is the engine's ability to properly execute the card's effect.
 
@@ -89,39 +89,39 @@ Effects that require the selection of attribute or type will not work in Yugi 2.
 Various other effects also do not work at all or have various states of incomplete animations/effects in Yugi 2.0 and Kaiba. A good example of what I mean is Dragonic Attack. It can be equipped only to a Warrior-type, it does give the boost however the effect of changing the Warrior monster into a Dragon causes the card to self-destruct. Dark Necrofear has his full effect but the equipping animation is bugged and it ends up being invisible in your s/t zone.
 
 This is the current list of them done by ingame testing:
-Fusion Gate
-Magic-Arm Shield
-Morphing Jar 2
-Chosen One
-Magical Hats
-Cold Wave
-Dragonic Attack
-Earthshaker
-Fire Sorcerer
-DNA Surgery
-Ground Collapse
-Inspection
-Appropriate
-Forced Requisition
-Parasite Paracide
-Dimensionhole
-The Regulation of Tribe
-Scroll of Bewitchment
-Prohibition
-Shift
-Rigorous Reaver
-Major Riot
-Sword Hunter
-Multiply
-Dark Necrofear
+* Fusion Gate
+* Magic-Arm Shield
+* Morphing Jar 2
+* Chosen One
+* Magical Hats
+* Cold Wave
+* Dragonic Attack
+* Earthshaker
+* Fire Sorcerer
+* DNA Surgery
+* Ground Collapse
+* Inspection
+* Appropriate
+* Forced Requisition
+* Parasite Paracide
+* Dimensionhole
+* The Regulation of Tribe
+* Scroll of Bewitchment
+* Prohibition
+* Shift
+* Rigorous Reaver
+* Major Riot
+* Sword Hunter
+* Multiply
+* Dark Necrofear
 
 Working but*
-*Card of Safe Return (But triggers for both graveyards)
-*Jam Breeding Machine (But prevents tribute setting)
-*Bazoo the Soul-Eater (Working as it should but the in game query says "opponent's" instead of "your" graveyard so the card is functional but the ingame dialogue isn't)
-*Dark Magic Curtain (But also prevents setting monsters)
-*Kycoo the Ghost Destroyer (Removes only monsters, that is the appropriate effect but the description of the card sticks with the first TCG mistranslation of removing any card, I would consider it fully functional with an error in the effect description)
-*Tornado Bird (Effect works, but the effect dialogue is wrong)
+* Card of Safe Return (But triggers for both graveyards)
+* Jam Breeding Machine (But prevents tribute setting)
+* Bazoo the Soul-Eater (Working as it should but the in game query says "opponent's" instead of "your" graveyard so the card is functional but the ingame dialogue isn't)
+* Dark Magic Curtain (But also prevents setting monsters)
+* Kycoo the Ghost Destroyer (Removes only monsters, that is the appropriate effect but the description of the card sticks with the first TCG mistranslation of removing any card, I would consider it fully functional with an error in the effect description)
+* Tornado Bird (Effect works, but the effect dialogue is wrong)
 
 ## card_pass.bin
 `TODO: UNKNOWN`
