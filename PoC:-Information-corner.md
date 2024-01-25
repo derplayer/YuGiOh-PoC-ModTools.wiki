@@ -129,7 +129,7 @@ This is the current list of them done by ingame testing:
 Working but*
 * Card of Safe Return (But triggers for both graveyards)
 * Jam Breeding Machine (But prevents tribute setting)
-* Bazoo the Soul-Eater (Working as it should but the in game query says "opponent's" instead of "your" graveyard so the card is functional but the ingame dialogue isn't)
+* Bazoo the Soul-Eater (Working as it should but the in game query says "opponent's" instead of "your" graveyard so the card is functional but the ingame dialogue isn't correct)
 * Dark Magic Curtain (But also prevents setting monsters)
 * Kycoo the Ghost Destroyer (Removes only monsters, that is the appropriate effect but the description of the card sticks with the first TCG mistranslation of removing any card, I would consider it fully functional with an error in the effect description)
 * Tornado Bird (Effect works, but the effect dialogue is wrong)
