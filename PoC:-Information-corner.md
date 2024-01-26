@@ -64,13 +64,13 @@ Every entry has a fixed size of `0x40 - 64` bytes.
 ## card_pack.bin
 The file defines which cards are enabled in which of the three games fully. In principle, all three games have the same card database which contains 1114 cards.
 
-8 of those are not meant to be played: 
-* the three Egyptian God Cards, presumably because there weren't even playable in the OCG/TCG at the time
+Nine of those are not meant to be played: 
+* 1 Blank spell
+* 3 Egyptian God Cards, presumably because there weren't even playable in the OCG/TCG at the time
 * 4 token cards used by token generating effects
 * 1 lore card being Glory of the King's Hand from Duelist Kingdom.
 
-Adding to that, 4 cards are unifnished in all three games 
-* Blank spell
+Adding to that, three cards are unfinished in all three games 
 * Obnoxious Celtic Guard
 * Swift Gaia the Fierce Knight
 * Masked Beast Des Gardius.
