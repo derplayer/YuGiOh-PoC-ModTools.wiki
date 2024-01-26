@@ -75,7 +75,7 @@ Adding to that, three cards are unfinished in all three games
 * Swift Gaia the Fierce Knight
 * Masked Beast Des Gardius.
 
-It seems they started with the full card list and then gradually enabled and programmed their effects as the games were released. By the time Joey released, the final enabled card pool was 771. Most of the remaining cards were OCG exclusive at the time of release however there were some other like Alligator's Sword Dragon that were also OCG exclusive yet they were part of the enabled card pool.
+It seems they started with the full card list and then gradually enabled and programmed their effects as the games were released. By the time Joey released, the final enabled card pool was 771. Most of the remaining cards were OCG exclusive at the time of release however there were some other like Alligator's Sword Dragon that were also OCG exclusive yet they were part of the enabled card pool. On the other hand, Black Luster Soldier and his ritual were already released in the TGC and yet it is not part of the overall trilogy card pool so there's not apparent rule behind the chosen 771.
 
 The interesting part is, all the disabled cards, including the 3 unfinished monsters are fully functional in the Joey engine, some even down to Yugi 2.0 (Yugi updated by the Kaiba Engine)
 
