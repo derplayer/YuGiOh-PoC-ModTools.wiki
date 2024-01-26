@@ -62,7 +62,7 @@ Contains the card name strings (duh).
 Every entry has a fixed size of `0x40 - 64` bytes.
 
 ## card_pack.bin
-The file defines which cards are enabled in which of the three games fully. In principle, all three games have the same card database which contains 1114 cards.
+The file defines which cards are enabled in which of the three games. In principle, all three games have the same card database which contains 1114 cards.
 
 Nine of those are not meant to be played: 
 * 1 Blank spell
