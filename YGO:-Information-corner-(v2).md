@@ -1,6 +1,113 @@
 # Assets & Updates
 [The page moved over to lostmedia Wiki for better visibility.](https://lostmediawiki.com/Yu-Gi-Oh_Online_(partially_found_defunct_online_game;_2004-2012))
 
+# Update changelog
+Machine translated from japanese.
+```
+2009-12-28 Continuation: Announcement Regarding Acquisition Card for Seventh Consecutive Gunslinging Win
+2009-12-25 Announcement: Notification about the acquisition card for the 7th Gunslinging win in a row
+2009-12-22 Adding booster pass points!
+2009-12-19 Downloading the beta test version of DUELACCELERATOR
+2009-12-09 CHAMPIONSHIPWINTER2009 result announcement!
+2009-10-26 CHAMPIONSHIPWINTER2009 is held!
+2009-10-21 About the Windows7 operation guarantee
+2009-10-09 Ultimate Match is now open...
+2009-09-11 Banned and Restricted Cards have been updated!
+2009-09-11 TP Ranking Season 11 has started!
+2009-09-08 CHAMPIONSHIPSUMMER2009 results announced!
+2009-08-06 Please be careful with your user ID and password!
+2009-07-10 Ultimate Match is now open...!
+2009-05-15 Banned and Restricted Cards have been updated!
+2009-05-15 TP Ranking Season 10 has started!
+2009-05-07 Result of CHAMPIONSHIPSPRING2009 announced!
+2009-04-28 Ultimate Match is Open...
+2009-04-15 Anniversary Trial 50 held!
+2009-01-16 Banned and Restricted Cards have been updated!
+2009-01-16 TP Ranking Season 9 has started!
+2009-01-15 Notice about the server connection problem on January 15, 2009
+2009-01-13 Notice about the Evolution Match not being held
+2009-01-13 Ultimate Match was held...
+2009-01-06 Announcement of CHAMPIONSHIPWINTER2008 results!
+2008-12-12 Fixed bugs
+2008-11-05 November 5 "DUELPASS150 Purchase Screen" and "New User ID Registration Screen" fixed.
+2008-09-26 Pack 48 is released!
+2008-09-12 Banned and restricted cards updated!
+2008-09-12 TP Ranking Season 8 is now available!
+2008-09-08 TP Ranking Season 7 end date changed!
+2008-09-05 CHAMPIONSHIPSUMMER2008 results announced!
+2008-08-29 Disconnection during the event
+2008-08-28 Ultimate Match Open...
+2008-08-07 Update Duel Server
+2008-07-31 Anniversary... 2008-07-31 Anniversary...
+2008-07-23 Anniversary... 2008-07-23 Anniversary... 2008-07-23 Anniversary... 2008-07-23 Anniversary..!
+2008-07-14 CHAMPIONSHIPSUMMER2008 will be held!
+2008-05-30 Simultaneous action against violators of the Terms and Conditions
+2008-05-30 May 30 Pack 47 is released!
+2008-05-23 New CPU character added!
+2008-05-09 Banned and Restricted Cards updated!
+2008-05-09 TP Ranking Season 7 is now available!
+2008-04-15 CHAMPIONSHIPSPRING2008 ends!
+2008-04-02 ■Notices for the World Tournament ■
+2008-02-28 Addition of CPU Character!
+2008-02-22 Bug of application error during duel log playback
+2008-02-22 Release of Pack 46!
+2008-01-29 Regarding the results of the draw in the Gun Sling held on January 25-27, 2008
+2008-01-28 New event "Evolution Match"!
+2008-01-25 New CPU character entry!
+2008-01-18 Addition of team function!
+2008-01-04 Fixed the problem of disconnection from the Duel Server!
+2008-01-04 TP Ranking Season 6 started on January 4, 2008!
+2007-12-28 Banned and restricted cards revised!
+2007-12-07 Preliminary Round of CHAMPIONSHIPWINTER2007 to be held on December 7, 2007 from 10:00 a.m.
+2007-11-27 The preliminary round of CHAMPIONSHIPWINTER2007 will be held on November 27, 2007 from 0:00.
+2007-11-22 [Completed] TP Calculation for Gunslinging on November 2-4, 2007
+2007-11-22 November 22nd Pack 45 is released!
+2007-11-17 [Completed] Tournament for Japan/Korea Competition at JUMPFESTA 2008!
+2007-11-16 [Apology] Calculation of TP for Gunslinging on November 2-4, 2007
+2007-11-12 [Continued] Calculation of TP for Gunslinging on November 2-4, 2007
+2007-11-09 Calculation of TP for Gunslinging on November 2-4, 2007
+2007-11-02 Update of Duel Server
+2007-10-22 Jump Festa Japan-Korea Competitive Tournament Event Page is now available
+2007-10-22 Anniversary Trial is held!
+2007-10-12 About Mileage Points
+2007-09-27 Actions taken against players found to be manipulating TP
+2007-09-13 Revision of Banned and Restricted Cards on September 13, 2007
+2007-09-12 Player Results
+2007-09-07 CPU character appeared!
+2007-09-04 CHAMPIONSHIPSUMMER2007 ended!
+2007-08-27 The screen is not displayed properly
+2007-08-23 Duel with CPU Character
+2007-08-17 August 17th Pack 44 is released!
+2007-08-10 Unable to log in to the World Tournament Lobby
+2007-08-07 Changes in the Results of the 2nd Preliminary Round
+2007-08-03 August 3rd Program updated!
+2007-08-02 Updated Program for August 2nd
+2007-07-31 Program updated
+2007-07-18 Updated list of stores handling Duel Pass
+2007-07-17 Updated the program
+2007-07-02 Notification of operation on Windows Vista
+2007-06-25 Program updated
+2007-06-22 Pack 43 was released!
+2007-06-13 Program updated!
+2007-06-11 Installer updated!
+2007-05-24 Banned and restricted cards were revised.
+2007-05-15 Bug in the selection of commands
+2007-05-07 Regarding "The Gun Through the Door of Hell
+2007-04-27 Grand Opening of "Yu-Gi-Oh KONAMI General Site"!
+2007-04-24 CHAMPIONSHIPSPRING2007 Winner Chosen!
+2007-04-20 New Duel Pass is released!
+2007-04-13 Pack 40 is released!
+2007-04-06 Update at 19:50!
+2007-03-30 Pack 39 is released!
+2007-03-16 New Pack 38 is released!
+2007-03-02 The reservation page for the World Convention is now open!
+2007-02-02 Pack 35 was released!
+2007-01-31 Yu-Gi-Oh! Online Events, Gunslinging and Trials have evolved!
+2007-01-26 "Yu-Gi-Oh! ONLINEDUELEVOLUTION" is now available for Windows(R) Vista environment.
+2007-01-26 About "Treasures of the Kings" and "Spirit Monsters
+2007-01-16 Suspicious e-mail asking for user ID and password
+```
+
 # API duel logs
 At one time (late 2009, launch preparations for YGO3) the [game server API duel endpoint](https://web.archive.org/web/20091116092940/http://download.yugioh-online.net/duellogs/last/World/8/A/list.txt) was wrongly configured, and one world leak duel replay data blobs (world 8/A, "global world") and those were captured by archive.org. One log contains 500 matches. Those replay data could be played, but we don't have a coresponding version for those replays. An attempt to play it in an older client will just crash the game.
 
