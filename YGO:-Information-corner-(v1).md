@@ -1556,3 +1556,281 @@ Cards that are in the client data and will be in the tournament promo: Obelisk, 
 Allow the use of frequent flyer miles to exchange for cards. Gunslingers and extinguished cards will probably go to the mileage eventually.
 The new card is Newt (Mileage 30)
 ```
+
+## Changelog (beta phase)
+```
+- Thank you for your cooperation to our beta testers. We look forward to working with you after the official service starts.
+
+- 2005/03/28 9:00 JST
+Official service start date and time
+Regarding the transition to the official service
+Difference between beta test and official service
+
+- 2005/03/14 22:00 JST
+There was a problem with the Internet connection during the following time.
+It has been restored now.
+We apologize for any inconvenience caused.
+2005/03/14 21:38 JST - 2005/03/14 21:49 JST
+
+- 2005/03/14 20:00
+The GM event has ended!
+Thank you very much for your participation.
+We apologize to those who were not able to play with the GMs.
+
+- 2005/03/11 23:00
+Beta Pack 9 was added.
+One of the conditions for the appearance of Beta Pack 9 is that the "Total Duel Count" in your profile must be 161 or higher.
+
+- 2005/03/11 23:00
+Emergency maintenance of the game server was carried out during the following time.
+We apologize for any inconvenience caused.
+2005/03/11 19:00 JST - 2005/03/11 19:30 JST
+
+- 2005/03/10 22:30 JST
+The maintenance scheduled for March 11, 2005 11:00 JST will be canceled.
+The service will be available as usual during this period.
+
+- 2005/03/07 9:00 JST
+GM Event will be held!
+Please see here for details.
+
+- 2005/03/04 22:00 JST
+Web page for Spain is now available.
+
+- 2005/03/02 12:00 JST
+Web page for UK is now available.
+Web page for Italy is now available.
+Web page for Oceania is now available.
+Royal Decree" is changed from a banned card to a restricted card.
+
+- 2005/02/25 10:30 JST
+Beta Pack 8 is added.
+One of the conditions for the appearance of Beta Pack 8 is that the "Total Duel Count" in the profile must be 141 or more.
+
+Thursday, February 24, 2005 17:00 JST
+Maintenance will be carried out.
+Please note that you will not be able to connect to the game servers during the maintenance.
+The maintenance time will be as follows
+Friday, February 25, 2005 10:00 JST - Friday, February 25, 2005 10:30 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+- February 17, 2005 Thursday 17:00 JST
+Maintenance will be performed.
+Please note that you will not be able to connect to the game server during the maintenance.
+The maintenance time will be as follows
+Friday, February 18, 2005 10:00 JST - Friday, February 18, 2005 10:30 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+- February 14, 2005 Monday 21:00 JST
+Japanese Free Lobby-A was down twice during the following time.
+February 14, 2005 Monday 20:30 JST - February 14, 2005 Monday 20:45 JST
+We deeply apologize for any inconvenience this may have caused to our users.
+
+- Thursday, February 10, 2005 11:00 JST
+Beta Pack 7 has been added.
+　One of the conditions for the appearance of Beta Pack 3 is that the "Total Duel Count" in the profile must be 61 or more.
+　One of the conditions for the appearance of Beta Pack 4 is to have "Total Duel Count" of 201 or more in your profile.
+　One of the conditions for the appearance of Beta Pack 5 is to have 81 or more "Total Duel Count" in your profile.
+　One of the conditions for the appearance of Beta Pack 6 is to have 101 or more "Total Duel Count" in your profile.
+　One of the conditions for the appearance of Beta Pack 7 is that the "Total Duel Count" of the profile must be 121 or more.
+　*The conditions are also determined by parameters other than "Total Duel Count," but the details are secret.
+　*If you are playing duels for the sole purpose of collecting cards, you may not get a pack.
+
+- February 5, 2005 Saturday 12:00 JST
+February 4, 2005, 22:00-22:30 JST: There was a phenomenon that it was difficult to connect to Japanese Free A. The problem has been restored now.
+It is now restored.
+Feb. 5, 2005 Saturday 5:00~9:00 JST There was a phenomenon that it was difficult to connect to the server.
+The problem has been resolved.
+We deeply apologize for the inconvenience caused.
+We will be performing maintenance.
+Please note that you will not be able to connect to the game server during the maintenance.
+The scheduled maintenance time is as follows
+February 5, 2005 Saturday 14:00 JST - February 5, 2005 Saturday 16:00 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+- Friday, January 28, 2005 12:15 JST
+
+1. beta pack 6 has been added.
+　One of the conditions for the appearance of Beta Pack 6 is that the "Total Duel Count" in the profile must be 101 or higher.
+　*The condition is also determined by parameters other than "Total Duel Count", but the details are secret.
+
+2. "One Card Limit Lobby" is added.
+　Players of level 2 and above can select this option.
+　In the "1 Card Limit Lobby," players fight against each other with "1 card per type of card" decks.
+
+3. the frequency of cards in Beta Packs 1 through 5 has been revised.
+　1 type of card was added to Beta Pack 3.
+　Replaced 10 types of cards in Beta Pack 5.
+
+4. Cards in the initial deck were made untradeable.
+
+- January 28, 2005 Friday 9:00 JST
+
+Game server maintenance is scheduled.
+Please note that you will not be able to connect to the game server during the maintenance.
+
+The scheduled maintenance time is as follows
+Friday, January 28, 2005 10:00 JST - Friday, January 28, 2005 12:00 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+- Friday, January 21, 2005 11:00 JST
+Software download of "Yu-Gi-Oh!
+Please note that you will be responsible for any communication costs for downloading the software. Downloading will take a very long time. Please ask your parent's permission before downloading and installing the software.
+
+- Thursday, January 20, 2005 17:30 JST
+Thank you for your patience.
+Software download of "Yu-Gi-Oh! Online" will start at 11:00 a.m. on January 21 (tentative).
+Please wait a little longer.
+
+- Thursday, January 20, 2005 10:45 JST
+User registration in Germany has started on January 20.
+
+- January 20, 2005 Wednesday 10:30 JST
+The game server has stopped due to a trouble.
+It is now restored.
+We apologize for the inconvenience.
+
+- January 14, 2005 Friday 16:30 JST
+Beta Pack 5 has been added.
+Conditions for Beta Pack 3 and 4 have been changed.
+One of the conditions for Beta Pack 3 is that the "Total number of duels" in the profile must be 61 or more.
+One of the conditions for the appearance of Beta Pack 4 is to have "Total Duel Count" of 201 or more in your profile.
+One of the conditions for the appearance of Beta Pack 5 is to have 81 or more "Total Duel Count" in your profile.
+*The conditions are also determined by parameters other than "Total Duel Count," but the details are secret.
+*If you are playing duels for the sole purpose of collecting cards, the pack may not appear.
+
+- Wednesday, January 5, 2005 16:30 JST
+User registration in North America has started on January 4.
+
+- Wednesday, January 5, 2005 16:30 JST
+Game server maintenance has been completed.
+We apologize for any inconvenience caused.
+
+- Wednesday, January 5, 2005 14:30 JST
+Emergency maintenance of the game server will be performed.
+Please note that you will not be able to connect to the game server during the maintenance.
+The maintenance time will be as follows
+January 5, 2005 16:00 JST - January 5, 2005 16:30 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+- Sunday, January 2, 2005 23:00 JST
+Game server maintenance has been completed.
+We apologize for any inconvenience caused.
+
+- Sunday, January 2, 2005 21:45 JST
+Emergency maintenance of the game server will be performed.
+Please note that you will not be able to connect to the game server during the maintenance.
+The maintenance time will be as follows
+Sunday, January 2, 2005 22:30 JST - Sunday, January 2, 2005 23:00 JST
+Please note that the maintenance time may be extended for certain reasons.
+This maintenance will not correct the issue that some players' scores were not cleared on January 1. We are currently considering how to fix this issue.
+
+- Wednesday, December 29, 2004 14:30 JST
+Game server maintenance has been completed.
+We apologize for any inconvenience caused.
+
+- Wednesday, December 29, 2004 13:30 JST
+Emergency maintenance of the game server will be performed.
+Please note that you will not be able to connect to the game server during the maintenance.
+The maintenance time is scheduled as follows
+Wednesday, December 29, 2004 13:30 JST - Wednesday, December 29, 2004 14:30 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+- Wednesday, December 29, 2004 11:45 JST
+Game server maintenance has been completed.
+We apologize for any inconvenience caused.
+
+- Wednesday, December 29, 2004 10:00 JST
+Emergency maintenance of the game server will be performed.
+Please note that you will not be able to connect to the game server during the maintenance.
+The maintenance time will be as follows
+December 29, 2004 11:00 JST - December 29, 2004 11:30 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+- Tuesday, December 28, 2004 5:30 JST
+Two packs have been added (beta pack 3 and beta pack 4).
+These packs will be available from Tuesday, December 28, 2004 18:00 JST.
+Beta Pack 3 is available to all players with 60 or more duels.
+The conditions for the appearance of Beta Pack 4 packs are secret.
+The frequency of appearance of each card in Beta Pack 1 and Beta Pack 2, which can be selected from the beginning, has been revised.
+
+- December 25, 2004 Saturday 0:15 JST
+The maintenance of the game server has been completed.
+We apologize for any inconvenience caused.
+
+- December 24, 2004 Friday 23:30 JST
+Emergency maintenance of the game server will be performed.
+Please note that you will not be able to connect to the game server during the maintenance.
+The maintenance time will be as follows
+December 25, 2004 Saturday 0:00 JST - December 25, 2004 Saturday 0:15 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+- December 24, 2004 Fri 17:20 JST
+We are currently experiencing a phenomenon in which the score may become 0 after a duel.
+The cause is under investigation.
+We apologize for the inconvenience, but we are unable to restore the score to its previous value once it has been set to 0.
+
+- December 24, 2004 Friday 12:00 JST
+Game server maintenance has been completed.
+We apologize for any inconvenience caused.
+
+- Dec 24, 2004 Friday 9:00 JST
+The game server is currently under maintenance.
+Please note that you will not be able to connect to the game server during the maintenance.
+The maintenance time will be as follows
+December 24, 2004 9:00 JST - December 24, 2004 12:00 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+- Wednesday, December 22, 2004 14:00 JST
+A patch to version 041125.00-11-p04122200 will be released on the following date and time.
+December 24, 2004 9:30 JST
+Please note that the working time may change according to circumstances.
+
+- December 22, 2004 Wednesday 14:00 JST
+Game server maintenance will be performed on the following date and time.
+Please log out of the game server before the maintenance starts.
+Please note that you will not be able to connect to the game server during the maintenance.
+Friday, December 24, 2004 9:00 JST - Friday, December 24, 2004 12:00 JST
+Please note that the work hours may be extended for certain reasons.
+
+- Wednesday, December 22, 2004 12:20 JST
+Game server maintenance has been completed.
+We apologize for any inconvenience caused.
+
+- Wednesday, December 22, 2004 11:00 JST
+Game server maintenance will be performed on the following date and time.
+Please log out of the game server before the maintenance starts.
+Please note that you will not be able to connect to the game server during the maintenance.
+Wednesday, December 22, 2004 12:00 JST - Wednesday, December 22, 2004 12:15 JST
+Please note that the work hours may be extended for certain reasons.
+
+- Sunday, December 19, 2004 19:40 JST
+Game server maintenance has been completed.
+We apologize for any inconvenience caused.
+
+- Sunday, December 19, 2004 17:40 JST
+Game server maintenance will be performed on the following date and time.
+Please log out of the game server before the maintenance starts.
+Please note that you will not be able to connect to the game server during the maintenance.
+Sunday, December 19, 2004 19:00 JST - Sunday, December 19, 2004 20:00 JST
+Please note that the work hours may be extended for certain reasons.
+
+- Sunday, December 19, 2004 13:20 JST - Sunday, December 19, 2004 13:30 JST
+Emergency maintenance of the game server was performed.
+We apologize for any inconvenience caused.
+
+- Sunday, December 19, 2004 11:45 JST - Sunday, December 19, 2004 12:05 JST
+Emergency maintenance of the game server was performed.
+We apologize for any inconvenience caused.
+
+- December 18, 2004 Saturday 17:15 JST
+The game server has been restored. We apologize for any inconvenience caused.
+
+- December 18, 2004 Saturday 14:22 JST
+The game server is out of order. We apologize for the inconvenience. Please see the latest information for details.
+
+- Dec. 18, 2004 (Sat) CD-ROM of "Yu-Gi-Oh!
+- Yu-Gi-Oh Duel Monsters is finally online!
+You can play for free during the beta test period!	
+
+Spring 2005: Full-scale service is scheduled to begin.```
