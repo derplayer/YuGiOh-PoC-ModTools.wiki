@@ -1,5 +1,662 @@
 # Update changelog (ENG)
-There were multiple changelogs back then on the YGO homepage. "Topics" is focused on general content changes. "Maintance" names explicit bugfixes in code.
+There were multiple changelogs back then on the YGO homepage. "Topics" changelog is focused on general content changes.
+The technical "Maintance/mente" changelog is more of an technical nature and names explicit bugfixes in code. The mente changelog was intoduced at ~April 2005.
+
+## Technical maintance changelog
+```[11/24/2006 01:00]
+Maintenance Information
+The following bugs were fixed during this week's maintenance:
+The effect of "Prohibition" would not be applied on to certain cards.
+
+[11/14/2006 22:00]
+Problems with TP obtained in the 7th PRELIMINARY TOURNAMENT
+We would like to report that TP won in the rerun of the 7th PRELIMINARY TOURNAMENT at 04:00 on 2006/11/14 (PST) is not being correctly calculated.
+
+The TP totals will be corrected during regular maintenance on 2006/11/16
+
+We apologize for any inconvenience caused.
+
+[11/13/2006 18:40]
+The 7th PRELIMINARY TOURNAMENT rerun
+Owing to technical problems, the 7th PRELIMINARY TOURNAMENT of Yu-Gi-Oh! ONLINE CHAMPIONSHIP Winter 2006 which was originally held at 07:00(PST) on 2006/11/13 will be reheld at 03:00(PST) on 2006/11/14. Please see below for the details.
+
+1) Players will retain any TP that was won in the original event.
+2) The event will be reheld from the 1st Round.
+3) Only players who reserved their entry for the original event will be re-entered automatically.
+
+We would like to apologize for all inconveniences caused.
+
+[11/07/2006 04:35]
+Problem with Duel Logs
+Owing to technical difficluties we were experiencing on 2006 11/06,Duel Logs on the servers were not updated correctly and could not be watched.
+We are glad to report that the problem has now been fixed.
+We would like to apologize for any inconvenience caused.
+
+[11/01/2006 20:25]
+Maintenance Information
+The following bugs were fixed during maintenance:
+DUELPASS Phase 6 cards will not be correctly displayed at times.
+
+[10/27/2006 15:35]
+Maintenance Information
+The following bugs were fixed during this week's maintenance:
+Sometimes, a player could select which position they wish to summon "Lekunga Token" in.
+When "Remove Brainwashing" was activated while "Ojama Token"s are still on the field, the tokens would not be returned to their original owner.
+
+[10/01/2006 19:01]
+Maintenance Information
+The below problems were fixed during maintenance today:
+The effect of "Terrorking Archfiend" could be activated even before the damage inflicted had been calculated.
+The effect of "Pandemonium" could be activated even if the card was destroyed.
+"Judgment of Anubis" would sometimes destroy a type of card different to the one specified in the card text.
+
+[09/12/2006 19:31]
+Problems with "Metallizing Parasite - Lunatite".
+We have identified the following problem with the card "Metallizing Parasite - Lunatite":
+Effects from Magic Cards which are controlled by your opponent can be applied on a monster equipped with "Metallizing Parasite - Lunatite".
+We are currently investigating the causes.
+
+[07/15/2006 00:30]
+Problems with "Double Spell"
+We can confirm the below problem:
+
+If you apply the effect of "Double Spell" onto "Prohibition", will lead to players being unable to use Cards in their hands.
+Until we report that the problem is fixed, please do not apply the effect of "Double Spell" onto "Prohibition".
+We would like to apologize for all inconveniences caused in the meantime.
+
+[07/13/2006 21:51]
+Maintenance Information
+The following bugs were fixed during the last maintenance period:
+When "Double Spell" is activated, the player would be able to activate an opponent's Magic Card from the opponent's graveyard rather than having to move it to their hand. This is now in line with TCG Rules.
+
+[05/15/2006]
+Maintenance period.
+The following bugs were fixed during this maintenance period:
+When a player had multiple " Blue-Eyes White Dragon" Cards on the field, only one of them was able to Declare an Attack during Battle Phase.
+When a "Gravekeeper's Spy" Card in face-down defence position is attacked, a message will now be displayed prompting the Player to select a monster which is to be special summoned.
+
+[04/27/2006]
+Information
+Please note that there are some "ANNIVERSARY TRIAL" loser's cards which also double as winners cards.
+
+[04/26/2006]
+Problems when running the game using Windows 98 and Me.
+We are aware that some users using Windows 98 or Windows Me are experiencing problems with the game since the latest update on 04/21/2006.
+There will be Emergency Maintenance held today in order to fix this.
+
+[04/21/2006]
+Maintenance period.
+The following bugs were fixed during this maintenance period:
+Sometimes, monsters weren't destroyed by the effect of "King Tiger Wanghu"
+
+[04/19/2006]
+Maintenance period.
+The following bugs were fixed during the last maintenance period:
+Users registering DUELPASSES where "Viser Des" was the Bonus Card, did not receive the card in their trunks.
+Users who did not receive their "Viser Des" cards have had them added to their trunks.
+
+[04/18/2006]
+Maintenance period.
+The following bugs were fixed during this maintenance period:
+The ATK value of "Injection Fairy Lily"wasn't increased when activated in the opponent's Battle Phase.
+"Fiend Slull Dragon" could nullify the effects other than those of Reverse Effect Monsters.
+
+[04/14/2006]
+Maintenance period.
+The following bugs were fixed during this maintenance period:
+A Player was unable to draw a card using the effect of "Super Rejuvenation" after discarding a dragon type monster with the effect of "Spirit Ryu".
+The effect of "King Tiger Wanghu" could not be activated when a monster such as "Twin-Headed Behemoth" was special summoned.
+The following changes have been made to the game:
+Players can now see the "magic Reflector"'s counter on screen.
+
+04/07/2006
+Maintenance period.
+The following bugs were fixed during this maintenance period:
+The Game froze when a player created a "Fusion Monster".
+
+04/06/2006
+We have identified the below problem
+The Game may Freeze when a player attempts to create a Fusion Monster.
+This problem is due to be fixed on 04/07/2006. Until then, please do not use Cards such as "Polymerization" and "Fusion Gate".
+
+[04/05/2006]
+The Game does not start due to a "Fatal Error"
+Currently, we are experiencing the following problems: When the install directory to the Game is set to anything other than "Yu-Gi-Oh! ONLINE", a "Fatal Error" would occur once the Update is applied. As a result, the Game will not start.
+If you experience these problems, you will need to reinstall Yu-Gi-Oh! ONLINE.
+
+For a guide on how to reinstall, please click here.
+
+When reinstalling, you won't need to set the install folder to "Yu-Gi-Oh! ONLINE".
+*After the installation has completed, the Update needs to be applied correctly.
+
+We would like to apologize for all inconveniences caused. Finally, thank you for your continued support for Yu-Gi-Oh! ONLINE.
+
+03/28/2006
+On downloading the New Update for 03/24/2006, users may notice the following things:
+The Game is in Full Screen.
+The Game is in Japanese.
+Should you notice this, just reset your Options at the Title Screen.
+
+03/17/2006
+The following modifications have been made to the Game.
+Players can no longer chat during the "Rock Scissors Paper" Game before Duels in Gunslinger and Duelist Trial.
+
+03/17/2006
+We are currently experiencing the below problems:
+"Bottomless Trap" could not be Activated even though the Timing is correct.
+This problem is due to be fixed within Today.
+
+03/17/2006
+The following bugs were fixed during this maintenance period:
+When "Unfriendly Amazon" is on the field of its original owner, the on-screen messages related to the card won't be shown correctly.
+"Fusion Sword Murasame Blade" could be destroyed by the effect of Cards that doesn't target it.
+When "Magical Labyrinth" is offered as a Tribute, it also removed the counter placed by "Magic Reflector"'
+A player could Activate "Ultimate Offering" even in turns where Normal Summons couldn't be made.
+When a player Activated "Dark-Eyes Illusionist", he/she couldn't select Monsters from his/her field as a Target for its effects.
+When Trap Cards and Magic Cards which are treated as Monster Cards were returned to the Hand, they were not made subject to "Spring of Rebirth"'s Effects.
+When the cursor was placed on "Dragon Rage" with the card being in the Monster Field, a "Permanent" Icon appeared on all Dragon type Monsters.
+The "Permanent" icon originating from the Effects of "Dragon Rage" wasn't shown on Dragon type Monster Cards in Face-up Defense position.
+If a Monster was Special Summoned on to the same grid where a "Thunder Nyan Nyan"Card once was, it would get Destroyed.
+Monsters that were targeted by the Effects of "Nobleman of Crossout" weren't being Destroyed.
+Trap and Magic Cards that were targeted by the Effects of "Nobleman of Crossout" weren't being Destroyed.
+"Maharagi"'s Effect could be activated even when there were 0 Cards in the Deck causing the Game to Freeze.
+Monsters could be Flip Summoned even when the "Last Warrior from Another Planet" was on the Field.
+The English Text for "Kunai with Chain" has been corrected.
+The Card-Image for "Command Knight" has been corrected.
+
+There will be Maintenance held on our network servers between 08:00 and 13:00 on 03/14/2006 PST.
+Although you will be able to Log-in to the Server, Players may experience lag in gameplay.
+Also, you may not be able to
+View the Yu-Gi-Oh! ONLINE Official Homepage.
+Download the update file and the "ONLINE" option may not show up on the Title Screen.
+Download the Installer.
+We would like to apologize for all inconveniences caused.
+
+03/01/2006 00:00 PST
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+From 03/09/2006 18:00 PST to 03/09/2006 19:00 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+02/17/2006
+The following bugs were fixed during this maintenance period.
+If due to the effects of "Creature Swap" a Facedown Monster Card switches sides, the wrong Card will be displayed.
+If a Player activates "Last Will"after the "Embodiment of Aphobis" is sent to the Graveyard, the Game may freeze.
+The "Goblin Fan"was able to destroy Flip Summoned Monsters whose levels were higher than 3.
+"Ashura Priest" could attack a monster that it had already attacked using the effect of "Patrician of Darkness".
+Monsters were unable to make Declarations of attack even if the one made by "Ashura Priest" was no longer in effect.
+The game froze when a player Tributed "Jinzo" while the "Mask of Restrict"'s effect was still active.
+The "Scroll of Bewitchment"'s effect could be applied on to"Legendary Fisherman" despite it being in a state where it is immune to all Magic.
+"Fusion Sword Murasame Blade" wouldn7t be destroyed despite it no longer being equipped on to a "Warrior type" Monster.
+"Injection Angel Lily"'s Effect can be nullified by the Effects of Monsters such as "The Dark Ruler Hades".
+The "Magic Reflector"'s Countering Effects can be nullified by the Effects of "Bubble Crash".
+The icon to show that a Card is the effect of "A Legendary Ocean" shows up on a Monster Card in Facedown position.
+The Effect of "Spirit's Invitation" could not be applied even if a Spirit Type Monster moves back to the Player's hand from the Opponent's Field.
+"After the Struggle"'s Effect could destroy Monsters before the Damage Calculations had been completed.
+If a player uses the Effect of "Hiro's Shadow Scout" when the opponent has no Cards in his or her Hand, the wrong Card information may be displayed.
+The following changes have also been made.
+D-mails sent by Game Masters will now be diaplayed in red fonts.
+
+02/10/2006
+Currently, we are experiencing the below problems.
+When a Monster in Face Down Defense position is moved using the Effect of "Creature Swap", the wrong Card may be displayed.
+
+02/10/2006
+The following bugs were fixed during this maintenance period.
+There may be times where "Quick-Play Magic Cards" can not be Activated despite the Timing being correct.
+When using "Dragon's Gunfire" to destroy an opponent's Monster, the target can not be selected and the Player will lose through Time-out.
+
+02/07/2006
+Ranking adjustments now complete.
+
+02/06/2006
+Currently, we are experiencing the below problems.
+When using "Dragon's Gunfire" to destroy an opponent's Monster, the target can not be selected and the Player will lose through Time-out.
+Currently, we are adjusting the Rankings.
+The Scores and Rankings therefore, may not be displayed correctly.
+Levels may also not be correctly displayed.
+
+02/04/2006
+Currently, we are experiencing the below problems.
+There may be times where "Quick-Play Magic Cards" can not be Activated despite the Timing being correct.
+
+02/04/2006
+The following bugs were fixed during this maintenance period.
+A Player was able to Special Summon Monsters they were not permitted to using the Effect of "Spear Cretin".
+When a Dragon Monster Card was discarded due to the Effect of "Spirit Ryu", it wouldn't activate the Effect of "Super Rejuvenation"
+When selecting a Fusion Material Monster, the Game would Time Out without letting the Player make the selection.
+
+01/27/2006
+Currently, the game is experiencing the below problems.
+When trying to create a "Fusion" monster, you will not be able to select a Fusion Material Monster and the game will Freeze, ultimately resulting in a Time-out Loss. Please do not use "Fusion Gate" or "Polymerization" until these problems have been confirmed fixed.
+
+01/20/2006
+The following bugs were fixed during this maintenance period.
+When "Ancient Lamp" was attacked while in face down defence position, a Player could not choose an Opponent's card to which the attack will be diverted to.
+When a Player views a Duel, the game Crashed.
+The Following Card has been Modified.
+When using the "Ancient Lamp"'s effect to Special Summon "La Jinn The Mystical Genie of the Lamp"a Player would need to Left Click on an "Ancient Lamp" Card which is in Face up Position
+
+01/19/2006 00:00 PST
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+From 01/19/2006 18:00 PST to 01/19/2006 19:00 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+01/19/2006
+We are Aware that the Game crashes sometimes while watching Duels.
+This is due to be fixed on January 20th.
+
+01/13/2006
+The following bugs were fixed during this maintenance period.
+When "Megamorph" was equipped on to "The Embodiment of Aphobis" the ATK value will be displayed as 0.
+"Reverse Trap" could be Activated during the Damage Step.
+"Dark Balter The Terrible" could not negate the effect of Spell Cards such as "Swords of revealing Light".
+
+01/13/2006
+Also, during maintenance, the below types of Player Data were Deleted.
+Players who have never Logged in since being created over 6 months ago.
+Players who have only played Free Duels and the Last Log-in Record is over 6 months old.
+
+01/10/2006
+The following bugs were fixed during this maintenance period.
+Cards in the Player's hand could be selected as "Cost Cards" in order to Activate "Emergency Provisions".
+01/09/2006 23:15 PST
+Owing to Problems with the Network, users may have experienced disconnections from the Server during the below times.
+
+Fatal error: Call to undefined function: datetimestr() in /usr/local/yugi-web/yugi2web/top/english/maintenance.html on line 396
+
+01/27/2006
+Currently, the game is experiencing the below problems.
+When trying to create a "Fusion" monster, you will not be able to select a Fusion Material Monster and the game will Freeze, ultimately resulting in a Time-out Loss. Please do not use "Fusion Gate" or "Polymerization" until these problems have been confirmed fixed.
+
+01/20/2006
+The following bugs were fixed during this maintenance period.
+When "Ancient Lamp" was attacked while in face down defence position, a Player could not choose an Opponent's card to which the attack will be diverted to.
+When a Player views a Duel, the game Crashed.
+The Following Card has been Modified.
+When using the "Ancient Lamp"'s effect to Special Summon "La Jinn The Mystical Genie of the Lamp"a Player would need to Left Click on an "Ancient Lamp" Card which is in Face up Position
+
+01/19/2006 00:00 PST
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+From 01/19/2006 18:00 PST to 01/19/2006 19:00 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+01/19/2006
+We are Aware that the Game crashes sometimes while watching Duels.
+This is due to be fixed on January 20th.
+
+01/13/2006
+The following bugs were fixed during this maintenance period.
+When "Megamorph" was equipped on to "The Embodiment of Aphobis" the ATK value will be displayed as 0.
+"Reverse Trap" could be Activated during the Damage Step.
+"Dark Balter The Terrible" could not negate the effect of Spell Cards such as "Swords of revealing Light".
+
+01/13/2006
+Also, during maintenance, the below types of Player Data were Deleted.
+Players who have never Logged in since being created over 6 months ago.
+Players who have only played Free Duels and the Last Log-in Record is over 6 months old.
+
+01/10/2006
+The following bugs were fixed during this maintenance period.
+Cards in the Player's hand could be selected as "Cost Cards" in order to Activate "Emergency Provisions".
+
+01/09/2006 23:15 PST
+Owing to Problems with the Network, users may have experienced disconnections from the Server during the below times.
+01/09/2006 23:00 PST to 01/09/2006 23:10 PST
+
+The Server is now running as normal. We would like to offer a sincere apology for all inconveniences caused.
+
+01/10/2006
+Currently, we are aware of the problems listed below.
+When "Emergency Provisions" is Activated, Cards in the player's hand could be selected as "Cost Cards" and the amount of Life Points that could be regained were wrongly calculated.
+This problem is Due to be rectified today.
+
+01/06/2006
+During this Maintenance period, Users who experieced sudden Disconnections between 11:00 to 14:00 (PST) on 12/30/2005 have had their DUELPASS points refunded.
+As for the 10th Preliminary Tournament that was in progress when the above problems occurred, we would like to remind you that the Event will be re-held at the below times.
+Time: 01/06/2006 09:00 PST from the Quarter Final Match-ups.
+We would like to apologize for all invconveniences caused and will endeavour to make Yu-Gi-Oh! ONLINE a better and more reliable experience for all users. We would like to thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+01/06/2006
+The Preliminary Tournament for the Yu-Gi-Oh! ONLINE Championships on 01/05/2006
+Due to Technical Problems that occured during the 13th Preliminary Tournament for the Yu-Gi-Oh! ONLINE Championships on 01/05/2006 15:00 (PST), the Tournament ended prematurely at the 2nd Round Stage.
+We will be holding a re-run of the event where all participants that progressed through to the 2nd Round will be invited back for. The event will Restart from the 2nd Round Match-Up Creation stage.
+The Event will resume on 01/06/2006 from 00:00 (PST) onwards.
+All participants who were through to the 2nd Round at the time will be re-entered for the 2nd Round Entry Draw.
+We would like to offer an apology for all inconveniences caused and will endeavour to make Yu-Gi-Oh! ONLINE a better and more reliable gaming experience for all users. Finally we would like to thank you for your continued support for Yu-Gi-Oh! ONLINE.
+
+01/03/2006 07:00 PST
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+From 01/05/2006 22:00 PST to 01/06/2006 00:00 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+01/04/2006
+The Preliminary Tournament held on 12/31/2005(JST)
+The Preliminary Tournament held from 02:00 onwards on 12/31/2005 (JST) ended prematurely at the Quarter-Final Stage owing to Technical Problems.
+We would like to apologize for all inconveniences caused.
+The 10th Preliminary Tournament will resume from the Quarter-Final Stage onwards during the below times. The participants will be informed via D-mail.
+Time: 01/06/2006 from 09:00 (PST).
+The Tournament will resume from the Match-up's for the Quarter-Final Stage.
+We would like to apologize for all inconveniences caused and will endeavour to make Yu-Gi-Oh! A better and more reliable Gaming Experience for all users. We thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+01/04/2006
+During 04:00 to 07:00 (JST) on 12/31/2005, Users may have experienced difficulties in Logging in, lost all response from the server and even disconnection from the server.
+Regarding this case, we would like to Compensate for all DUELPASS points that were lost by Users. The below users will be eligible for a refund.
+•Users who were Dueling during the Time when the server experienced Problems.
+•Users who were Disconnected mid-Duel or those who were Timed out.
+•For users who were engaged in Match Duels at the time, Points will be returned according to how many Duels wee actually played during the Match.
+As for the 10th Preliminary Tournament of the Yu-Gi-Oh! ONLINE World Championships, the event will be resumed from the Quarter-Final onwards. Please wait for details.
+Please note that we will not be able to restore your Win-Loss or "GUNSLINGER" records. (We are able to trace all Duel Records as all records are kept on the server.)
+We would like to apologize for all inconveniences caused. Finally, we would like to thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+12/30/2005 14:00 PST
+A connectivity problem occurred during the date and time below.
+
+From 12/30/2005 11:00 PST to 12/30/2005 13:00 PST
+
+The problem has already been resolved.
+We apologize for the inconvenience.
+
+2005/12/31
+Due to Technical Problems during the Preliminary Tournament for the Yu-Gi-Oh! ONLINE Championships Winter 2005 held at 12/30/2005 09:00 PST, the event ended prematurely at the Quarter Final Stage with all 8 contestants being disconnected. As we would like to resume the event from the same stage with the same players at a later date, we would be posting the details on 1/4/2006.
+During the GUNSLINGER event on 12/30/2005 11:00 PST , we are aware that some players were disconnected from the Lobby.
+
+We are currently investigating the causes. We would like to apologize for all inconveniences caused and would also endeavour to make Yu-Gi-Oh! ONLINE a better and more reliable Gaming Experience for all users. We would like to thank you for your continued support of Yu-Gi-Oh! ONLINE. 
+12/23/2005
+The Final of the Preliminary Tournament on 12/22/2005 was not held due to various problems.
+The participants will be invited back for a re-run at a latter date.
+We would like to offer an apology for all inconveniences caused and also endeavour to improve both the Gaming experience and Reliability. We would like to thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+12/23/2005
+The Final of the Preliminary Tournament on 12/22/2005 was not held due to various problems.
+The participants will be invited back for a re-run at a latter date.
+We would like to offer an apology for all inconveniences caused and also endeavour to improve both the Gaming experience and Reliability. We would like to thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+12/23/2005 17:40
+The following Bugs were fixed in the previous Maintenance Period.
+When a Player attacks an opponent's Card while the effect of "Gravity Bind" is still active, the Game could Freeze. This is due to be fixed at 18:00.
+If you try to summon a Monster using the Effect of "Ultimate Offering", Cards from the hand couldn't be selected.
+
+12/23/2005
+Currently, we are experiencing the below problems.
+When a Player attacks an opponent's Card while the effect of "Gravity Bind" is still active, the Game could Freeze. This is due to be fixed at 18:00.
+
+12/23/2005
+The following Bugs were fixed in the previous Maintenance Period.
+Sometimes, when there were Forbidden and Restricted Cards in a Player's Deck, it didn't automatically go to the Deck Editing Screen. On occasions where Players with such cards started a Duel, they would both be disconnected during the "Rock, Paper and Scissors" game. In such instances, Duels will be deemed a Non=result and there will be no Duelpass Points Spent or Changes to Duel Records.
+The Game froze during Chat.
+If you Special Summon a Monster using the effects of "Noble Cathedral", a Monster Card different to the one that was actually summoned may be displayed on the opponent's side and ultimately, the Game may Freeze
+If you have a Monster Card with a DEF value of 0 in Set Position, then activate the effect of the "Stonethrow Unit" offering itself as tribute, the Game may Freeze.
+
+12/20/2005
+We have noticed that the Times announced for the Preliminary Tournaments of the Winter Yu-Gi-Oh! ONLINE Championships were listed in Standard Time in the Information Page and in Summer Time in the Reservation Page.
+We would like to apologize for any confusion this may have caused and would also like to inform you that the times have now been corrected to Standard Time. 
+12/16/2005
+The following Bugs were fixed in the previous Maintenance Period.
+If a Deck is searched and there are no Cards that can be added to the hand, the opponent was unable to check his/her Deck.
+If a Non Warrior Type Monster undergoes "DNA Surgery" and becomes a Warrior Type Monster, one could not apply the Effect of the "Frontier Wiseman" on it. *This is due to be fixed during Today.
+If a Monster was Special Summoned using "The Fiend Megacyber", the opponent could not counter using "Horn of Heaven".
+The Effect of "Skull Knight #2" could be Activated at will.
+
+Currently, we are experiencing the below problems.
+Sometimes, it isn't possible to attack a "Marauding Captain" card on the opponent's Field.
+The Effect of "Snatch Steal" could be activated against "Embodiment of Apophis" despite the Trap and Magic Card Fields being Field.
+If you regain control of the "Embodiment of Aphobis" card from an opponent when the Trap and Magic Fields are full, the Game may Freeze.
+
+12/12/2005
+It was discovered that Bonus Cards Received when purchasing DUELPASS 150's were left as Pack 3 Cards rather than being changed at regular intervals. This has been corrected on 12/09. However, please note that we will not be offering any exchanges regarding Cards already received in this manner.
+We would like to Apologize for all Inconveniences caused and at the same time will Endeavour to make Yu-Gi-Oh! ONLINE A more reliable and better gaming experience for all players. We would finally like to thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+12/09/2005
+The following Bugs were fixed in the previous Maintenance Period.
+When "Relinquished" is Equipped with the "Unfriendly Amazon" card, the player was made to spend Life Points to sustain it.
+When "Cold Wave" was activated, it also activated the effects of Trap and Magic Cards which were already on the Field and Previously used.
+No Damage was inflicted on the opponent when "Graverobber" was used.
+If a Player activates "Prohibition" while the "Swords of Revealing Light" is still active on the field, then chooses it as the Target, the Game would Freeze.
+
+12/01/2005
+The following Bugs were fixed in the previous Maintenance Period.
+"Solemn Judgement" and "Horn of Heaven" could not stop the opponent Normal Summoning a Monster.
+Magic Cards and Trap Cards couldn't be selected when viewing the opponent's hand using Card Effects.
+"Rush Recklessly" couldn't be activated during the Damage Step.
+The Effect of "The Last Warrior from Another Planet" gets negated.
+When a Monster was equipped on to "Thousand Eye's Restrict" and "Megamorph" was cast on it, the Parameters weren't correctly Calculated.
+Typing Japanese using Windows IME in Windows ME made the game crash.
+11/29/2005
+There will be Maintenance held at the below hours to insure the safe running of the Network.
+Maintenance Times
+11/29/2005 08:00(PST) - 11/29/2005 13:00 (PST)
+Effects
+None to the Game itself.
+There may be Momentary lags when viewing the Homepage or Downloading the Update.
+
+11/28/2005
+The Game has now been modified so that Users who frequently disconnect during the "Rock, Paper and Scissors" Game before the Duel will be refused Entry from the Gunslinger Lobby.
+
+11/28/2005
+Currently, it is confirmed that neither "Solemn Judgement" or "Horn of Heaven" can stop a Normal Summon as it should.
+This Problem is due to be fixed on 12/01/2005
+
+11/28/2005
+Problems Typing Japanese Text
+In Ver.051021.00-69-p05112100, typing Japanese text using IME made the Game Crash. This problem has been rectified in Ver.051021.00-70-p05112100.
+We would like to offer an apology for all inconveniences caused and also endeavor to improve both the Gaming experience and Reliability. We would like to thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+11/28/2005
+The following Bugs were fixed in the previous Maintenance Period.
+Attacking with the "Total Defence Shogun" made the Game freeze and the attacker will be Timed Out and Lose the Duel.
+The Battle Phase could not be selected.
+Sometimes, the Game ended during the Battle Phase.
+
+11/25/2005
+It has been confirmed that if the "Total Defence Shogun" Card is used in a certain way, the Player who used it would Lose the Duel.
+If a Player uses "Total Defence Shogun" to Attack an opponent's Monster Card, the Attacking Player would lose the Duel. Please do not use the "Total Defence Shogun" Card until the Problem has been fixed.
+
+11/21/2005
+Update Notice
+Currently, there is a problem with the "Polymerization Card". Even with the Required Monsters, the Card can not be Activated.
+This problem was corrected on Ver.051021-66-p05111400. Please Update to this Version.
+
+11/18/2005
+The following bugs were fixed during the last game maintenance period:
+3 "Torrential Tribute" Cards can be included in the Deck despite being a restricted Card.
+The Problems relating to "Parasite Paraside".
+
+11/04/2005
+Between 2005/11/03 23:00 PST and 2005/11/04 00:00 PST, some users may have experienced problems when trying to get their DUELPASS codes verified. This problem has been fixed in the Maintenance that followed.
+
+We would like to offer an apology for all inconveniences caused and also endeavour to improve both the Gaming experience and Reliability.
+We would like to thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+10/28/2005
+The following bugs were fixed during the last game maintenance period:
+When a Monster Card was summoned using the effects of the "Elegant Egotist" the opponent could not see what was summoned.
+The problems experienced with the effects of cards that force a player to reveal his/her cards to the opponent such as "Hiro's Shadow Scout" and "Fake Trap
+When a player uses "Change of Heart" to gain control of an opponent's Monster and transfers it to his / her field, the opponent could use "Imperial Order" and get it back.
+
+10/21/2005
+The Maintenance period which was due to finish at 03:30PST Today was extended until after 04:00 PST. Therefore the time for the "GUNSLINGER" event has been moved to 04:30 to 06:30 PST.
+
+We would like to apologize for all inconveniences caused and would also like to reiterate that we will endeavour to improve the gaming experience in both reliability and enjoyability.
+We would like to thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+10/21/2005
+The following changes were made to the below functions during the last game maintenance period:
+There has been a large increase in the variety of Cards that can be stored in the Trunk. Therefore, the Percentage of Cards Collected will decrease for all users.
+Up to 10 Cards can be traded at once.
+During a Duel, if a Player inputs anything using a Keyboard, the Chat Window will Automatically appear. In order to close it, please press the Escape Key. (ESC)
+The following bugs were fixed during the last game maintenance period:
+When the Graverobber" Card was activated and the Magic Cards in the Player's hand was sent to the Graveyard, no Damage was inflicted.
+The Damage from the "Graverobber"Card's effect was not inflicted at the time when the Card's effect was being processed.
+The "Imperial Order" Card's effect nullified the Effect of certain Effect Monster Cards such as Star Boy.
+
+10/15/2005
+Currently, we are experiencing the below Problems.
+If you activate a Magic Card which you have acquired through activating the "Graverobber"'s effect, you will not lose any Life Points.
+Life Points are not deducted when the Magic Card acquired through the "Graverobber"'s effect is activated.
+These Reported Problems will be corrected in due course. In the meantime, we would like to apologize for all inconveniences caused and will endeavour to improve the Gaming Experience and Reliability. We would like to thank you for your continued support of "Yu-Gi-Oh! ONLINE"
+
+10/05/2005
+Maintenance will be carried out on all servers at the below times.
+
+Server Maintenance Information
+Servers: All Servers
+Duration: 10/13/2005 08:20 PST - 10/13/2005 11:10 PST
+The servers will be restored as soon as maintenance is completed.
+Please note that the maintenance period can be extended if required.
+
+Caution
+Please be made aware that during the times displayed above, it will not be possible to access the Online Game or to visit the Official Homepage. We would like to apologize for all inconveniences caused.
+
+09/30/2005
+The following bugs were fixed during the last game maintenance period:
+When a Player activated "The Forceful Sentry" and "Confiscation", the game froze.
+
+09/29/2005 18:00 PST
+The following bugs were fixed during the last game maintenance period:
+3 "Crush Card" could be included in the deck despite being a restricted card.
+When a player activates "The Forceful Sentry" when there are no cards in the hand and the opponent chains "Mystical Refpane" the player would lose the Duel due to time out.
+Sometimes, "Snatch Steal" was left on the field when it should have been sent to the graveyard.
+
+09/27/2005
+2005/09/27 12:00-13:30 Between these times, there was a problem which resulted in Duels freezing. We would like to apologize for all inconveniences caused and would work to make Yu-Gi-Oh! ONLINE a more enjoyable experience.
+We thank you for your continued support of Yu-Gi-Oh! ONLINE.
+
+09/08/2005 18:00 PST
+The following bugs were fixed during the last game maintenance period:
+When watching a Duel, if one of the Duelists activates "Share the Pain", one could no longer watch.
+
+09/01/2005 18:00 PST
+The following bugs were fixed during the last game maintenance period:
+When a card which has been revealed once goes back to the player's hand, all cards in his/her hand will be shuffled.
+The message asking whether one wants to activate the "Scapegoat"card when it is placed face down on the field.
+Sometimes, it wasn't possible to activate the "Mask of Darkness"'s effect.
+When one buys a "DUELPASS 150", it intially appeared if Mileage Points haven't been added.Please do not worry as Mileage points have always been correctly calculated.
+The Texts for the Cards listed below have been correctred.
+The Spanish Text for "Tainted Wisdom"
+
+08/25/2005 18:00 PST
+The following bugs were fixed during the last game maintenance period:
+The change in parameters when "Hourglass of Courage" were displayed wrongly.
+Problems with "Copycat".
+The Texts for the Cards listed below have been correctred.
+The English Text for "Magic-Arm Shield" .
+The French Text for "Stim-pack" .
+The German Text for "Reverse Trap".
+The English Text for "Shadow Spell".
+The English Name for "Stain Storm".
+
+08/22/2005 21:30 PST
+The following bugs were fixed during the last game maintenance period:
+The game would freeze mid-Duel if there are "Sheep Token" Cards on the Field and a Monster is Special Summoned from the Fusion Deck, or a Spell card is activated in order to destroy them.
+
+08/18/2005 18:00 PST
+We are aware that during some Duels played out between the 8th and the 14th of August, the following message... "Time is up. This Duel will now be deemed a non-result." may have been displayed bringing it to an end prematurely.
+Players who were involved in such Duels will have their DUELPASS Points refunded. Unfortunately, we will not be able to restore your Win-Loss record or "GUNSLINGER" results. We would like to apologise for all inconveniences caused and also to thank you for your continued support for Yu-Gi-Oh! ONLINE.
+The following bugs were fixed during the last game maintenance period:
+The changes in ATK when "Goddess of Whim" was activated was displayed wrong.
+The game freezes when a player clicks the mail icon while Deck Editing in the Tournament Lobby.
+
+08/09/2005 04:00 PST
+Due to problems with the card, "Mystic Lamp" was temporarily made a banned card. This has now been fixed and it is no longer banned.
+The following bugs were fixed during the last game maintenance period:
+The "Mystic lamp"'s effecs didn't activate correctly.
+Using the "Panther Warrior" card could have resulted in an automatic loss depending on how you used it.
+
+08/08/2005 18:00 PST
+There has been reported problems with the reservation system for the Yu-Gi-Oh! ONLINE Championship Preliminary Rounds.
+This has now been rectified.
+
+08/06/2005 18:00 PST
+When a player attacks with the "Panther Warrior" card and the opponent activates "Ultimate offering" in return,the game freezes on the attacker's side with him/her losing the Duel eventually through time out.
+This has now been rectified.
+
+08/05/2005 09:30 PST
+"Mystic Lamp" is now a banned card. *This is a temporary measure as problems with the card has been discovered.
+The following bugs were fixed during the last game maintenance period:
+The cards which were sent to the graveyard caused problems hindering Duel play.
+
+07/28/2005 18:00 PST
+The following bug was fixed during the last game maintenance period:
+Preset texts being displayed incorrectly on chat screens.
+In the Client software Ver.050407.00-44-p05072900, when you exchanged Mileage Points for cards, your displayed DUELPASS point total increased by 150, making it appear as if you gained 150 DUELPASS points. This has now been corrected. *Exchanging Mileage Points for cards does not increase your DUELPASS points.
+In the Client software Ver.050407.00-45-p05072900, the displayed Mileage Points total did not increase when new DUELPASS codes were registered. *Although it wasn't correctly displayed, they have been counted.
+
+07/25/2005 18:00 PST
+The following bug was fixed during the last game maintenance period:
+When the player activates "Share the Pain" and the opponent selects cancel by right-clicking on the mouse when asked to choose which monster to offer as a Tribute, it reset the Timer.
+
+07/21/2005 18:00 PST
+The following bug was fixed during the last game maintenance period:
+Special characters such as umlauts and accents will not be displayed correctly.
+The default position of the cursor in the dialogue box has been changed. This is to avoid accidentally activating cards in Duels.
+
+07/15/2005 2:00 PST
+The following bug was fixed during the last game maintenance period:
+The Game freezes when a player activates his /her "Ultimate Offering" during the opponent's Battle Phase.
+
+07/14/2005 19:00 PST
+The following bug was fixed during the last game maintenance period:
+The in-game Help Messages being displayed in the wrong places.
+The sentence "Monsters can not Position during Battle Phase" was changed to "Monsters can not change Position during Battle Phase"(Japan Only)
+Due to a priority setting problem, Effect Monsters such as "Cannon Soldier" could not activate when summoned.
+
+07/11/2005 5:30 PST
+The following bug was fixed during the last game maintenance period:
+Being able to activate "Last Will" even in situations where it couldn't be.
+This made the game freeze.
+
+07/7/2005 19:00 PST
+The following bug was fixed during the last game maintenance period:
+Activating "Monster Reborn" or "Card Destruction", could alter the property of the cards in the player's hand.
+It could have meant potentially that spell cards could be summoned as monsters.
+
+06/30/2005 19:00 PST
+Spanish word for "Mileage"was changed to "Millas".
+The following bug was fixed during the last game maintenance period:
+A problem with the "Two-Pronged Attack" card which can result in an automatic loss for the player who activates it.
+The Duel counts as a loss rather than a draw, even when the"Morphing Jar" is activated with both players having less than 5 cards in their Decks.
+"Graceful Charity", only the third card drawn is sent to the graveyard instead of TWO cards as stated in the Official Rules.
+
+06/17/2005 20:00 PST
+Game can no longer be terminated by pressing Alt+F4.
+
+06/10/2005 20:00 PST
+Several changes were made to the Trade feature.
+The following bug was fixed during the last game maintenance period:
+Winning by time-out using the "Ancient Telescope".
+
+06/03/2005 20:00 PST
+The following functions are now available directly from the Friends List.
+Sending chat messages
+Sending D-mail messages
+Trading
+The following bugs were fixed during the last game maintenance period:
+Game operations become unstable when "Last Will" and "Trap Hole" are played together at the end of BP.
+The Opponent's cards become invisible.
+
+05/19/2005 20:00 PST
+The following bugs were fixed during the last game maintenance period:
+Game operations become unstable when "Last Will", "Monster Reborn" and "Call of the Grave" are played together.
+Traps are unchainable against flip effects.
+The latest D-mail message could not be deleted.
+"NEW" icon is shown on read D-mail messages.
+
+04/25/2005 23:30 PST
+The following bug was fixed during the last game maintenance period:
+The bug of "Last Will": when used under certain conditions, game operation becomes unstable.
+```
 
 ## Topics changelog
 ```[11/21/2006 17:40]
