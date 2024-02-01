@@ -1555,16 +1555,58 @@ Cards that are in the client data and will be in the tournament promo: Obelisk, 
 ■ 7/29/2005
 Allow the use of frequent flyer miles to exchange for cards. Gunslingers and extinguished cards will probably go to the mileage eventually.
 The new card is Newt (Mileage 30)
+
+■ Jun 24, 2005 11:00 AM
+Pack 9 has been added.
+One of the conditions for the appearance of Pack 9 is that the "Total Duel Count" in the profile must be 211 or higher.
+*The condition is also determined by parameters other than "total number of duels", but the details are secret.
+
+■ Jun 10, 2005 11:00
+Pack 8 is added.
+One of the conditions for the appearance of Pack 8 is that the "Total number of duels" in the profile must be 181 or more.
+*The condition is also determined by parameters other than "total number of duels", but the details are secret.
+
+■ June 3, 2005 11:00
+Pack 7 is added.
+The condition is also determined by parameters other than "total number of duels", but the details are confidential.
+
+■ May 20, 2005 11:00
+Pack 6 has been added.
+One of the conditions for the appearance of Pack 6 is that the "Total number of duels" in the profile must be 121 or more.
+One of the conditions for the appearance of Pack 5 is that the "Total number of duels" in the profile must be 91 or more.
+One of the conditions for the appearance of Pack 4 is to have 61 or more "Total Duels" in the profile.
+One of the conditions for the appearance of Pack 3 is to have 36 or more "Total number of duels" in your profile.
+*The conditions are also determined by parameters other than "Total Duel Count", but the details are secret.
+
+■ May 06, 2005 11:00
+Pack 5 is added.
+One of the conditions for the appearance of Pack 5 is that the "Total number of duels" in the profile must be 91 or more.
+*The condition is also determined by parameters other than "Total Duel Count", but the details are secret.
+
+■ April 29, 2005 0:20
+We will be performing maintenance.
+Please note that you will not be able to connect to the game server during the maintenance.
+The maintenance time will be as follows
+May 06, 2005 11:00 JST - May 06, 2005 12:00 JST
+Please note that the maintenance time may be extended for certain reasons.
+
+■ April 22, 2005 12:00 JST
+Pack 4 is added.
+One of the conditions for the appearance of Pack 4 is that the "Total number of duels" in the profile must be 61 or more.
+*The condition is also determined by parameters other than "Total Duel Count", but the details are secret.
 ```
 
 ## Changelog (beta phase)
 ```
-- Thank you for your cooperation to our beta testers. We look forward to working with you after the official service starts.
+
+Apr 11, 2005 9:00 JST
+Dueling begins simultaneously around the world!
 
 - 2005/03/28 9:00 JST
 Official service start date and time
 Regarding the transition to the official service
 Difference between beta test and official service
+Thank you for your cooperation to our beta testers. We look forward to working with you after the official service starts.
 
 - 2005/03/14 22:00 JST
 There was a problem with the Internet connection during the following time.
