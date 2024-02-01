@@ -101,11 +101,56 @@ Machine translated from japanese.
 2007-03-30 Pack 39 is released!
 2007-03-16 New Pack 38 is released!
 2007-03-02 The reservation page for the World Convention is now open!
-2007-02-02 Pack 35 was released!
-2007-01-31 Yu-Gi-Oh! Online Events, Gunslinging and Trials have evolved!
-2007-01-26 "Yu-Gi-Oh! ONLINEDUELEVOLUTION" is now available for Windows(R) Vista environment.
-2007-01-26 About "Treasures of the Kings" and "Spirit Monsters
-2007-01-16 Suspicious e-mail asking for user ID and password
+
+■ 2/2/2007
+Pack 35 added, but "Pole Position" not yet implemented.
+
+■ 2007-01-31 Yu-Gi-Oh! Online Events, Gunslinging and Trials have evolved!
+
+■ 1/26/2007
+Pack 34 added.
+"Yu-Gi-Oh! ONLINE: DUEL EVOLUTION" is now available for Windows(R) Vista environment.
+About "Treasures of the Kings" and "Spirit Monsters
+
+■ 1/19/2007
+Pack 33 is added. Added "Friend List" and "Black List".
+Fixed a problem that the number of decks included side decks.
+1/11 Start of official service (to be added as soon as it is known)
+The status has been rewound.
+→Beginner-related specifications
+Initial deck -> No change.
+The initial deck has not been changed.
+E・HERO deck contents→After the second time, it is randomized among Hero Spirits, E・HERO Necro Darkman, Hero Halo, Honey Krivo (different picture), Whistle Calling Krivo, and E・HERO Mudball Man.
+The structures you get for paying are the same as in Beta -> 1, 2, 3 -> Copy and paste card names (borrowed from the deck diagnosis thread, modified), so you can rape all the unpaid players you want just by paying once....
+→Gift cards→Summarized recommendations→Ended.
+...There are almost all the cards you can get in a pack. 1469 cards in total.
+You can't go to the lobby without having them all selected.
+You can choose as many of the same cards as you want, not just one. 4 or more cards are meaningless because you can't trade them anyway.
+You can also choose banned cards that were completely unobtainable (some banned cards in the past) for those who are concerned about the collection rate (?).
+　Specifically, Chaos Imperial Dragon - Messenger of the End, Chaos Soldier - Messenger of the Creation, Fiber Pod, Magic Scientist, Eight Crow, Nightmare Mirage, Butterfly Dagger -. Elma.
+
+Other.
+Packs 32 (Pharaoh's Legacy) and 31 (Sanctuary of the Sky) added.
+Female avatars can be selected.
+Mail, blacklist, friend list, duel logs, and CPU matches are not available after all (?).
+Beta ends on 1/9 at 11:00
+Official service will start at 11:00 on January 11. There seems to be various gifts for the official transition. Also, the installer has been renewed. →Official
+
+■ 12/29/2006 maintenance (God patch)
+Duel detail settings, duel spectating, additional collection rate for each pack (displayed when selecting a pack), and significant improvement of duel tempo. The pointer now changes to make it easier to know the order of your actions, and the cards in the deck are automatically organized.
+Advanced settings are on/off for auto focus and automatic card placement.
+Chain confirmation can be set to auto cancel, semi-auto cancel, or manual.
+
+■ 12/22/2006 Maintenance
+A decent patch has been applied and the system is a little lighter.
+Renewal beta started.
+Summary at the moment
+The display size has been changed from 800*600 to 1024*768.
+The display size has been changed from 800*600 to 1024*768, and the size has been enlarged. ・When you log in for the first time, you get 3 structure decks (fixed for all players)!
+The avatar's appearance can be changed at any time, but you can't choose a woman for some reason.
+The game is so unstable that even if you have a good specs, the game will crash.
+The limit has been revised, it seems to be the same as in real life. Shocker Lily is back, goodbye chaos.
+The chat is 3-channel system (area, whole, and trade). However, the window size is not so good.
 ```
 
 # API duel logs
