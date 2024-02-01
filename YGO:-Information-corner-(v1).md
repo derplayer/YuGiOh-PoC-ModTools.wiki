@@ -3,7 +3,8 @@ There were multiple changelogs back then on the YGO homepage. "Topics" changelog
 The technical "Maintance/mente" changelog is more of an technical nature and names explicit bugfixes in code. The mente changelog was intoduced at ~April 2005.
 
 ## Technical maintance changelog
-```[11/24/2006 01:00]
+```
+[11/24/2006 01:00]
 Maintenance Information
 The following bugs were fixed during this week's maintenance:
 The effect of "Prohibition" would not be applied on to certain cards.
@@ -659,7 +660,8 @@ The bug of "Last Will": when used under certain conditions, game operation becom
 ```
 
 ## Topics changelog
-```[11/21/2006 17:40]
+```
+[11/21/2006 17:40]
 Times for the CHAMPIONSHIP Winter 2006 PRELIMINARY TOURNAMENTS
 We have noticed that there are discrepancies in the announced times for the PRELIMINARY Tourmnaments on the CHAMPIONSHIP information page and the Reservation page. The times stated on the information page (PST) are the correct while the ones on the Reservation page have all been listed in PDT and therefore an hour later than actually scheduled. We would like to apologize for any confusion caused and would like to confirm that corrections would be made in the soonest possible time.
 
@@ -1163,9 +1165,6 @@ The beta test begins on January 4, 2005 and it is to last through early April 20
 12/29/2004
 •	Stay tuned for the English Online game. Coming January 14, 2005
 ```
-
-## Maintenance changelog
-TODO
 
 # Update changelog (JP)
 Ripped and translated from: [geocities.jp/yugionline2](https://web.archive.org/web/20070311211839/http://www.geocities.jp:80/yugionline2/index2.html)
