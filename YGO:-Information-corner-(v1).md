@@ -2,7 +2,7 @@
 There were multiple changelogs back then on the YGO homepage. "Topics" changelog is focused on general content changes.
 The technical "Maintance/mente" changelog is more of an technical nature and names explicit bugfixes in code. The mente changelog was intoduced at ~April 2005.
 
-## Technical maintance changelog
+## Technical changelog
 ```
 [11/24/2006 01:00]
 Maintenance Information
@@ -659,7 +659,7 @@ The following bug was fixed during the last game maintenance period:
 The bug of "Last Will": when used under certain conditions, game operation becomes unstable.
 ```
 
-## Topics changelog
+## Content changelog
 ```
 [11/21/2006 17:40]
 Times for the CHAMPIONSHIP Winter 2006 PRELIMINARY TOURNAMENTS
@@ -1008,7 +1008,10 @@ We apologize for this inconvenience.
 
 •	From 04/11/2005 0:30 PST to 04/11/2005 0:40 PST
 * It is possible that maintenance may extend beyond the posted times.
+```
 
+## Content changelog (beta)
+```
 •	04/10/2005 17:00 PST
 Worldwide online Duels available on 04/10!!
 
@@ -1166,8 +1169,10 @@ The beta test begins on January 4, 2005 and it is to last through early April 20
 •	Stay tuned for the English Online game. Coming January 14, 2005
 ```
 
-# Update changelog (JP)
+## Changelog (JP)
 Ripped and translated from: [geocities.jp/yugionline2](https://web.archive.org/web/20070311211839/http://www.geocities.jp:80/yugionline2/index2.html)
+This changelog has mixed together the content and technical changes.
+
 ```
 ■ Renewal Information
 The current service was temporarily suspended on 12/11, and the renewal beta test will begin on 12/15, with the official service resuming on 1/11/2007.
@@ -1596,7 +1601,7 @@ One of the conditions for the appearance of Pack 4 is that the "Total number of 
 *The condition is also determined by parameters other than "Total Duel Count", but the details are secret.
 ```
 
-## Changelog (beta phase)
+## Changelog (JP beta phase)
 ```
 
 Apr 11, 2005 9:00 JST
