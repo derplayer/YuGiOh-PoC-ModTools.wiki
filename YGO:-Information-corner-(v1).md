@@ -1,4 +1,516 @@
-# Update Changelog
+# Update changelog (ENG)
+There were multiple changelogs back then on the YGO homepage. "Topics" is focused on general content changes. "Maintance" names explicit bugfixes in code.
+
+## Topics changelog
+```[11/21/2006 17:40]
+Times for the CHAMPIONSHIP Winter 2006 PRELIMINARY TOURNAMENTS
+We have noticed that there are discrepancies in the announced times for the PRELIMINARY Tourmnaments on the CHAMPIONSHIP information page and the Reservation page. The times stated on the information page (PST) are the correct while the ones on the Reservation page have all been listed in PDT and therefore an hour later than actually scheduled. We would like to apologize for any confusion caused and would like to confirm that corrections would be made in the soonest possible time.
+
+[11/16/2006 20:10]
+An apology for the problems with the 7th PRELIMINARY TOURNAMENT
+"The 7th PRELIMINARY TOURNAMENT for the YOC CHAMPIONSHIP Winter 2006 which was due to take place at 08:00 2006/11/13(PST) was rescheduled for 04:00 on 2006/11/14(AET) owing to technical problems.
+However, it revealed that incorrect amounts of Tournament Points were awarded to the participants and this was corrected in Maintenance today.
+We would like to apologize for all inconveniences caused and would also like to endeavour to make Yu-Gi-Oh! ONLINE a better gaming experience for all our customers.
+Thank you very much for your support.
+
+[11/16/2006 18:50]
+Maintenance Information
+The below problem was corrected during maintenance.
+Tournament Points obtained during the rerun of the 7th PRELIMINARY TOURNAMENT of Yu-Gi-Oh! ONLINE CHAMPIONSHIP 2006 Winter has been adjusted back to the correct values.
+We apologize for all inconveniences and confusion caused.
+
+[11/16/2006 19:00]
+Pack 23 has now been Discontinued.
+The Cards given away with DUELPASS 150's have changed.
+For the next Fortnight, the Cards will be taken from Pack 16.
+
+[11/13/2006 16:40]
+Pack 30 is due for release on 2006/11/17
+Defeat the forces of the dark and become a real duelist!!
+
+[10/05/2006 01:32]
+Pack 29 is due for release on October 13th 2006！
+The one who conquers Chaos will be Victorious!
+
+[10/03/2006 18:18]
+Penalties for players who fraudulently obtained TP
+Players who fraudulently obtained TP during TP Ranking Season 1 have had their names struck off the Ranking List.
+With the start of Season 2 their penalties have now been revoked.
+However, in cases where the player is known to have committed offences of a very serious nature, this will not apply.
+
+[10/01/2006 20:08]
+Forbidden and Restricted Card Lists updated.
+The Newly Forbidden Cards have been removed from all existing Card Packs.
+
+[09/26/2006 21:12]
+Season 2 starts on 2006/10/02
+The Forbidden and Restricted Card List will be updated. Details will not be released until 2006/10/02
+
+[09/07/2006 20:48]
+Pack 21 has now been Discontinued.
+The Cards given away with DUELPASS 150's have changed.
+For the next Fortnight, the Cards will be taken from Pack 14.
+
+[08/31/2006 21:47]
+Pack 28 is due for release on 2006/09/08
+Create your own killer deck with the new Fiend Monsters!
+
+[08/03/2006 18:52]
+Pack 20 has now been Discontinued.
+The Cards given away with DUELPASS 150's have changed.
+For the next Fortnight, the Cards will be taken from Pack 13.
+
+[07/31/2006 21:50]
+Pack 27 is due for release on 2006/08/04!
+Call upon the hidden powers of the "Guardians"! The spirit of the weapons.
+
+[07/24/2006 21:27]
+"Beginner's Pack 2 & 3" now available!
+Good News for all New Duelists!
+The Beginner's Pack is the perfect solution for all New Duelists who aspire to have the same impressive decks as the seasoned veterans of this game!
+
+[07/21/2006 00:00]
+Duel for Free in the Practice Lobby!
+Please click here for details.
+
+[07/21/2006 00:00]
+The number of User Accounts on "Yu-Gi-Oh! ONLINE" passes the 1 Million mark!
+Please click here for details.
+
+[07/21/2006 00:00]
+CHAMPIONSHIP SUMMER 2006
+Please click here for details.
+
+[06/20/2006 01:56]
+Pack 26 is due for release on 2006/06/30!
+Look out for the Newly introduced "Spell Counter" system!
+This amazing new feature will add yet another dimension to your Duels!
+
+[05/24/2006]
+On 2006/06/06 Yu-Gi-Oh! ONLINE will enter another chapter. The following changes will be made to the Game.
+The Lobbies will be restructured.
+Duelists with a total Duel tally of 35 or less can continue to Duel in the "Beginner's Lobby".
+However, those with 36 or more will be Dueling in the new "Open Lobby".
+Level specific Lobbies will be abolished.
+The Level system will undergo a major change!
+The levels will no longer be reset at the beginning of every month and the maximum level will now be 30.
+Your level will be set according to your cumulative score rather than by your standing in comparison to other Duelists.
+A new Ranking system will be introduced!
+Duelists will be given a Tournament Point Ranking (TP Ranking for short) according to how many points they gain from playing various Yu-Gi-Oh! ONLINE Events.Please Click here for details.
+The Forbidden and Restricted Card List will be updated. Details will not be released until 2006/06/05
+
+[05/12/2006]
+Pack 25 due on 05/26/2006!
+Powers of the new Union Monsters will now be unleashed!
+
+[04/21/2006]
+Pack 17 has now been Discontinued.
+The Cards given away with DUELPASS 150's have changed.
+For the next Fortnight, the Cards will be taken from Pack 10.
+
+[04/10/2006]
+Pack 24 is due for release on 04/21/2006!
+See the awesome powers of the Game's new rulers!!
+
+[03/31/2006]
+All products sold on this Website are done so by Konami Digital Entertainment and affiliate company.
+Since March 31st 2006, KONAMI COOPERATION has become known as Konami Digital Entertainment and affiliate company following Corporate Restructuring.
+As a result, Yu-Gi-Oh! ONLINE is now run by Konami Digital Entertainment and affiliate company. However, despite this change, the service will continue with no alterations to its contents.
+We look forward to your continued support of Yu-Gi-Oh! ONLINE."
+From 2/27 onwards, we will be welcoming Duelists from Korea!
+The Korean Lobbies will be opened to all.
+The Below Cards have been added to Pack 22
+Last Turn, Royal Oppression, Gradius' Option
+Pack 23 is due for Releaseon 3/17!
+Command the Protectors of the Crown and get Dueling!
+
+•	02/10/2006
+Pack 22 has been Added.
+The conditions in order to access Pack 22 includes having a total Duel count of 36.
+There are Factors other than just Total Duels involved, but this will remain a secret.
+There are other criteria apart from the total number of Duels, but this will remain a secret.
+Pack 15 has now been Discontinued.
+
+Pack 22 is due for Releaseon 2/10!
+Make the powers of the Revived Spirits tell in Duels!
+The Cards in this Pack will add more Depth and Variety to your Decks!
+Use the Powers of the Spirits to Destroy your Foes!!
+
+Important Notice
+We are aware that there are many users who are using Passwords which can be easily guessed from your Player Names and User ID's. Please refrain from using Passwords that can be easily guessed such as Date of Birth and Country Names. If you are using such a Password, we strongly recommend that you change it. We would also like to recommend that you change your Password on a regular basis.
+The User ID not logged-in for 180 days will be deleted.
+Please be careful about this.
+
+Important Notice
+We have been receiving reports recently of Players who use the below methods to obtain User ID's and Passwords from other Players.
+By Offering to view and reconstruct your Deck.
+By Offering you Free Gift Cards.
+Please be aware that Konami will Never ask you to reveal your Password. We will take this opportunity to ask you to Never disclose your User ID or Password to anyone.
+Customers who unknowingly disclosed their details in the above manner are advised to contact Yu-Gi-Oh! ONLINE Customer Support.
+
+•	12/22/2005
+The Cards given away with DUELPASS 150's have changed.
+For the next Fortnight, the Cards will be taken from Pack 8.
+
+•	12/09/2005
+Pack 21 has now been added.
+The conditions to gain access to this Pack will be to have a Total Duel Count of 151 or More.
+* There are Factors other than just Total Duels involved, but this will remain a secret.
+Pack 14 has now been Discontinued.
+The Cards given away with DUELPASS 150's have changed.
+For the next Fortnight, the Cards will be taken from Pack 7.
+
+•	12/01/2005
+The Forbidden and Restricted Card Lists have been updated.
+The Newly Forbidden Cards have been removed from all existing Card Packs.
+Click here for Details!
+
+•	11/25/2005
+Pack 20 has now been added.
+The conditions to gain access to this Pack will be to have a Total Duel Count of 121 or More.
+* There are Factors other than just Total Duels involved, but this will remain a secret.
+Pack 13 has now been Discontinued.
+The Cards given away with DUELPASS 150's have changed.
+For the next Fortnight, the Cards will be taken from Pack 6.
+
+•	11/18/2005
+CHAMPIONSHIP WINTER 2005 !!
+The quest to find the Greatest Duelist has now begun. The "Yu-Gi-Oh! ONLINE CHAMPIONSHIP WINTER 2005" !!
+The one that makes it through all the gruelling Duels will be crowned the "King of Duelists"!
+Click here for Details!
+
+•	11/14/2005
+Both Forbidden and Restricted Card Lists will be updated on 12/01/2005 The details will not be revealed beforehand. Once the appropriate Cards have been deemed as Forbidden, they will also be removed from all existing Card Packs.
+The Mileage system will be Renewed on 12/01/2005.
+
+•	11/14/2005
+DUELPASS Phase2
+DUELPASS Phase2 Coming Soon!
+5 Cards Now Available
+Release Date:to be announced
+Click here for Details!
+
+•	11/11/2005
+Pack 19 has now been added.
+The conditions to gain access to this Pack will be to have a Total Duel Count of 91 or More.
+* There are Factors other than just Total Duels involved, but this will remain a secret.
+Pack 12 has now been Discontinued.
+The Cards given away with DUELPASS 150's have changed.
+For the next Fortnight, the Cards will be taken from Pack 5.
+
+•	11/02/2005
+New Version of the Installer Now Available.
+The Game can still be played normally even without Reinstalling.
+If you Reinstall using this Installer, new Tracks will be added to the Game Soundtrack
+If you are Reinstalling, please make sure to Uninstall the Game First. Player Data saved locally can be kept.
+In order to reinstall the Game, please use the Admin Settings on your Operating System.
+
+•	10/28/2005
+Pack 18 has now been added.
+The conditions to gain access to this Pack will be to have a Total Duel Count of 61 or More.
+* There are Factors other than just Total Duels involved, but this will remain a secret.
+Pack 11 has now been Discontinued.
+The Cards given away with DUELPASS 150's have changed.
+For the next Fortnight, the Cards will be taken from Pack 4.
+
+•	10/14/2005
+The Beginner's Pack
+Begginer's Pack 1 has now been released!
+The conditions to gain access to this Pack will be to have a Total Duel Count of 36 or More.
+The Game has been sped up.
+The Game will only run faster if you have 450MB+ of Free Space in the Hard Drive which it is installed on. If the update to make the game run faster hasn't been yet applied, it may be applied in the next update.
+The Cards given away with DUELPASS 150's have changed.
+From now on, the Cards will be selected from Discontinued Card Packs. Every Fortnight, there will be a Change of Pack. For the next Fortnight, the Cards will be taken from Pack 3.
+
+•	10/14/2005
+Pack 17 has now been added.
+The conditions to gain access to this Pack will be to have a Total Duel Count of 36 or More.
+* There are Factors other than just Total Duels involved, but this will remain a secret.
+Pack 10 has now been Discontinued.
+
+•	09/30/2005 23:00 PST
+Pack 16 has been added.
+One of the conditions to obtain pack 16 is : When the total # of duels in the Profile reaches 211.
+* There are also undisclosed conditions other than the # of duels.
+Pack 9 has now been Discontinued.
+
+•	09/28/2005
+The Winner's Interview!
+The Interviews of the players who made the last 4 of The Yu-Gi-Oh! ONLINE CHAMPIONSHIP SUMMER 2005 are now on this Homepage. Click here for Details!
+
+•	09/15/2005 23:00 PST
+Pack 15 has been added.
+One of the conditions to obtain pack 15 is : When the total # of duels in the Profile reaches 181.
+* There are also undisclosed conditions other than the # of duels.
+Pack 8 has now been Discontinued.
+
+•	09/01/2005 23:00 PST
+Pack 14 has been added.
+One of the conditions to obtain pack 14 is : When the total # of duels in the Profile reaches 151.
+* There are also undisclosed conditions other than the # of duels.
+Pack 7 has now been Discontinued.
+
+•	09/02/2005
+Corrective Program Download (8/24/2005) Version.
+Details
+If you have installed the game using existing installers, there may have been problems where immediately after the installation, unnecessary files may have been downloaded onto your PC. This is due to the Summer Time settings on your Operating System. In order to avoid this problem, please download the program available below and run it.
+*For users who carried out Online Updates after the 23rd of August, this will not be necessary. Click here for Details!
+
+•	08/18/2005 20:00 PST
+Pack 13 has been added.
+One of the conditions to obtain pack 13 is : When the total # of duels in the Profile reaches 121.
+* There are also undisclosed conditions other than the # of duels.
+Pack 6 has now been Discontinued.
+
+•	08/05/2005 20:00 PST
+Pack 12 has been added.
+One of the conditions to obtain pack 12 is : When the total # of duels in the Profile reaches 91.
+* There are also undisclosed conditions other than the # of duels.
+Pack 5 has now been Discontinued.
+
+•	07/28/2005 18:00 PST
+"Mileage" has been officially released.
+
+•	07/21/2005 20:00 PST
+Pack 11 has been added.
+One of the conditions to obtain pack 11 is: When the total # of duels in the Profile reaches 61.
+* There are also undisclosed conditions other than the # of duels.
+Pack 4 has now been discontinued.
+
+•	07/07/2005 20:00 PST
+Pack 10 has been added.
+One of the conditions to obtain pack 10 is: When the total # of duels in the Profile reaches 36.
+* There are also undisclosed conditions other than the # of duels.
+Pack 3 has now been discontinued.
+
+•	06/23/2005 20:00 PST
+Pack 9 has been added.
+One of the conditions to obtain pack 9 is: When the total # of duels in the Profile reaches 211.
+* There are also undisclosed conditions other than the # of duels.
+
+•	06/09/2005 20:00 PST
+Pack 8 has been added.
+One of the conditions to obtain pack 8 is: When the total # of duels in the Profile reaches 181.
+One of the conditions to obtain pack 7 is: When the total # of duels in the Profile reaches 151.
+One of the conditions to obtain pack 6 is: When the total # of duels in the Profile reaches 121.
+One of the conditions to obtain pack 5 is: When the total # of duels in the Profile reaches 91.
+One of the conditions to obtain pack 4 is: When the total # of duels in the Profile reaches 61.
+One of the conditions to obtain pack 3 is: When the total # of duels in the Profile reaches 36.
+* There are also undisclosed conditions other than the # of duels.
+
+•	06/02/2005 20:00 PST
+Pack 7 has been added.
+One of the conditions to obtain pack 7 is: When the total # of duels in the Profile reaches 151.
+* There are also undisclosed conditions other than the # of duels.
+
+•	05/19/2005 19:00 PST
+Pack 6 has been added.
+One of the conditions to obtain pack 6 is: When the total # of duels in the Profile reaches 121.
+* There are also undisclosed conditions other than the # of duels.
+
+•	05/17/2005 20:00 PST
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+
+•	From 05/19/2005 19:00 PST to 05/19/2005 20:00 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+•	05/05/2005 19:00 PST
+Pack 5 has been added.
+One of the conditions to obtain pack 5 is: When the total # of duels in the Profile reaches 91.
+One of the conditions to obtain pack 4 is: When the total # of duels in the Profile reaches 61.
+One of the conditions to obtain pack 3 is: When the total # of duels in the Profile reaches 36.
+* There are also undisclosed conditions other than the # of duels.
+
+•	04/21/2005 20:00 PST
+
+Pack 4 has been added.
+One of the conditions to obtain pack 4 is: When the total # of duels in the Profile reaches 61.
+* There are also undisclosed conditions other than the # of duels.
+
+•	04/20/2005 19:00 PST
+
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+
+•	From 04/21/2005 19:00 PST to 04/21/2005 20:00 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+•	04/10/2005 23:30 PST
+
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+
+•	From 04/11/2005 0:30 PST to 04/11/2005 0:40 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+•	04/10/2005 17:00 PST
+Worldwide online Duels available on 04/10!!
+
+• 03/27/2005 16:00 PST
+- Schedule for the Launch
+
+•	03/31/2005 01:00 PST
+The beta test ends.
+03/31/2005 01:00- 04/10/2005 15:59 A preparation period.
+
+•	04/10/2005 17:00 PST
+The official launch.
+*Please note that the dates and times above may change.
+
+- For Beta Testers
+Beta testers can keep their User ID and Playername(s).
+Trunk will be reset to a starter Trunk.
+Cards will be given according to the # of Duels during the beta test period.
+Beta testers can keep their Friends List and Ignore List.
+Duel record (Score etc.) will be reset.
+*Some of the data will be kept.
+The Players (Playernames) with 11 or more Duels during the beta test will start from Duelist Level 2.
+The Players (Playernames) with less than 11 Duels during the beta test will be deleted.
+10 DUELPASS Points will be given.
+
+- Changes after the Beta
+	
+DUELPASS Points will be required to play Duels.
+1 Duel costs 1 DUELPASS Point.
+Enter a DUELPASS Code in order to increase DUELPASS Points. DUELPASS Code is printed on the DUELPASS.
+
+"Surrender" function will be added.
+The player can obtain cards regardless of the opponent's disconnection.
+The player who disconnects cannot obtain cards.
+The User ID not logged-in for 180 days will be deleted.
+Please be careful about this.
+
+•	03/11/2005 6:00 PST
+Beta pack 9 has been added.
+ONE of the conditions to obtain each pack is as follows:
+Beta pack 9: When "Total # of duels" in Profile reaches 161
+
+•	03/11/2005 6:00 PST
+Emergency maintenance was conducted on the game servers during the time period below.
+We sincerely apologize for any inconvenience.
+
+•	From 03/11/2005 2:00 PST to 03/11/2005 2:30 PST
+•	03/10/2005 5:30 PST
+
+Maintenance scheduled to take place on 03/10/2005 18:00 PST has been cancelled.
+Systems will operate normally during this time.
+
+•	02/24/2005 00:00 PST
+Beta pack 8 has been added.
+ONE of the conditions to obtain each pack is as follows:
+Beta pack 8: When "Total # of duels" in Profile reaches 141
+
+•	02/24/2005 00:00 PST
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+
+•	From 02/24/2005 17:00 PST to 02/24/2005 17:30 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+•	02/17/2005 00:00 PST
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+
+•	From 02/17/2005 17:00 PST to 02/17/2005 17:30 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+•	02/09/2005 18:00 PST
+Beta pack 7 has been added.
+ONE of the conditions to obtain each pack is as follows:
+Beta pack 3: When "Total # of duels" in Profile reaches 61
+Beta pack 4: When "Total # of duels" in Profile reaches 201
+Beta pack 5: When "Total # of duels" in Profile reaches 81
+Beta psck 6: When "Total # of duels" in Profile reaches 101
+Beta pack 7: When "Total # of duels" in Profile reaches 121
+* Other conditions are not to be disclosed.
+* The players who duel only for collecting cards may not obtain new packs.
+
+1. "1 per 1 card Lobby" is now available for the players of Level 2 and above.
+In this lobby, every player should use a deck that includes only 1 card per the same kind.
+* "1 per 1 card Lobby" is available only in the Japan Region now.
+
+2. The cards included in the starter deck cannot be traded now.
+
+
+•	02/09/2005 00:00 PST
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+
+•	From 02/09/2005 17:00 PST to 02/09/2005 18:00 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+•	01/28/2005 0:00 PST
+
+1. The beta pack 6 has been added.
+One of the conditions for the pack 6 is: When the total # of duels in Profile reaches 101.
+* There are also disclosed conditions other than the # of duels.
+
+2. "1 per 1 card Lobby" is now available for the players of Level 2 and above.
+In this lobby, every player should use a deck that includes only 1 card per the same kind.
+* "1 per 1 card Lobby" is available only in the Japan Region now.
+
+3. As for the beta pack 1-5, the chances to get various cards have been improved.
+1 card was added to the beta pack 3.
+10 cards in the beta pack 5 were changed.
+
+4. The cards included in the starter deck cannot be traded now.
+
+•	01/27/2005 19:30 PST
+
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+
+•	From 01/27/2005 17:00 PST to 01/27/2005 19:00 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+•	01/13/2005 23:30 PST
+The 5th beta pack is now added.
+Partial change has made to the conditions for getting the 3rd/4th pack:
+The 3rd pack: Total # of duels in Profile reaches 61
+The 4th pack: Total # of duels in Profile reaches 201
+The 5th pack: Total # of duels in Profile reaches 81
+* Other conditions are not disclosed.
+* The players who duel only for collecting cards may not get a new pack.
+
+•	01/04/2005 23:30 PST
+Maintenance on the game servers has completed.
+We apologize for the inconvenience.
+
+•	01/04/2005 21:30 PST
+Maintenance will be performed on the game servers during the period below.
+Please be sure to log out from the game before the scheduled time.
+While maintenance is underway you will not be able to connect to the game servers.
+We apologize for this inconvenience.
+
+•	From 01/04/2005 23:00 PST to 01/04/2005 23:30 PST
+* It is possible that maintenance may extend beyond the posted times.
+
+Yu-Gi-Oh! Duel Monsters is now online! Play for free during the beta test period!
+The beta test begins on January 4, 2005 and it is to last through early April 2005. (During this period, the dueling can be done free of charge.)
+
+12/29/2004
+•	Stay tuned for the English Online game. Coming January 14, 2005
+```
+
+## Maintenance changelog
+TODO
+
+# Update changelog (JP)
 Ripped and translated from: [geocities.jp/yugionline2](https://web.archive.org/web/20070311211839/http://www.geocities.jp:80/yugionline2/index2.html)
 ```
 ■ Renewal Information
