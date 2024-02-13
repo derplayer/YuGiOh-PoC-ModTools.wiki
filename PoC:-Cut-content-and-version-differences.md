@@ -1,14 +1,16 @@
 # Cut content
-This game has way too much cut content. Probably an indicator, that the development was rushed to push something out for western markets asap.
-Also, we have access to a "trial" version.
+This game has way too much cut content. Probably an indicator, that the development was rushed to push something out for western markets ASAP.
+Also, we have access to multiple "trial" version.
+This page is [TCRF](https://tcrf.net/The_Cutting_Room_Floor) style, and documents interesting findings.
 
-## Yu-Gi-Oh! Trial Ver.
-The trial version is an interesting piece of history. It predates the release of the first game by almost half a year. One could say it's basically a beta version, because all assets are there (except missing card artwork). The game EXE was compiled in trial mode, so it makes stuff harder. There is no way to change the version to normal, by changing one variable. But it is possible to change it on a case-by-case base. (it's everywhere hard-coded in all subroutines, prob. a compiled define)
+## Yu-Gi-Oh! Trial Ver. (Y)
+The trial version is an interesting piece of history. It predates the release of the first game by almost half a year. `(Trial: 21.05.2003, Final: 27.11.2003)` One could say it's basically a beta version, because all assets are there (except missing card artwork). The game EXE was compiled in trial mode, so it makes stuff harder. There is no way to change the version to normal, by changing one variable. But it is possible to change it on a case-by-case base. (it's everywhere hard-coded in all subroutines, prob. a compiled define)
 
 `TODO: put an example offset here to change scene result`
 
-### Cards
+### Amount of cards
 The trial game contains entries for `1086 cards` in bin files. All the games that were released after it (Y/K/JTP) have entries for `1114 cards`.
+This means that the internal ID will be a bit different to the other Power of Chaos games.
 
 ### Date check
 After `90 days`, the game will stop to work. You will get an error message in Japanese.
@@ -25,6 +27,11 @@ We can hack into the card list scene. 197/256 cards are enabled by default(?, se
 [Video](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/95e74b57-57e2-4b25-a2ce-72bdf7201086)
 
 The deck editor seems to crash in this version.
+
+## Yu-Gi-Oh! Trial Ver. (K/JTP)
+The JTP trial version was compiled a month after the final USA release, and is based on the French version. (JTP USA final: 21.05.2004, JTP trial: 08.06.2004). So it's not that interesting.
+
+`A Kaiba trial is known to exist, but was never dumped!`
 
 ## Yu-Gi-Oh! Power of Chaos (Y/K/JTP)
 ### Japanese version
