@@ -1,5 +1,52 @@
 # Cut content
-TODO
+This game has way too much cut content. Probably an indicator, that the development was rushed to push something out for western markets asap.
+Also, we have access to a "trial" version.
+
+## Yu-Gi-Oh! Trial Ver.
+The trial version is an interesting piece of history. It predates the release of the first game by almost half a year. One could say it's basically a beta version, because all assets are there (except missing card artwork). The game EXE was compiled in trial mode, so it makes stuff harder. There is no way to change the version to normal, by changing one variable. But it is possible to change it on a case-by-case base. (it's everywhere hard-coded in all subroutines, prob. a compiled define)
+
+`TODO: put an example offset here to change scene result`
+
+### Cards
+The trial game contains entries for `1086 cards` in bin files. All the games that were released after it (Y/K/JTP) have entries for `1114 cards`.
+
+### Date check
+After `90 days`, the game will stop to work. You will get an error message in Japanese.
+
+![2024-01-18_16-28-08](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/ea4590e9-a04d-4fff-8842-47875e36424e)
+OCR Translation:
+![2024-01-18_16-33-58](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/c54fa9c9-87cb-427a-827a-21a048c215bf)
+
+To fix this, you just need to remove the registry entries in `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\KONAMI\Yu-Gi-Oh! Power Of Chaos Trial`
+
+### Scene injection
+We can hack into the card list scene. 197/256 cards are enabled by default(?, seems to be random). Many have missing placeholder card asset art.
+
+[Video](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/95e74b57-57e2-4b25-a2ce-72bdf7201086)
+
+The deck editor seems to crash in this version.
+
+## Yu-Gi-Oh! Power of Chaos (Y/K/JTP)
+### Japanese version
+The game was never released officially in Japan. But it contains all the language files completely translated, but never used. The game can also be forced to start in Japanese by the EXE parameter "-LJPN".
+
+### Passcore system
+It was planned to implement a passcode system (enter a passcode to unlock a card) like it was done in other YU-GI-OH video games.
+All passcodes are still in an unused `card_pass.bin` game file in all game variants (Y/K/JTP).
+The feature was probably dropped, because it would be too easy to just search the codes up on the internet with a PC.
+
+The system is still semi-implemented in the Yu-Gi-Oh Trial, and visible in `list_card.txt`.
+```
+Trial list_card example entry:
+// Steel Ogre Grotto #1
+// 0282:29172562[0556]
+data/card/LOB112.bmp
+
+POC list_card example entry:
+//	Steel Ogre Grotto #1
+//	0286:[0556]
+LOB112.bmp
+```
 
 # Regional differences (JTP USA/GER)
 Joey the Passion has various regional releases, that contain all languages. What many don't know is, that the files differ between the US and European release, due to additional development time. The executable and assets contain various fixes. The last version to release after the US was the German one (~6 weeks). So we will focus on that one. This version contains all fixes. Inbetween versions (like the france one are ignored)
@@ -34,27 +81,3 @@ INFO: "###" means that all regional sub-files are affected (to not write them al
 * data\j\title\loadon_other_#.bmp
 * data\j\title\loadon_this_#.bmp
 * data\j\title\lv_#_down.bmp
-
-# Yu-Gi-Oh! Trial Ver.
-The trial version is an interesting piece of history. It predates the release of the first game by almost half a year. One could say it's basically a beta version, because all assets and code are there.
-
-## Date check
-After 90 days, the game will stop to work. You will get an error message in Japanese.
-
-![2024-01-18_16-28-08](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/ea4590e9-a04d-4fff-8842-47875e36424e)
-
-OCR Translation:
-
-![2024-01-18_16-33-58](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/c54fa9c9-87cb-427a-827a-21a048c215bf)
-
-To fix this, you just need to remove the registry entries in `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\KONAMI\Yu-Gi-Oh! Power Of Chaos Trial`
-
-## Scene injection
-We can hack into the card list scene. 197/256 cards are enabled by default(?, seems to be random). Many have missing placeholder card asset art.
-
-[Video](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/95e74b57-57e2-4b25-a2ce-72bdf7201086)
-
-The deck editor seems to crash in this version.
-
- 
-
