@@ -134,8 +134,8 @@ Working but*
 * Kycoo the Ghost Destroyer (Removes only monsters, that is the appropriate effect but the description of the card sticks with the first TCG mistranslation of removing any card, I would consider it fully functional with an error in the effect description)
 * Tornado Bird (Effect works, but the effect dialogue is wrong)
 
-## card_pass.bin
-`TODO: UNKNOWN`
+## card_pass.bin (unused)
+Contains [passcodes](https://yugioh.fandom.com/wiki/Passcode) to enable cards by entering those. 4 bytes (INT) per card. The hex value as decimal number is the password. This file is unused in all three Y/K/J versions. But, it seems, that it was planned at the time of development. For more info, visit the Cut content page.
 
 ## card_prop.bin
 `TODO: describe the structure fully`
