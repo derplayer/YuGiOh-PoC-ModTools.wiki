@@ -36,13 +36,16 @@ All passcodes are still in an unused `card_pass.bin` game file in all game varia
 The feature was probably dropped, because it would be too easy to just search the codes up on the internet with a PC.
 
 The system is still semi-implemented in the Yu-Gi-Oh Trial, and visible in `list_card.txt`.
+
+Yu-Gi-Oh! Trial - list_card.txt example entry:
 ```
-Trial list_card example entry:
 // Steel Ogre Grotto #1
 // 0282:29172562[0556]
 data/card/LOB112.bmp
+```
 
-POC list_card example entry:
+Yu-Gi-Oh! Power of Chaos - list_card.txt example entry:
+```
 //	Steel Ogre Grotto #1
 //	0286:[0556]
 LOB112.bmp
