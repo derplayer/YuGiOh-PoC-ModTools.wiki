@@ -33,7 +33,7 @@ Scene ID for (2006-02) - 004A7FA9
 1D - Crash
 1E - Crash
 1F - Crash
-20 - Crash
+20 - Crash (duel log related)
 21 - Crash
 22 - Crash
 23 - options
