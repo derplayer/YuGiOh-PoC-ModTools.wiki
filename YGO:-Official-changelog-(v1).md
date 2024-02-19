@@ -1880,4 +1880,15 @@ The game server is out of order. We apologize for the inconvenience. Please see 
 - Yu-Gi-Oh Duel Monsters is finally online!
 You can play for free during the beta test period!	
 
-Spring 2005: Full-scale service is scheduled to begin.```
+Spring 2005: Full-scale service is scheduled to begin.
+```
+
+# Press Release
+
+* 11/16/2004 [Yu-Gi-Oh! Goes Online](https://web.archive.org/web/20090621001456/http://www.gamezone.com/news/11_16_04_02_02AM.htm)
+
+* 04/11/2005 [“Yu-Gi-Oh! Online” Full-Scale Service to Start Simultaneously in Japan, US and Europe](https://web.archive.org/web/20090621001456/http://www.gamezone.com/news/04_11_05_12_45PM.htm)
+
+* 12/15/2006 [Yu-Gi-Oh! ONLINE evolves](https://web.archive.org/web/20090621001456/http://www.gamezone.com/news/12_15_06_10_00AM.htm)
+
+* 02/15/2007 [Konami Unveils New DUELPASS for Yu-Gi-Oh! Online Duel Evolution](https://web.archive.org/web/20090621001456/http://www.gamezone.com/news/02_15_07_07_06AM.htm)
