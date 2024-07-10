@@ -1,4 +1,4 @@
-# Used Domains (YGO2)
+# Used Domains
 * 127.0.0.1 yugioh-online.net
 * 127.0.0.1 www.yugioh-online.net
 * 127.0.0.1 download.yugioh-online.net
