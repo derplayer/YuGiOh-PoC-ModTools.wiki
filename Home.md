@@ -8,7 +8,7 @@ Useful Power of Chaos Modding Resources
 * [Power of Chaos modding tutorial series](https://www.youtube.com/playlist?list=PLFjKV3y-QNnW-YM5q28Waeok1PYb7z1qh)
 
 # Open source libraries used in the game
-Power of Chaos v1 (Y/K/JTP) and v2 (Online) engine is in reality the public domain [yaneSDK engine](https://tetris.wiki/YaneuraoGameScript_2000) combined with a few smaller libraries (YGO only) like `libjpeg`, `libpng`, `zlib`, etc. The used graphic effects for example are basically a 1:1 copy and paste from yaneSDK v2 examples.
+Power of Chaos v1 (Y/K/JTP) and v2 (Online) engine is in reality the public domain [yaneSDK engine](https://github.com/derplayer/OpenJoey) combined with a few smaller libraries (YGO only) like `libjpeg`, `libpng`, `zlib`, etc. The used graphic effects for example are basically a 1:1 copy and paste from yaneSDK v2 examples.
 
 The SDK version that was used in Y/K/JTP and YGO1 is based on the SDKv2 branch.
 The SDK version that was used in YGO2 is probably a SDKv2/SDKv3 hybrid version (for example, the audio system is from SDK v2, but the task system is from SDK v3).
