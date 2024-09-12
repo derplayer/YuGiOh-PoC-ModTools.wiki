@@ -11,9 +11,9 @@ At one time (late 2009) the [game server API duel endpoint](https://web.archive.
 [20091217092639_list.txt](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/11939686/20091217092639_list.txt)
 
 # Duel logs (archived by players)
-[duellogs_dubina.zip](https://github.com/user-attachments/files/16982010/duellogs_dubina.zip)
+[duellogs_cyberponix.zip (2007-08)](https://github.com/user-attachments/files/16982027/duellogs_cyberponix.zip)
 
-[duellogs_cyberponix.zip](https://github.com/user-attachments/files/16982027/duellogs_cyberponix.zip)
+[duellogs_dubina.zip (2008-2009)](https://github.com/user-attachments/files/16982010/duellogs_dubina.zip)
 
 # YGO2 Decks
 Recovered decks from YGO2 clients.
