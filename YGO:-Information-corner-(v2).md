@@ -2,15 +2,18 @@
 [The page moved over to lostmedia Wiki for better visibility.](https://lostmediawiki.com/Yu-Gi-Oh_Online_(partially_found_defunct_online_game;_2004-2012))
 
 # API duel logs
-At one time (late 2009, launch preparations for YGO3) the [game server API duel endpoint](https://web.archive.org/web/20091116092940/http://download.yugioh-online.net/duellogs/last/World/8/A/list.txt) was wrongly configured, and one world leak duel replay data blobs (world 8/A, "global world") and those were captured by archive.org. One log contains 500 matches. Those replay data could be played, but we don't have a coresponding version for those replays. An attempt to play it in an older client will just crash the game.
+At one time (late 2009) the [game server API duel endpoint](https://web.archive.org/web/20091116092940/http://download.yugioh-online.net/duellogs/last/World/8/A/list.txt) was indexed by an search engine, that is related to duel replay data (world 8/A, "global world") and those were captured by archive.org. One log contains 500 matches at moment of capture. The duel logs are sadly incomplete, and the binary blobs in those contain only Card IDs (for the card search dialog in duel logs tab).
 
-![2023-07-03_21-03-03](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/82b10f06-a8c1-4958-8b27-28550b3d4c1a)
-![2023-07-03_21-03-43](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/459f0bc7-db82-4d25-8861-98ab9a2cd62c)
-![2023-07-13_20-35-44](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/e6174f18-ae74-4fda-a639-679a08806272)
+<a href="[url](https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/e6174f18-ae74-4fda-a639-679a08806272)"><img src="https://github.com/derplayer/YuGiOh-PoC-ModTools/assets/18738917/e6174f18-ae74-4fda-a639-679a08806272" align="center" height="400" width="500" ></a>
 
 [20091116092940_list.txt](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/11939684/20091116092940_list.txt)
 
 [20091217092639_list.txt](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/11939686/20091217092639_list.txt)
+
+# Duel logs (archived by players)
+[duellogs_dubina.zip](https://github.com/user-attachments/files/16982010/duellogs_dubina.zip)
+
+[duellogs_cyberponix.zip](https://github.com/user-attachments/files/16982027/duellogs_cyberponix.zip)
 
 # YGO2 Decks
 Recovered decks from YGO2 clients.
