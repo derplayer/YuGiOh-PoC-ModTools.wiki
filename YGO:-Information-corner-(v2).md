@@ -30,11 +30,11 @@ Recovered decks from YGO2 clients.
 * 8: connect_to_lobby_scene
 * 9: create_avatar_scene
 * 10: UNKNOWN
-* 11: deck_editor_scene
-* 12: deck_editor_scene_alternative
+* 11: unk_scene_lobby_ingame_related
+* 12: main_ingame_lobby_scene
 * 13: tournament_scene
 * 14: shop_scene
-* 15: debug_scene
+* 15: debug_menu_scene
 * 16: UNKNOWN
 * 17: user_pass_dialog_scene
 * 18: empty_debug_scene
@@ -46,15 +46,15 @@ Recovered decks from YGO2 clients.
 * 24: won_card_scene
 * 25: UNKNOWN
 * 26: debug_card_type_scene
-* 28: prepare_duel_stuff;
-* 29: duel_log_download_scene
-* 30: jankenscene
+* 28: replay_duel_scene;
+* 29: duel_log_download_scene/duel_end_scene
+* 30: replay_duel_janken_scene
 * 31: UNKNOWN
 * 32: duel_log_download_scene_alternative
 * 33: duellog_upload_test_http
 * 34: START_DUEL (Mode 1)
 * 35: UNKNOWN
-* 36: UNKNOWN
+* 36: deck_editor_scene
 * 37: UNKNOWN
 * 38: card_trade_dialog_scene
 * 39: player_bin_related_scene
