@@ -23,13 +23,13 @@ Recovered decks from YGO2 clients.
 * 1: login_boot_scene
 * 2: konami_splashscreen_scene
 * 3: korea_rating_splashscreen
-* 4: sub_409575
+* 4: main_menu_scene
 * 5: login_info_box_scene
 * 6: login_userpass_scene
 * 7: create_player_profile_scene
 * 8: connect_to_lobby_scene
 * 9: create_avatar_scene
-* 10: UNKNOWN
+* 10: player_room_scene
 * 11: unk_scene_lobby_ingame_related
 * 12: main_ingame_lobby_scene
 * 13: tournament_scene
@@ -38,11 +38,11 @@ Recovered decks from YGO2 clients.
 * 16: UNKNOWN
 * 17: user_pass_dialog_scene
 * 18: empty_debug_scene
-* 19: UNKNOWN
+* 19: UNKNOWN (stress test?)
 * 20: map_viewer_debug_scene
 * 21: debug_npc_dialog_scene
-* 22: UNKNOWN
-* 23: UNKNOWN
+* 22: UNKNOWN (result screen related?)
+* 23: UNKNOWN (redirects to tournament scene)
 * 24: won_card_scene
 * 25: UNKNOWN
 * 26: debug_card_type_scene
@@ -53,7 +53,7 @@ Recovered decks from YGO2 clients.
 * 32: duel_log_download_scene_alternative
 * 33: duellog_upload_test_http
 * 34: START_DUEL (Mode 1)
-* 35: UNKNOWN (loads scene 12 aka main lobby)
+* 35: UNKNOWN
 * 36: deck_editor_scene
 * 37: deck_edit_oponent_wait
 
