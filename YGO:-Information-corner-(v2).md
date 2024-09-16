@@ -53,9 +53,11 @@ Recovered decks from YGO2 clients.
 * 32: duel_log_download_scene_alternative
 * 33: duellog_upload_test_http
 * 34: START_DUEL (Mode 1)
-* 35: UNKNOWN
+* 35: UNKNOWN (loads scene 12 aka main lobby)
 * 36: deck_editor_scene
-* 37: UNKNOWN
+* 37: deck_edit_oponent_wait
+
+![2024-09-16_03-15-07](https://github.com/user-attachments/assets/f7088cdd-6d72-4659-99b4-dc33087aabbc)
 * 38: card_trade_dialog_scene
 * 39: player_bin_related_scene
 * 40: tournament_price_scene
