@@ -19,7 +19,8 @@ At one time (late 2009) the [game server API duel endpoint](https://web.archive.
 Recovered decks from YGO2 clients.
 [YGO2 Decks.zip](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/12042995/YGO2.Decks.zip)
 
-# Scene ID List (2006-10 (aka 2006-12), names are thought up)
+# Scene ID List (2006-10 (aka 2006-12) - names are thought up)
+`Scene switch at: 0x00596340`
 * 0: empty scene (default)
 * 1: default (server patch check boot)
 * 2: logo
