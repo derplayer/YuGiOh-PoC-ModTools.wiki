@@ -30,6 +30,6 @@ The "Yu-Gi-Oh! Online" executable still has leftover references to files, that d
 * Yu-Gi-Oh! Online: Duel Accelerator is not supported (yet?, they are about ~10% similar).
 
 Yu-Gi-Oh! Online: Duel Evolution is a major engine upgrade, but the core codebase and networking is still the same.
-It's the best version for reserve engineering, because it is full of debug stuff and feature rich. But barely any client installer survived.
+It's the best version for reserve engineering, because it is full of debug stuff and feature rich.
 
 Yu-Gi-Oh! Online: Duel Accelerator is far apart from the older entries. The engine was rewritten with the help of the opensource engine [Irrlicht Engine](https://irrlicht.sourceforge.io/). "easyMultiPlay" lib(?) is used for network communication.
