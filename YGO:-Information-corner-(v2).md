@@ -19,6 +19,45 @@ At one time (late 2009) the [game server API duel endpoint](https://web.archive.
 Recovered decks from YGO2 clients.
 [YGO2 Decks.zip](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/12042995/YGO2.Decks.zip)
 
+# Scene ID List (2006-10 (aka 2006-12), names are thought up)
+* 0: empty scene (default)
+* 1: default (server patch check boot)
+* 2: logo
+* 3: menu
+* 4: login
+* 5: login-username
+* 6: player_profile_creation
+* 7: yo2ConnectLobbyScene (netLobby ERROR)
+* 8: ChangeAvatar (not finished)
+* 9: Map_scene? (broken, hangs at YG_MSG_REQAVATARINFO)
+* 10: broken region text scene (unk)
+* 11: main_ui_scene (hangs at YG_MSG_REQBLOCKPLAYERLIST)
+* 12: yo2AreaMapScene (broken)
+* 13: test debug menu
+* 14: debug submenu
+* 15: debug submenu
+* 16: debug submenu (unlisted, return button at right)
+* 17: MAP debug scene
+* 18: lobby debug (crashes)
+* 19: ui popup dialog (crashes)
+* 20: duel_scene_card_ui_widget
+* 21: crashes
+* 22: debug submenu
+* 23: empty scene
+* 24: duel_stackdeck
+* 25: crash
+* 26: duel_janken
+* 27: debug submenu
+* 28: yo2CardSwapDummyScene (crashes)
+* 29: debug submenu
+* 30: duel_best_of_3
+* 31: debug submenu (deck submenu)
+* 32: deck editor
+* 33: debug submenu (deck submenu - kaban SAVE)
+* 34: debug submenu (deck submenu - trade menu)
+* 35: debug submenu (return dialog)
+* 36: debug submenu (avatar edit prototype)
+
 # Scene ID List (2008-11, names are thought up)
 * 1: login_boot_scene
 * 2: konami_splashscreen_scene
