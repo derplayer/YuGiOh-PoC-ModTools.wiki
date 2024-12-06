@@ -13,7 +13,6 @@ The Yu-Gi-Oh 2 Online 2008 ver. has gigantic RTTI signature leaks, but also the 
 
 ## Traffic flow for 2004-09 build (with domain redirect, without it will wait for a server answer forever until timeout kicks in (minutes))
 > Compiled with: Visual C (.NET 2002) or Visual C (.NET 2003)
-### Used tool: IDA Free 8.3
 > * prepare socket for endpoint (005DB2EC)
 > * try to connect to namespace via wsocket32 (005DB310)
 > * domain does not exist anymore, addres cant be resolved (duh)
