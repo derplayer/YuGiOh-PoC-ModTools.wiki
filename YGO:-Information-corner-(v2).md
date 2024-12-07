@@ -19,6 +19,15 @@ At one time (late 2009) the [game server API duel endpoint](https://web.archive.
 Recovered decks from YGO2 clients.
 [YGO2 Decks.zip](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/12042995/YGO2.Decks.zip)
 
+# YGO2 hidden hotkeys (2006-10)
+* In CPU debug duel: you can give yourself any card you want by pressing Ctrl + Click on any card, then inputting the card ID in the window popup.
+* Hold Ctrl over any card to see its IDs under your LP. (debug label output)
+* Pressing TAB on any card will make it blank.
+* Press and hold 6 then press tab, this will shuffle your hand.
+* Press and hold N then tab, will auto win. 
+* Press and hold Q then tab, this will close the game (lol)
+* Additional debug output (only visible via restored log stubs): SHIFT + W, SHIFT + E, SHIFT + X, SHIFT + C
+
 # Scene ID List (2006-10 (aka 2006-12) - names are thought up)
 `Scene switch at: 0x00596340`
 * 0: empty scene (default)
