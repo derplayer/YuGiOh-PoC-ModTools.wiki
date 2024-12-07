@@ -28,6 +28,9 @@ Recovered decks from YGO2 clients.
 * Press and hold Q then tab, this will close the game (lol)
 * Additional debug output (only visible via restored log stubs): SHIFT + W, SHIFT + E, SHIFT + X, SHIFT + C
 
+# Card ID list (can be used in Ctrl+Click hotkey dialog)
+[Card_IDs.txt](https://github.com/user-attachments/files/18048732/Card_IDs.txt)
+
 # Buggy cards (2006-10)
 * Cyber Jar
 * Giant Germ
