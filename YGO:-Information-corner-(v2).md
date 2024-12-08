@@ -37,7 +37,7 @@ Recovered decks from YGO2 clients.
 * Monster Reborn
 
 # ASM notes (2006-10)
-`0x03420912` default deck address
+`0x03420F0` default deck address
 
 # Scene ID List (2006-10 (aka 2006-12) - names are thought up)
 `Scene switch at: 0x00596340`
