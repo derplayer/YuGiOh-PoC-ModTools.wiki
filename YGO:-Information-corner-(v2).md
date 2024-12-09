@@ -68,7 +68,7 @@ Recovered decks from YGO2 clients.
 * 22: debug submenu
 * 23: empty scene
 * 24: duel_stackdeck
-* 25: crash
+* 25: crashes normally (but redirects at end of scene 24 (when match is done) to scene 13, debug menu)
 * 26: duel_janken
 * 27: debug submenu
 * 28: yo2CardSwapDummyScene (crashes)
