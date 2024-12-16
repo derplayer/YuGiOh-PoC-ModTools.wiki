@@ -125,3 +125,62 @@ Recovered decks from YGO2 clients.
 * 40: tournament_price_scene
 * 41: colorgrade_debug_scene
 * 42: avatar_create_debug_scene
+
+# Card board operation IDs (2007-03, not all operations have a string left)
+| Case ID | Nullsub String | Parameters |
+|---------|----------------|------------|
+| 1       | "DUEL_VIEW_DUEL_START\n" | None |
+| 2       | "DUEL_VIEW_DUEL_END iResult=%d\n" | iResult=%d |
+| 3       | None | None |
+| 4       | "DUEL_VIEW_PHASE_CHANGE iPlayer=%d iPhase=%d\n" | iPlayer=%d iPhase=%d |
+| 5       | "DUEL_VIEW_TURN_CHANGE iPlayer=%d\n" | iPlayer=%d |
+| 6       | "DUEL_VIEW_FIELD_CHANGE iPlayer=%d\n" | iPlayer=%d |
+| 7       | "DUEL_VIEW_RUN_LIST iPlayer=%d iPos=%d iIndex=%d\n" | iPlayer=%d iPos=%d iIndex=%d |
+| 8       | "DUEL_VIEW_BGM_UPDATE\n" | None |
+| 9       | "DUEL_VIEW_BATTLE_INIT iPlayer=%d\n" | iPlayer=%d |
+| 10      | "DUEL_VIEW_BATTLE_END\n" | None |
+| 11      | "DUEL_VIEW_BATTLE_ATTACK iBtlSrc=%d iDefPlayer=%d iBtlDst=%d\n" | iBtlSrc=%d iDefPlayer=%d iBtlDst=%d |
+| 12      | "DUEL_VIEW_BATTLE_RUN damage1P=%d damage2P=%d flag1P=%d flag2P=%d\n" | damage1P=%d damage2P=%d flag1P=%d flag2P=%d |
+| 13      | "DUEL_VIEW_LIFE_SET iPlayer=%d iLife=%d\n" | iPlayer=%d iLife=%d |
+| 14      | "DUEL_VIEW_LIFE_DAMAGE iPlayer=%d iDamage=%d fWait=%d iType=%d\n" | iPlayer=%d iDamage=%d fWait=%d iType=%d |
+| 15      | "DUEL_VIEW_LIFE_RECOVER\n" | None |
+| 16      | "DUEL_VIEW_HAND_SHUFFLE iPlayer=%d\n" | iPlayer=%d |
+| 17      | "DUEL_VIEW_HAND_SHOW iPlayer=%d iIndex=%d wUniqueID=%d\n" | iPlayer=%d iIndex=%d wUniqueID=%d |
+| 19      | "DUEL_VIEW_FIELD_CHANGE iPlayer=%d\n" | iPlayer=%d |
+| 20      | "DUEL_VIEW_DECK_RESET iPlayer=%d iLocate=%d iPlayer=%d wUniqueID=%d\n" | iPlayer=%d iLocate=%d iPlayer=%d wUniqueID=%d |
+| 21      | "DUEL_VIEW_DECK_FLIPTOP iPlayer=%d iLocate=%d\n" | iPlayer=%d iLocate=%d |
+| 22      | "DUEL_VIEW_GRAVE_TOP iPlayer=%d iLocate=%d wCardID=%d\n" | iPlayer=%d iLocate=%d wCardID=%d |
+| 23      | "DUEL_VIEW_CARD_LOCKON iPlayer=%d iLocate=%d iIndex=%d\n" | iPlayer=%d iLocate=%d iIndex=%d |
+| 24      | "DUEL_VIEW_CARD_MOVE wEffect=%d wCardID=%d stFrom=%d stTo=%d\n" | wEffect=%d wCardID=%d stFrom=%d stTo=%d |
+| 25      | "DUEL_VIEW_CARD_SWAP stFrom=%d stTo=%d\n" | stFrom=%d stTo=%d |
+| 26      | None | None |
+| 27      | None | None |
+| 28      | "DUEL_VIEW_CARD_SET iPlayer=%d iLocate=%d fTurn=%d\n" | iPlayer=%d iLocate=%d fTurn=%d |
+| 29      | "DUEL_VIEW_CARD_BREAK iPlayer=%d iPos=%d iIndex=%d wCardID=%d\n" | iPlayer=%d iPos=%d iIndex=%d wCardID=%d |
+| 30      | "DUEL_VIEW_CARD_EXPLOSION iPlayer=%d iLocate=%d wCardID=%d\n" | iPlayer=%d iLocate=%d wCardID=%d |
+| 32      | "DUEL_VIEW_CARD_HAPPEN wInternalID=%d\n" | wInternalID=%d |
+| 33      | None | None |
+| 34      | None | None |
+| 35      | None | None |
+| 37      | None | None |
+| 38      | None | None |
+| 39      | "DUEL_VIEW_MONST_SHUFFLE iPlayer=%d wFlag=%d\n" | iPlayer=%d wFlag=%d |
+| 40      | None | None |
+| 41      | None | None |
+| 42      | None | None |
+| 43      | None | None |
+| 45      | None | None |
+| 46      | "DUEL_VIEW_CHAIN_SET iPlayer=%d iSrcLocate=%d iNum=%d\n" | iPlayer=%d iSrcLocate=%d iNum=%d |
+| 47      | "DUEL_VIEW_CHAIN_RUN iPlayer=%d iSrcLocate=%d iNum=%d\n" | iPlayer=%d iSrcLocate=%d iNum=%d |
+| 49      | "DUEL_VIEW_RUN_DIALOG s_sStr=%s iType=%d iParam=%d\n" | s_sStr=%s iType=%d iParam=%d |
+| 50      | "DUEL_VIEW_RUN_LIST iPlayer=%d iType=%d\n" | iPlayer=%d iType=%d |
+| 51      | "DUEL_VIEW_RUN_SUMMON iPlayer=%d iLocate=%d wInternalCardID=%d\n" | iPlayer=%d iLocate=%d wInternalCardID=%d |
+| 52      | "DUEL_VIEW_RUN_SUMMON CCardStatus=%d wInternalCardID=%d\n" | CCardStatus=%d wInternalCardID=%d |
+| 53      | "DUEL_VIEW_RUN_FUSION iPlayer=%d wCardID=%d iNum=%d\n" | iPlayer=%d wCardID=%d iNum=%d |
+| 54      | "DUEL_VIEW_RUN_DETAIL wInternalID=%d\n" | wInternalID=%d |
+| 55      | "DUEL_VIEW_DECK_FLIPTOP iPlayer=%d iLocate=%d iNum=%d iFlash=%d iFace=%d\n" | iPlayer=%d iLocate=%d iNum=%d iFlash=%d iFace=%d |
+| 56      | "DUEL_VIEW_RUN_DICE iPlayer=%d iLocate=%d iDice=%d\n" | iPlayer=%d iLocate=%d iDice=%d |
+| 58      | "DUEL_VIEW_RUN_FINISH\n" | None |
+| 59      | "DUEL_VIEW_RUN_EXODIA\n" | None |
+| 60      | "DUEL_VIEW_RUN_VIJA iPlayer=%d iLocate=%d iIndex=%d fFinish=%d\n" | iPlayer=%d iLocate=%d iIndex=%d fFinish=%d |
+| 62      | "DUEL_VIEW_RUN_EXTRA\n" | None |
