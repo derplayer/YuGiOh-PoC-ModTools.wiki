@@ -126,7 +126,8 @@ Recovered decks from YGO2 clients.
 * 41: colorgrade_debug_scene
 * 42: avatar_create_debug_scene
 
-# Card board operation IDs (2007-03, not all operations have a string left)
+# Card board operation IDs (2007-03)
+* not all operations have a string left)
 | Case ID | Nullsub String | Parameters |
 |---------|----------------|------------|
 | 1       | "DUEL_VIEW_DUEL_START\n" | None |
