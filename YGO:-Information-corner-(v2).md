@@ -2,7 +2,7 @@
 [The page moved over to lostmedia Wiki for better visibility.](https://lostmediawiki.com/Yu-Gi-Oh_Online_(partially_found_defunct_online_game;_2004-2012))
 
 # NPC Data
-All NPC data was streamed from server to client at runtime to the client (BIN format), so it's basically lost forever. But those can be recreated because many pages wrote down how the NPCs were structured.
+NPC data was streamed from server to client at runtime to the client (BIN format, decks, rewards and so on, not GFX), so those are basically lost forever. But they can be recreated more or less because many pages wrote down how the NPCs were structured.
 * [DuelEvolution blog - Domino City 2008-02-10](https://duelevolution.wordpress.com/2007/09/09/npc-domino-city/)
 * [DuelEvolution blog - 02/2009](https://web.archive.org/web/20090217110225/http://www.duelevolution.info/npc/)
 * [DuelCity - October 4, 2007](https://web.archive.org/web/20071011032109/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
