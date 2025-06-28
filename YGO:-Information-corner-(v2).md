@@ -10,6 +10,7 @@ NPC data was streamed from server to client at runtime to the client (BIN format
 * [DuelCity - October 4, 2007](https://web.archive.org/web/20071011032109/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
 * [DuelCity - October 19, 2007](https://web.archive.org/web/20071027055911/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
 * [DuelCity -  February 1, 2008](https://web.archive.org/web/20080410102542/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
+* [Yugipedia - Deck DATA](https://yugipedia.com/wiki/Yami_Yugi_(Online))
 
 # CardPack data
 All related files to it are under the path "data\cardpack". Booster packs are in .iid format. Structure Decks in .ydc format.
