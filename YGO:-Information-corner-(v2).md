@@ -14,7 +14,8 @@ NPC data was streamed from server to client at runtime to the client (BIN format
 # CardPack data
 All related files to it are under the path "data\cardpack". Booster packs are in .iid format. Structure Decks in .ydc format.
 The relationship/definition format to match those files with Game IDs changed somewhere mid. 2007 onwards. In the game versions before, it worked with simple txt files. After the refactoring, it all moved into an "BIN" system that works similar to the card BIN system. The old files are still there but are from now on unused and out-of-date leftovers.
-Data be verified at [YGO2 pack index.](https://web.archive.org/web/20081231041745fw_/http://www.geocities.jp/yugiohonlinepart000001/menu.html)
+Data be verified at [YGO2 pack index.](https://web.archive.org/web/20081227150254fw_/http://www.geocities.jp/yugiohonlinepart000001/pkl.html)
+or [here (Menu).](https://web.archive.org/web/20081231041745fw_/http://www.geocities.jp/yugiohonlinepart000001/menu.html)
 
 # API duel logs
 At one time (late 2009) the [game server API duel endpoint](https://web.archive.org/web/20091116092940/http://download.yugioh-online.net/duellogs/last/World/8/A/list.txt) was indexed by an search engine, that is related to duel replay data (world 8/A, "global world") and those were captured by archive.org. One log contains 500 matches at moment of capture. The duel logs are sadly incomplete, and the binary blobs in those contain only Card IDs (for the card search dialog in duel logs tab).
