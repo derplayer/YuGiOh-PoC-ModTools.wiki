@@ -3,11 +3,11 @@
 
 # NPC Data
 All NPC data was streamed from server to client at runtime to the client (BIN format), so it's basically lost forever. But those can be recreated because many pages wrote down how the NPCs were structured.
-[DuelEvolution blog - Domino City 2008-02-10](https://duelevolution.wordpress.com/2007/09/09/npc-domino-city/)
-[DuelEvolution blog - 02/2009](https://web.archive.org/web/20090217110225/http://www.duelevolution.info/npc/)
-[DuelCity - October 4, 2007](https://web.archive.org/web/20071011032109/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
-[DuelCity - October 19, 2007](https://web.archive.org/web/20071027055911/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
-[DuelCity -  February 1, 2008](https://web.archive.org/web/20080410102542/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
+* [DuelEvolution blog - Domino City 2008-02-10](https://duelevolution.wordpress.com/2007/09/09/npc-domino-city/)
+* [DuelEvolution blog - 02/2009](https://web.archive.org/web/20090217110225/http://www.duelevolution.info/npc/)
+* [DuelCity - October 4, 2007](https://web.archive.org/web/20071011032109/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
+* [DuelCity - October 19, 2007](https://web.archive.org/web/20071027055911/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
+* [DuelCity -  February 1, 2008](https://web.archive.org/web/20080410102542/http://www.duelcity.com/index.php?categoryid=1&p2000_articleid=39)
 
 # API duel logs
 At one time (late 2009) the [game server API duel endpoint](https://web.archive.org/web/20091116092940/http://download.yugioh-online.net/duellogs/last/World/8/A/list.txt) was indexed by an search engine, that is related to duel replay data (world 8/A, "global world") and those were captured by archive.org. One log contains 500 matches at moment of capture. The duel logs are sadly incomplete, and the binary blobs in those contain only Card IDs (for the card search dialog in duel logs tab).
