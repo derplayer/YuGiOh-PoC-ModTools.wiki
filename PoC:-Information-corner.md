@@ -154,6 +154,10 @@ Strings are null terminated. - `0x00`
 Line break seems to be double null terminator - `0x0000`
 Pointers for every string are in the matching `dlg_text###.bin` file, so it's all a bit redundant.
 
+# system.dat
+You can use decode_save on a system.dat file. On the resulting byte array, card data is at 0x14 + card_id * 2. The first byte of a card is the number of copies you have of that card. I don't know about the second byte but the second bit of the second byte determines if the card is marked as "new" or not.
+[Proof of concept by ideka](https://gist.github.com/ideka/af4bc83f6dceac7d8314e18e83f69499)
+
 # Hardcoded effects in EXE
 * Forbidden & Limited Banlist - [https://www.youtube.com/watch?v=yCyuiQWeIhI](https://www.youtube.com/watch?v=yCyuiQWeIhI)
 * Card effect code
