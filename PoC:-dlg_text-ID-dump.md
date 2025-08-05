@@ -1,3 +1,5 @@
+Seems that Power of Chaos basicly used the [https://yugioh.fandom.com/wiki/Yu-Gi-Oh!_The_Eternal_Duelist_Soul](Yu-Gi-Oh! The Eternal Duelist Soul) text bank and edited it a bit. There are many leftovers lol!
+
 # POC: YUGI V1 (ENG)
 <pre>
 0 DialogTextId: reserved.
