@@ -1,0 +1,4327 @@
+# POC: YUGI V1 (ENG)
+<pre>
+0 DialogTextId: reserved.
+1 DialogTextId: Summoning this monster requires @31 Tribute@0. Do you wish to @2Summon@0?
+2 DialogTextId: Summoning this monster requires @32 @0Tributes. Do you wish to @2Summon@0?
+3 DialogTextId: Please select 1st monster as @3Tribute@0.
+4 DialogTextId: Please select 2nd monster as @3Tribute@0.
+5 DialogTextId: Please select a monster as @3Tribute@0.
+6 DialogTextId: Do you surrender ?
+7 DialogTextId: @2%s@0's effect is activated. Resolve it as part of a @3Chain@0?
+8 DialogTextId: @2%s@0 is activated. Resolve it as part of a @3Chain@0?
+9 DialogTextId: Do you wish to pay @3500LP@0 to view your opponent's hand?
+10 DialogTextId: Do you wish to change the position of your opponent's face-up monster ?
+11 DialogTextId: Do you wish to discard a Spell Card from your hand ?
+12 DialogTextId: Please select the Spell Card you wish to discard from your hand.
+13 DialogTextId: Do you wish to @3Special-Summon@0 @2%s@0 to the field?
+14 DialogTextId: Your opponent has @3Special Summoned@0 @2%s@0. Do you wish to @2Special-Summon@0 a monster from your @3Graveyard@0?
+15 DialogTextId: As a replacement, select one of your monsters as a target for attack.
+16 DialogTextId: As a replacement, select one of your opponent's monsters as a target for attack.
+17 DialogTextId: Select a DARK monster with ATK factors of 1000 or below as @3Tribute@0.
+18 DialogTextId: Please select a monster as @3Tribute@0.
+19 DialogTextId: Please select @2%s@0 as @2Tribute@0
+20 DialogTextId: Please select a Spell Card to be discarded from your hand.
+21 DialogTextId: There are no cards to be added from your Deck.
+22 DialogTextId: Please select a monster in the list to be added to your hand from your Deck.
+23 DialogTextId: @2%s@0 has been sent to the Graveyard. Do you wish to offer a card to return it to your Deck?
+24 DialogTextId: @2%s@0 has been sent to the Graveyard. Do you wish to pay 500LP to return it to your Deck?
+25 DialogTextId: Select a monster from the list that you wish to @3Special-Summon@0 from your @2Deck@0 or your @2Hand@0.
+26 DialogTextId: Select a monster from the list that you wish to @3Special Summon@0 from your Fusion Deck.
+27 DialogTextId: Select a monster from the list that you wish to send to the @3Graveyard@0 from your @2Fusion Deck@0.
+28 DialogTextId: Do you wish to add @2%s@0 to your hand from your @2Deck@0?
+29 DialogTextId: Do you wish to pay @32000LP@0?
+30 DialogTextId: Do you wish to return a card from your hand to the bottom of your deck?
+31 DialogTextId: Select a card from your hand that you wish to return to your Deck.
+32 DialogTextId: Please select a Spell or Trap card from the list.
+33 DialogTextId: Select an additional Spell or Trap Card.
+34 DialogTextId: Do you wish to @2Special-Summon @2%s-type@0 monster?
+35 DialogTextId: Do you wish to @2Special-Summon@0 another monster?
+36 DialogTextId: As a @2Special Summon@0, select @2%s@0 from your hand.
+37 DialogTextId: Select a card in @2Graveyard@0 to be removed from play.
+38 DialogTextId: Do you wish to remove from play another card in your @2Graveyard@0?
+39 DialogTextId: Select a monster that you wish to @2Summon@0 from your hand.
+40 DialogTextId: Do you wish to discard a @2Monster@0 card from your hand to the @2Graveyard@0?
+41 DialogTextId: Select a Monster card for discard from your hand.
+42 DialogTextId: There are several face-up monsters positioned for attack with an ATK of %d on your opponent's Field. Select the monster that you wish to destroy.
+43 DialogTextId: Select 5 cards from your Deck.
+44 DialogTextId: There are @3%d@0 cards remaining.
+45 DialogTextId: Do you wish to set Spell/Trap cards on the Field?
+46 DialogTextId: Select the Spell/Trap cards that you wish to set on the Field.
+47 DialogTextId: Do you wish to @3Special-Summon@0 a monster to the @2Field@0?
+48 DialogTextId: Please select a monster from the list that you wish to @3Special-Summon@0 from your @2Deck@0 and place on the @2Field@0.
+49 DialogTextId: Do you wish to add a @3Ritual Monster@0 card from your Deck to your hand?
+50 DialogTextId: Do you wish to add a @3Ritual Spell@0 card from your Deck to your hand?
+51 DialogTextId: Select a card from the list that you wish to add from your Deck to your hand.
+52 DialogTextId: Do you wish to set @2%s@0 on the Field?
+53 DialogTextId: Do you wish to @2Special-Summon @2%s@0 to the field?
+54 DialogTextId: Do you wish to add a Monster from the @2Graveyard@0 to your hand?
+55 DialogTextId: Select a Monster card that you wish to add to your hand.
+56 DialogTextId: Coin-toss Selection:
+57 DialogTextId: Do you wish to offer @2%s@0 and @2Special Summon @2%s@0?
+58 DialogTextId: Where do you @2Summon@0 from ?:
+    @3Hand
+    @2Deck
+59 DialogTextId: reserved.
+60 DialogTextId: Select a Spell card from the list that you wish to add to your hand from the Deck.
+61 DialogTextId: What do you wish to use for ?
+    Summoning a monster
+    Activate the effect
+62 DialogTextId: Select a @3high-level monster@0 that you wish to @2Summon@0 from your hand.
+63 DialogTextId: Select one more monster from your Field to fulfil the @2Summon@0 requirement.
+64 DialogTextId: Select the @3Effect Monster@0 for activating the desired effect.
+65 DialogTextId: Do you wish to add @2%s@0 from the Deck to your hand?
+66 DialogTextId: @2%s@0 has been sent to the @2Graveyard@0. Do you wish to @3equip@0 it to a monster on the Field?
+67 DialogTextId: Select a monster that you wish to @3equip@0 with @2%s@0.
+68 DialogTextId: Select an opponent's monster that you wish to transfer the @2ATK/DEF@0 factors.
+69 DialogTextId: Select a monster that you wish to equip with %s.
+70 DialogTextId: reserved.
+71 DialogTextId: Do you wish to place %s at the top of the Deck?
+72 DialogTextId: Do you wish to pay @31000LP@0 to @2Special-Summon @2%s@0 in your next @2Standby Phase@0?
+73 DialogTextId: Select a @2Monster card@0 from your hand.
+74 DialogTextId: Select 1 @2Spell@0 or @2Trap@0 card from your hand.
+75 DialogTextId: Select another @2Spell@0 or @2Trap@0 card from your hand.
+76 DialogTextId: Select a @2Monster@0 to be returned to your @2Deck@0.
+77 DialogTextId: Select a @2Monster@0 to be returned to your @2hand@0.
+78 DialogTextId: Select a @2Spell@0 card to be returned your @2Deck@0.
+79 DialogTextId: Do you wish to @3remove from play@0 a monster from your opponent's @2Graveyard@0?
+80 DialogTextId: Do you wish to @3remove from play@0 another monster from your opponent's @2Graveyard@0?
+81 DialogTextId: Select the monster in your opponent's Graveyard that you wish to remove from play.
+82 DialogTextId: Designate one of your monsters as @3Tribute@0.
+83 DialogTextId: Select a monster from the list that you wish to @2Special-Summon@0 from the @3Fusion Deck@0.
+84 DialogTextId: Do you wish to remove another card from the @2Graveyard@0?
+85 DialogTextId: Do you wish to remove a card from the @2Graveyard@0?
+86 DialogTextId: Select a card from the list that you wish to remove from the @2Graveyard@0.
+87 DialogTextId: Select your one of opponent's face-up monster cards that you wish to change position.
+88 DialogTextId: Select from the list the monster that you wish to add to your hand as @2Fusion material monster@0.
+89 DialogTextId: Do you wish to @3Special Summon@0 a @2Fusion material monster@0 to the @2Field@0?
+90 DialogTextId: Select from the list an out-of-play card that you wish to return to the Graveyard.
+91 DialogTextId: Select from the list a @2Fusion Monster@0 that you wish to @3special Summon@0.
+92 DialogTextId: Select @32@0 monsters that you wish to use as @2Fusion material@0.
+93 DialogTextId: Select @33@0 monsters that you wish to use as @2Fusion material@0.
+94 DialogTextId: Select a card from the list that you wish to designate as target.
+95 DialogTextId: Designate the Trap card that you wish to destroy.
+96 DialogTextId: Designate one of your monsters as @3Tribute@0.
+97 DialogTextId: Designate the opponent's monster card that you want returned to your opponent's hand.
+98 DialogTextId: Designate the opponent's monster card that you wish to destroy.
+99 DialogTextId: Designate the opponent's monster that you wish to absorb.
+100 DialogTextId: Designate the opponent's monster that you wish to designated as target.
+101 DialogTextId: Designate the monster that you wish to equip.
+102 DialogTextId: Designate the opponent's monster that you wish to position for attack.
+103 DialogTextId: Whose LP do you wish to recover?
+    Your own
+    Your opponent's
+104 DialogTextId: Do you wish to destroy a monster?
+105 DialogTextId: Designate a monster with an ATK of 1000 or below for destruction.
+106 DialogTextId: Select 1 more monster to be destroyed.
+107 DialogTextId: Designate the Spell card that you wish to destroy.
+108 DialogTextId: Designate the %s monster that you wish to destroy.
+109 DialogTextId: Designate a monster that you wish to destroy.
+110 DialogTextId: Designate the monster that you wish to have returned to its owner's hand.
+111 DialogTextId: Designate 1 monster.
+112 DialogTextId: Designate 1 of your opponent's facedown cards that you wish to target.
+113 DialogTextId: Designate the 1st card that you wish to destroy.
+114 DialogTextId: Designate the 2nd card that you wish to destroy.
+115 DialogTextId: Do you wish to return a monster to your hand?
+116 DialogTextId: Designate the monster that you wish to return to your hand.
+117 DialogTextId: Do you wish to return another monster to your hand?
+118 DialogTextId: Designate one of your opponent's monsters that you wish to switch controls with.
+119 DialogTextId: Designate one of your opponent's monsters that you wish to control.
+120 DialogTextId: Designate one of your opponent's face-up monsters that you wish to control.
+121 DialogTextId: Designate one of your own monster that you wish to equip.
+122 DialogTextId: Designate one facedown Defence positioned monster that you wish to destroy.
+123 DialogTextId: Designate one monster that you wish to destroy.
+124 DialogTextId: Designate one of your monsters.
+125 DialogTextId: Designate one of your monsters that you wish to recall.
+126 DialogTextId: Designate one of your monsters that you wish to remove from play.
+127 DialogTextId: Which do you wish to increase?
+    @2ATK+700
+    @3DEF+700
+128 DialogTextId: Select an opponent's monster that you wish to replace as target for the attack.
+129 DialogTextId: Select 1 face-up Trap card for destruction.
+130 DialogTextId: Designate the 1st of your monsters.
+131 DialogTextId: Designate the 2nd of your monsters.
+132 DialogTextId: Designate the opponent's monster that you wish to destroy.
+133 DialogTextId: Designate the monster that you wish to increase ATK.
+134 DialogTextId: Designate the monster that you wish to increase DEF.
+135 DialogTextId: Designate the monster that you wish to decrease DEF.
+136 DialogTextId: Designate one of your opponent's monster that you wish to place in Defence position.
+137 DialogTextId: Designate a monster that you wish to position facedown.
+138 DialogTextId: Designate a monster to switch places as target for '%s'.
+139 DialogTextId: Designate the Equip Card that you wish to switch over.
+140 DialogTextId: Designate the monster that you wish to switch over %s.
+141 DialogTextId: Designate a Spell or Trap card that you wish to destroy.
+142 DialogTextId: Designate an opponent's Spell or Trap card that you wish to destroy.
+143 DialogTextId: Designate a facedown monster that you wish to remove from play.
+144 DialogTextId: Designate a facedown Spell or Trap card that you wish to remove from play.
+145 DialogTextId: Designate the card that you wish to forbid from play.
+146 DialogTextId: Designate the monster that you wish to reduce ATK by half.
+147 DialogTextId: Designate the monster that you wish to increase ATK.
+148 DialogTextId: Designate the opponent's monster that you wish to destroy.
+149 DialogTextId: Designate which one of your monsters that you wish to surrender control to your opponent.
+150 DialogTextId: Designate which one of your opponent's monsters that you wish to offer as tribute.
+151 DialogTextId: Designate one face-up %s or %s monster on your Field
+152 DialogTextId: Select an opponent's %s monster that you wish to control.
+153 DialogTextId: Select the %s that you wish to designate as an attack target.
+154 DialogTextId: Designate one of your monsters that you wish to offer as tribute.
+155 DialogTextId: Select a Monster Zone that you wish to make unplayable.
+156 DialogTextId: Select another Monster Zone that you wish to make unplayable.
+157 DialogTextId: Designate one of your opponent's monster cards that you wish to flip face-up.
+158 DialogTextId: Designate the Spell card that you wish to place the Mask on.
+159 DialogTextId: Designate one of your monsters that you wish to offer as tribute.
+160 DialogTextId: Designate another monster that you wish to offer as tribute.
+161 DialogTextId: Designate the 1st card to be returned to the hand.
+162 DialogTextId: Designate the 2nd card to be returned to the hand.
+163 DialogTextId: Select one of your opponent's monsters that you wish to have attack in place of the current attacker.
+164 DialogTextId: Select %d monster in the Graveyard that you wish to remove from play.
+165 DialogTextId: @2%d@0 remaining.
+166 DialogTextId: Designate your opponent's Spell or Trap card that you wish returned to the hand.
+167 DialogTextId: Select the Trap that you wish to activate by force.
+168 DialogTextId: Designate the Fusion Monster that you wish to have returned to the Deck.
+169 DialogTextId: You @3Summoned@0 a monster.
+170 DialogTextId: Your opponent @3Summoned@0 a monster.
+171 DialogTextId: You @3Flip Summoned@0 a monster.
+172 DialogTextId: Your opponent @3Flip Summoned@0 a monster.
+173 DialogTextId: You @3Special Summoned@0 a monster.
+174 DialogTextId: Your opponent @3Special Summoned@0 a monster.
+175 DialogTextId: You @3Set@0 a monster.
+176 DialogTextId: Your opponent @3Set@0 a monster.
+177 DialogTextId: The target for attack is @3'%s.'@0
+178 DialogTextId: Monster's positioning has been changed.
+179 DialogTextId: A monster has been flipped face-up.
+180 DialogTextId: A monster's control has been switched over.
+181 DialogTextId: Reverse effect activated as the result of battle.
+182 DialogTextId: You have declared battle.
+183 DialogTextId: Your opponent has declared battle.
+184 DialogTextId: Monster destroyed as a result of battle.
+185 DialogTextId: You have suffered damage as a result of battle.
+186 DialogTextId: You have delivered damage to your opponent as a result of battle.
+187 DialogTextId: You have received deflected damage as a result of battle.
+188 DialogTextId: Your opponent has received deflected damage as a result of battle.
+189 DialogTextId: You have received damage.
+190 DialogTextId: You have damaged your opponent.
+191 DialogTextId: Spell Card destroyed.
+192 DialogTextId: Trap Card destroyed.
+193 DialogTextId: A continuous Trap Card has been played.
+194 DialogTextId: A continuous Spell Card has been played.
+195 DialogTextId: A Field Spell has been played.
+196 DialogTextId: A monster has been equipped with an Equip Card.
+197 DialogTextId: A player drew a card.
+198 DialogTextId: A player drew a card.
+199 DialogTextId: A monster on the Field has been returned to the hand.
+200 DialogTextId: A card has been sent from the @2Deck@0 to the @2Graveyard@0.
+201 DialogTextId: You have discarded.
+202 DialogTextId: Your opponent has discarded.
+203 DialogTextId: A monster on the Field has been sent to the Graveyard.
+204 DialogTextId: Do you wish to @3activate@0 a @2Quick-play Spell@0 or @2Trap@0 card?
+205 DialogTextId: Please select a @2Spell@0 or @2Trap@0 card to activate as part of a Chain.
+206 DialogTextId: Please select a @2Spell@0 or @2Trap@0 card to be activated.
+207 DialogTextId: Please offer  the necessary monsters to match the required number of stars.
+208 DialogTextId: Do you wish to return @2%s@0 from the Graveyard to your hand?
+209 DialogTextId: To @3Special Summon '@2%s@0', select %s as @3Tribute@0.
+210 DialogTextId: Tribute @2%s@0 from the Field.
+211 DialogTextId: Tribute @2%s@0 from either the Field or your hand.
+212 DialogTextId: Tribute @2%s@0 from your hand.
+213 DialogTextId: Tribute @2%s@0 from the Field.
+214 DialogTextId: Select from your own Field @3%d @2%s @0monster(s) for removal from play.
+215 DialogTextId: Select from Graveyard @3%d @2%s@0 monster(s) for removal from play.
+216 DialogTextId: Select from your own Field @2%s@0 monster for removal from play.
+217 DialogTextId: Select from Graveyard @2%s@0 monster for removal from play.
+218 DialogTextId: Select from Field either @2%s@0 or @2%s@0 as @3Tribute@0.
+219 DialogTextId: Select from Field %s as @3Tribute@0.
+220 DialogTextId: End your @2Battle Phase?@0
+
+    End @2Battle Phase@0
+    Complete your turn
+    Continue @2Battle Phase@0
+221 DialogTextId: End your @2Battle Phase@0?
+
+    Proceed to @3Main Phase 2@0.
+    Complete your turn.
+    Continue @2Battle Phase@0.
+222 DialogTextId: Select opponent's monster that you wish to attack.
+223 DialogTextId: This monster can attack to your opponent's LP directly. Would you like to do so?
+224 DialogTextId: Offer a card in order to attack with this monster.
+225 DialogTextId: @2%s@0 has been designated as the attack target. Do you wish to exercise this creature's effect and reduce the attacking monster's @3ATK to 0@0?
+226 DialogTextId: @2%s@0 has been designated as the attack target. Do you wish to exercise this creature's effect and select your opponent's monster to substitute as the target?
+227 DialogTextId: You've suffered damage from battle. Do you wish to reduce the damage to 0 by discarding %s?
+228 DialogTextId: Do you wish to pay @2500LP@0 and transfer control of @2%s@0 to your opponent?
+229 DialogTextId: End your@2 Main Phase@0?
+
+    Enter @3Battle Phase@0
+    Complete turn
+    Continue @2Main Phase@0
+230 DialogTextId: End your turn?
+231 DialogTextId: Complete @2Standby Phase@0?
+232 DialogTextId: To maintain @2%s@0 on the Field requires @3%dLP@0. Do you wish to pay the amount?
+233 DialogTextId: To maintain @2%s@0 of the Field requires 1 monster as @3Tribute@0. Do you wish to offer a monster?
+234 DialogTextId: @3%d turn(s)@0 remaining before '@2%s@0' is destroyed.
+235 DialogTextId: Discard from your hand.
+236 DialogTextId: Select a monster as @3Tribute@0.
+237 DialogTextId: Select monster of Level 4 or below for setting on the Field.
+238 DialogTextId: Select a monster from the list that you wish to play from the Graveyard.
+239 DialogTextId: Select a monster from the list that you wish to set on the Field from the Graveyard.
+240 DialogTextId: Select a monster from the list that you wish to @2Special Summon@0 from the Graveyard.
+241 DialogTextId: Select @3Type@0.
+242 DialogTextId: Select @3Attribute@0.
+243 DialogTextId: Select another @3Attribute@0.
+244 DialogTextId: Select 1 card from your opponent's hand.
+245 DialogTextId: Switch the order of your cards using the following keys: @2Directional Key@0 for Card Selection, @2L/R Button@0 for Exchanging Position.
+246 DialogTextId: Select 1 card from out of 5.
+247 DialogTextId: Select display position of card.
+248 DialogTextId: %s was designated as a target for attack. Do you wish to activate the card's effect and designate another monster as target?
+249 DialogTextId: reserved.
+250 DialogTextId: reserved.
+251 DialogTextId: reserved.
+252 DialogTextId: reserved.
+253 DialogTextId: reserved.
+254 DialogTextId: reserved.
+255 DialogTextId: reserved.
+256 DialogTextId: reserved.
+257 DialogTextId: reserved.
+258 DialogTextId: reserved.
+259 DialogTextId: reserved.
+260 DialogTextId: reserved.
+261 DialogTextId: reserved.
+262 DialogTextId: reserved.
+263 DialogTextId: reserved.
+264 DialogTextId: reserved.
+265 DialogTextId: reserved.
+266 DialogTextId: reserved.
+267 DialogTextId: reserved.
+268 DialogTextId: reserved.
+269 DialogTextId: reserved.
+270 DialogTextId: reserved.
+271 DialogTextId: reserved.
+272 DialogTextId: reserved.
+273 DialogTextId: reserved.
+274 DialogTextId: reserved.
+275 DialogTextId: reserved.
+276 DialogTextId: reserved.
+277 DialogTextId: reserved.
+278 DialogTextId: reserved.
+279 DialogTextId: reserved.
+280 DialogTextId: reserved.
+281 DialogTextId: reserved.
+282 DialogTextId: reserved.
+283 DialogTextId: reserved.
+284 DialogTextId: reserved.
+285 DialogTextId: reserved.
+286 DialogTextId: reserved.
+287 DialogTextId: reserved.
+288 DialogTextId: reserved.
+289 DialogTextId: reserved.
+290 DialogTextId: reserved.
+291 DialogTextId: reserved.
+292 DialogTextId: reserved.
+293 DialogTextId: reserved.
+294 DialogTextId: reserved.
+295 DialogTextId: reserved.
+296 DialogTextId: reserved.
+297 DialogTextId: reserved.
+298 DialogTextId: reserved.
+299 DialogTextId: reserved.
+300 DialogTextId: Heads
+301 DialogTextId: Tails
+302 DialogTextId: Hands
+303 DialogTextId: Deck
+304 DialogTextId: Summon a monster
+305 DialogTextId: Activate Effect
+306 DialogTextId: Your own
+307 DialogTextId: Opponent's
+308 DialogTextId: ATK +700
+309 DialogTextId: DEF +700
+310 DialogTextId: Enter @3Battle Phase@0
+311 DialogTextId: End Battle Phase at once
+312 DialogTextId: Continue Battle Phase
+313 DialogTextId: Continue Main Phase
+314 DialogTextId: Proceed to Main Phase 2
+315 DialogTextId: Complete your turn
+316 DialogTextId: Key Assign:
+317 DialogTextId: Cross Key:Select a card
+318 DialogTextId: L/R Buttons:Switch cards
+319 DialogTextId: reserved.
+320 DialogTextId: reserved.
+321 DialogTextId: reserved.
+322 DialogTextId: reserved.
+323 DialogTextId: reserved.
+324 DialogTextId: reserved.
+325 DialogTextId: reserved.
+326 DialogTextId: reserved.
+327 DialogTextId: reserved.
+328 DialogTextId: reserved.
+329 DialogTextId: reserved.
+330 DialogTextId: reserved.
+331 DialogTextId: reserved.
+332 DialogTextId: reserved.
+333 DialogTextId: reserved.
+334 DialogTextId: reserved.
+335 DialogTextId: reserved.
+336 DialogTextId: reserved.
+337 DialogTextId: reserved.
+338 DialogTextId: reserved.
+339 DialogTextId: reserved.
+340 DialogTextId: reserved.
+341 DialogTextId: reserved.
+342 DialogTextId: reserved.
+343 DialogTextId: reserved.
+344 DialogTextId: reserved.
+345 DialogTextId: reserved.
+346 DialogTextId: reserved.
+347 DialogTextId: reserved.
+348 DialogTextId: reserved.
+349 DialogTextId: reserved.
+350 DialogTextId: reserved.
+351 DialogTextId: reserved.
+352 DialogTextId: reserved.
+353 DialogTextId: reserved.
+354 DialogTextId: reserved.
+355 DialogTextId: reserved.
+356 DialogTextId: reserved.
+357 DialogTextId: reserved.
+358 DialogTextId: reserved.
+359 DialogTextId: reserved.
+360 DialogTextId: reserved.
+361 DialogTextId: reserved.
+362 DialogTextId: reserved.
+363 DialogTextId: reserved.
+364 DialogTextId: reserved.
+365 DialogTextId: reserved.
+366 DialogTextId: reserved.
+367 DialogTextId: reserved.
+368 DialogTextId: reserved.
+369 DialogTextId: reserved.
+370 DialogTextId: reserved.
+371 DialogTextId: reserved.
+372 DialogTextId: reserved.
+373 DialogTextId: reserved.
+374 DialogTextId: reserved.
+375 DialogTextId: reserved.
+376 DialogTextId: reserved.
+377 DialogTextId: reserved.
+378 DialogTextId: reserved.
+379 DialogTextId: reserved.
+380 DialogTextId: reserved.
+381 DialogTextId: reserved.
+382 DialogTextId: reserved.
+383 DialogTextId: reserved.
+384 DialogTextId: reserved.
+385 DialogTextId: reserved.
+386 DialogTextId: reserved.
+387 DialogTextId: reserved.
+388 DialogTextId: reserved.
+389 DialogTextId: reserved.
+390 DialogTextId: reserved.
+391 DialogTextId: reserved.
+392 DialogTextId: reserved.
+393 DialogTextId: reserved.
+394 DialogTextId: reserved.
+395 DialogTextId: reserved.
+396 DialogTextId: reserved.
+397 DialogTextId: reserved.
+398 DialogTextId: reserved.
+399 DialogTextId: reserved.
+400 DialogTextId: [
+401 DialogTextId: ]
+402 DialogTextId: reserved.
+403 DialogTextId: reserved.
+404 DialogTextId: reserved.
+405 DialogTextId: reserved.
+406 DialogTextId: reserved.
+407 DialogTextId: reserved.
+408 DialogTextId: reserved.
+409 DialogTextId: reserved.
+410 DialogTextId: reserved.
+411 DialogTextId: reserved.
+412 DialogTextId: reserved.
+413 DialogTextId: reserved.
+414 DialogTextId: reserved.
+415 DialogTextId: reserved.
+416 DialogTextId: reserved.
+417 DialogTextId: reserved.
+418 DialogTextId: reserved.
+419 DialogTextId: reserved.
+420 DialogTextId: reserved.
+421 DialogTextId: reserved.
+422 DialogTextId: reserved.
+423 DialogTextId: reserved.
+424 DialogTextId: reserved.
+425 DialogTextId: reserved.
+426 DialogTextId: reserved.
+427 DialogTextId: reserved.
+428 DialogTextId: reserved.
+429 DialogTextId: reserved.
+430 DialogTextId: reserved.
+431 DialogTextId: reserved.
+432 DialogTextId: reserved.
+433 DialogTextId: reserved.
+434 DialogTextId: reserved.
+435 DialogTextId: reserved.
+436 DialogTextId: reserved.
+437 DialogTextId: reserved.
+438 DialogTextId: reserved.
+439 DialogTextId: reserved.
+440 DialogTextId: reserved.
+441 DialogTextId: reserved.
+442 DialogTextId: reserved.
+443 DialogTextId: reserved.
+444 DialogTextId: reserved.
+445 DialogTextId: reserved.
+446 DialogTextId: reserved.
+447 DialogTextId: reserved.
+448 DialogTextId: reserved.
+449 DialogTextId: reserved.
+450 DialogTextId: reserved.
+451 DialogTextId: reserved.
+452 DialogTextId: reserved.
+453 DialogTextId: reserved.
+454 DialogTextId: reserved.
+455 DialogTextId: reserved.
+456 DialogTextId: reserved.
+457 DialogTextId: reserved.
+458 DialogTextId: reserved.
+459 DialogTextId: reserved.
+460 DialogTextId: reserved.
+461 DialogTextId: reserved.
+462 DialogTextId: reserved.
+463 DialogTextId: reserved.
+464 DialogTextId: reserved.
+465 DialogTextId: reserved.
+466 DialogTextId: reserved.
+467 DialogTextId: reserved.
+468 DialogTextId: reserved.
+469 DialogTextId: reserved.
+470 DialogTextId: reserved.
+471 DialogTextId: reserved.
+472 DialogTextId: reserved.
+473 DialogTextId: reserved.
+474 DialogTextId: reserved.
+475 DialogTextId: reserved.
+476 DialogTextId: reserved.
+477 DialogTextId: reserved.
+478 DialogTextId: reserved.
+479 DialogTextId: reserved.
+480 DialogTextId: reserved.
+481 DialogTextId: reserved.
+482 DialogTextId: reserved.
+483 DialogTextId: reserved.
+484 DialogTextId: reserved.
+485 DialogTextId: reserved.
+486 DialogTextId: reserved.
+487 DialogTextId: reserved.
+488 DialogTextId: reserved.
+489 DialogTextId: reserved.
+490 DialogTextId: reserved.
+491 DialogTextId: reserved.
+492 DialogTextId: reserved.
+493 DialogTextId: reserved.
+494 DialogTextId: reserved.
+495 DialogTextId: reserved.
+496 DialogTextId: reserved.
+497 DialogTextId: reserved.
+498 DialogTextId: reserved.
+499 DialogTextId: reserved.
+500 DialogTextId: reserved.
+501 DialogTextId: Dragon
+502 DialogTextId: Zombie
+503 DialogTextId: Fiend
+504 DialogTextId: Pyro
+505 DialogTextId: Sea Serpent
+506 DialogTextId: Rock
+507 DialogTextId: Machine
+508 DialogTextId: Fish
+509 DialogTextId: Dinosaur
+510 DialogTextId: Insect
+511 DialogTextId: Beast
+512 DialogTextId: Beast-Warrior
+513 DialogTextId: Plant
+514 DialogTextId: Aqua
+515 DialogTextId: Warrior
+516 DialogTextId: Winged Beast
+517 DialogTextId: Fairy
+518 DialogTextId: Spellcaster
+519 DialogTextId: Thunder
+520 DialogTextId: Reptile
+521 DialogTextId: Trap
+522 DialogTextId: Spell
+523 DialogTextId: Ticket
+524 DialogTextId: Divine-Beast
+525 DialogTextId: reserved.
+526 DialogTextId: reserved.
+527 DialogTextId: reserved.
+528 DialogTextId: reserved.
+529 DialogTextId: reserved.
+530 DialogTextId: reserved.
+531 DialogTextId: LIGHT
+532 DialogTextId: DARK
+533 DialogTextId: WATER
+534 DialogTextId: FIRE
+535 DialogTextId: EARTH
+536 DialogTextId: WIND
+537 DialogTextId: ---
+538 DialogTextId: SPELL
+539 DialogTextId: TRAP
+540 DialogTextId: DIVINE
+541 DialogTextId: reserved.
+542 DialogTextId: reserved.
+543 DialogTextId: reserved.
+544 DialogTextId: reserved.
+545 DialogTextId: reserved.
+546 DialogTextId: reserved.
+547 DialogTextId: reserved.
+548 DialogTextId: reserved.
+549 DialogTextId: reserved.
+550 DialogTextId: /Effect
+551 DialogTextId: /Fusion
+552 DialogTextId: /Ritual
+553 DialogTextId: /Fusion/Effect
+554 DialogTextId: /Ritual/Effect
+555 DialogTextId: reserved.
+556 DialogTextId: reserved.
+557 DialogTextId: reserved.
+558 DialogTextId: reserved.
+559 DialogTextId: reserved.
+560 DialogTextId: reserved.
+561 DialogTextId: reserved.
+562 DialogTextId: reserved.
+563 DialogTextId: reserved.
+564 DialogTextId: reserved.
+565 DialogTextId: reserved.
+566 DialogTextId: reserved.
+567 DialogTextId: reserved.
+568 DialogTextId: reserved.
+569 DialogTextId: reserved.
+570 DialogTextId: reserved.
+571 DialogTextId: reserved.
+572 DialogTextId: reserved.
+573 DialogTextId: reserved.
+574 DialogTextId: reserved.
+575 DialogTextId: reserved.
+576 DialogTextId: reserved.
+577 DialogTextId: reserved.
+578 DialogTextId: reserved.
+579 DialogTextId: reserved.
+580 DialogTextId: reserved.
+581 DialogTextId: reserved.
+582 DialogTextId: reserved.
+583 DialogTextId: reserved.
+584 DialogTextId: reserved.
+585 DialogTextId: reserved.
+586 DialogTextId: reserved.
+587 DialogTextId: reserved.
+588 DialogTextId: reserved.
+589 DialogTextId: reserved.
+590 DialogTextId: reserved.
+591 DialogTextId: reserved.
+592 DialogTextId: reserved.
+593 DialogTextId: reserved.
+594 DialogTextId: reserved.
+595 DialogTextId: reserved.
+596 DialogTextId: reserved.
+597 DialogTextId: reserved.
+598 DialogTextId: reserved.
+599 DialogTextId: reserved.
+600 DialogTextId: reserved.
+601 DialogTextId: /Counter
+602 DialogTextId: /Field
+603 DialogTextId: /Equip
+604 DialogTextId: /Continuous
+605 DialogTextId: /Quick
+606 DialogTextId: /Ritual
+607 DialogTextId: reserved.
+608 DialogTextId: reserved.
+609 DialogTextId: reserved.
+610 DialogTextId: reserved.
+611 DialogTextId: reserved.
+612 DialogTextId: reserved.
+613 DialogTextId: reserved.
+614 DialogTextId: reserved.
+615 DialogTextId: reserved.
+616 DialogTextId: reserved.
+617 DialogTextId: reserved.
+618 DialogTextId: reserved.
+619 DialogTextId: reserved.
+620 DialogTextId: reserved.
+621 DialogTextId: reserved.
+622 DialogTextId: reserved.
+623 DialogTextId: reserved.
+624 DialogTextId: reserved.
+625 DialogTextId: reserved.
+626 DialogTextId: reserved.
+627 DialogTextId: reserved.
+628 DialogTextId: reserved.
+629 DialogTextId: reserved.
+630 DialogTextId: reserved.
+631 DialogTextId: reserved.
+632 DialogTextId: reserved.
+633 DialogTextId: reserved.
+634 DialogTextId: reserved.
+635 DialogTextId: reserved.
+636 DialogTextId: reserved.
+637 DialogTextId: reserved.
+638 DialogTextId: reserved.
+639 DialogTextId: reserved.
+640 DialogTextId: reserved.
+641 DialogTextId: reserved.
+642 DialogTextId: reserved.
+643 DialogTextId: reserved.
+644 DialogTextId: reserved.
+645 DialogTextId: reserved.
+646 DialogTextId: reserved.
+647 DialogTextId: reserved.
+648 DialogTextId: reserved.
+649 DialogTextId: reserved.
+650 DialogTextId: reserved.
+651 DialogTextId: reserved.
+652 DialogTextId: reserved.
+653 DialogTextId: reserved.
+654 DialogTextId: reserved.
+655 DialogTextId: reserved.
+656 DialogTextId: reserved.
+657 DialogTextId: reserved.
+658 DialogTextId: reserved.
+659 DialogTextId: reserved.
+660 DialogTextId: reserved.
+661 DialogTextId: reserved.
+662 DialogTextId: reserved.
+663 DialogTextId: reserved.
+664 DialogTextId: reserved.
+665 DialogTextId: reserved.
+666 DialogTextId: reserved.
+667 DialogTextId: reserved.
+668 DialogTextId: reserved.
+669 DialogTextId: reserved.
+670 DialogTextId: reserved.
+671 DialogTextId: reserved.
+672 DialogTextId: reserved.
+673 DialogTextId: reserved.
+674 DialogTextId: reserved.
+675 DialogTextId: reserved.
+676 DialogTextId: reserved.
+677 DialogTextId: reserved.
+678 DialogTextId: reserved.
+679 DialogTextId: reserved.
+680 DialogTextId: reserved.
+681 DialogTextId: reserved.
+682 DialogTextId: reserved.
+683 DialogTextId: reserved.
+684 DialogTextId: reserved.
+685 DialogTextId: reserved.
+686 DialogTextId: reserved.
+687 DialogTextId: reserved.
+688 DialogTextId: reserved.
+689 DialogTextId: reserved.
+690 DialogTextId: reserved.
+691 DialogTextId: reserved.
+692 DialogTextId: reserved.
+693 DialogTextId: reserved.
+694 DialogTextId: reserved.
+695 DialogTextId: reserved.
+696 DialogTextId: reserved.
+697 DialogTextId: reserved.
+698 DialogTextId: reserved.
+699 DialogTextId: reserved.
+700 DialogTextId: reserved.
+701 DialogTextId: reserved.
+702 DialogTextId: reserved.
+703 DialogTextId: reserved.
+704 DialogTextId: reserved.
+705 DialogTextId: reserved.
+706 DialogTextId: reserved.
+707 DialogTextId: reserved.
+708 DialogTextId: reserved.
+709 DialogTextId: reserved.
+710 DialogTextId: reserved.
+711 DialogTextId: reserved.
+712 DialogTextId: reserved.
+713 DialogTextId: reserved.
+714 DialogTextId: reserved.
+715 DialogTextId: reserved.
+716 DialogTextId: reserved.
+717 DialogTextId: reserved.
+718 DialogTextId: reserved.
+719 DialogTextId: reserved.
+720 DialogTextId: reserved.
+721 DialogTextId: reserved.
+722 DialogTextId: reserved.
+723 DialogTextId: reserved.
+724 DialogTextId: reserved.
+725 DialogTextId: reserved.
+726 DialogTextId: reserved.
+727 DialogTextId: reserved.
+728 DialogTextId: reserved.
+729 DialogTextId: reserved.
+730 DialogTextId: reserved.
+731 DialogTextId: reserved.
+732 DialogTextId: reserved.
+733 DialogTextId: reserved.
+734 DialogTextId: reserved.
+735 DialogTextId: reserved.
+736 DialogTextId: reserved.
+737 DialogTextId: reserved.
+738 DialogTextId: reserved.
+739 DialogTextId: reserved.
+740 DialogTextId: reserved.
+741 DialogTextId: reserved.
+742 DialogTextId: reserved.
+743 DialogTextId: reserved.
+744 DialogTextId: reserved.
+745 DialogTextId: reserved.
+746 DialogTextId: reserved.
+747 DialogTextId: reserved.
+748 DialogTextId: reserved.
+749 DialogTextId: reserved.
+750 DialogTextId: reserved.
+751 DialogTextId: reserved.
+752 DialogTextId: reserved.
+753 DialogTextId: reserved.
+754 DialogTextId: reserved.
+755 DialogTextId: reserved.
+756 DialogTextId: reserved.
+757 DialogTextId: reserved.
+758 DialogTextId: reserved.
+759 DialogTextId: reserved.
+760 DialogTextId: reserved.
+761 DialogTextId: reserved.
+762 DialogTextId: reserved.
+763 DialogTextId: reserved.
+764 DialogTextId: reserved.
+765 DialogTextId: reserved.
+766 DialogTextId: reserved.
+767 DialogTextId: reserved.
+768 DialogTextId: reserved.
+769 DialogTextId: reserved.
+770 DialogTextId: reserved.
+771 DialogTextId: reserved.
+772 DialogTextId: reserved.
+773 DialogTextId: reserved.
+774 DialogTextId: reserved.
+775 DialogTextId: reserved.
+776 DialogTextId: reserved.
+777 DialogTextId: reserved.
+778 DialogTextId: reserved.
+779 DialogTextId: reserved.
+780 DialogTextId: reserved.
+781 DialogTextId: reserved.
+782 DialogTextId: reserved.
+783 DialogTextId: reserved.
+784 DialogTextId: reserved.
+785 DialogTextId: reserved.
+786 DialogTextId: reserved.
+787 DialogTextId: reserved.
+788 DialogTextId: reserved.
+789 DialogTextId: reserved.
+790 DialogTextId: reserved.
+791 DialogTextId: reserved.
+792 DialogTextId: reserved.
+793 DialogTextId: reserved.
+794 DialogTextId: reserved.
+795 DialogTextId: reserved.
+796 DialogTextId: reserved.
+797 DialogTextId: reserved.
+798 DialogTextId: reserved.
+799 DialogTextId: reserved.
+800 DialogTextId: reserved.
+801 DialogTextId: reserved.
+802 DialogTextId: reserved.
+803 DialogTextId: reserved.
+804 DialogTextId: reserved.
+805 DialogTextId: reserved.
+806 DialogTextId: reserved.
+807 DialogTextId: reserved.
+808 DialogTextId: reserved.
+809 DialogTextId: reserved.
+810 DialogTextId: reserved.
+811 DialogTextId: reserved.
+812 DialogTextId: reserved.
+813 DialogTextId: reserved.
+814 DialogTextId: reserved.
+815 DialogTextId: reserved.
+816 DialogTextId: reserved.
+817 DialogTextId: reserved.
+818 DialogTextId: reserved.
+819 DialogTextId: reserved.
+820 DialogTextId: reserved.
+821 DialogTextId: reserved.
+822 DialogTextId: reserved.
+823 DialogTextId: reserved.
+824 DialogTextId: reserved.
+825 DialogTextId: reserved.
+826 DialogTextId: reserved.
+827 DialogTextId: reserved.
+828 DialogTextId: reserved.
+829 DialogTextId: reserved.
+830 DialogTextId: reserved.
+831 DialogTextId: reserved.
+832 DialogTextId: reserved.
+833 DialogTextId: reserved.
+834 DialogTextId: reserved.
+835 DialogTextId: reserved.
+836 DialogTextId: reserved.
+837 DialogTextId: reserved.
+838 DialogTextId: reserved.
+839 DialogTextId: reserved.
+840 DialogTextId: reserved.
+841 DialogTextId: reserved.
+842 DialogTextId: reserved.
+843 DialogTextId: reserved.
+844 DialogTextId: reserved.
+845 DialogTextId: reserved.
+846 DialogTextId: reserved.
+847 DialogTextId: reserved.
+848 DialogTextId: reserved.
+849 DialogTextId: reserved.
+850 DialogTextId: reserved.
+851 DialogTextId: reserved.
+852 DialogTextId: reserved.
+853 DialogTextId: reserved.
+854 DialogTextId: reserved.
+855 DialogTextId: reserved.
+856 DialogTextId: reserved.
+857 DialogTextId: reserved.
+858 DialogTextId: reserved.
+859 DialogTextId: reserved.
+860 DialogTextId: reserved.
+861 DialogTextId: reserved.
+862 DialogTextId: reserved.
+863 DialogTextId: reserved.
+864 DialogTextId: reserved.
+865 DialogTextId: reserved.
+866 DialogTextId: reserved.
+867 DialogTextId: reserved.
+868 DialogTextId: reserved.
+869 DialogTextId: reserved.
+870 DialogTextId: reserved.
+871 DialogTextId: reserved.
+872 DialogTextId: reserved.
+873 DialogTextId: reserved.
+874 DialogTextId: reserved.
+875 DialogTextId: reserved.
+876 DialogTextId: reserved.
+877 DialogTextId: reserved.
+878 DialogTextId: reserved.
+879 DialogTextId: reserved.
+880 DialogTextId: reserved.
+881 DialogTextId: reserved.
+882 DialogTextId: reserved.
+883 DialogTextId: reserved.
+884 DialogTextId: reserved.
+885 DialogTextId: reserved.
+886 DialogTextId: reserved.
+887 DialogTextId: reserved.
+888 DialogTextId: reserved.
+889 DialogTextId: reserved.
+890 DialogTextId: reserved.
+891 DialogTextId: reserved.
+892 DialogTextId: reserved.
+893 DialogTextId: reserved.
+894 DialogTextId: reserved.
+895 DialogTextId: reserved.
+896 DialogTextId: reserved.
+897 DialogTextId: reserved.
+898 DialogTextId: reserved.
+899 DialogTextId: reserved.
+900 DialogTextId: reserved.
+901 DialogTextId: reserved.
+902 DialogTextId: reserved.
+903 DialogTextId: reserved.
+904 DialogTextId: reserved.
+905 DialogTextId: reserved.
+906 DialogTextId: reserved.
+907 DialogTextId: reserved.
+908 DialogTextId: reserved.
+909 DialogTextId: reserved.
+910 DialogTextId: reserved.
+911 DialogTextId: reserved.
+912 DialogTextId: reserved.
+913 DialogTextId: reserved.
+914 DialogTextId: reserved.
+915 DialogTextId: reserved.
+916 DialogTextId: reserved.
+917 DialogTextId: reserved.
+918 DialogTextId: reserved.
+919 DialogTextId: reserved.
+920 DialogTextId: reserved.
+921 DialogTextId: reserved.
+922 DialogTextId: reserved.
+923 DialogTextId: reserved.
+924 DialogTextId: reserved.
+925 DialogTextId: reserved.
+926 DialogTextId: reserved.
+927 DialogTextId: reserved.
+928 DialogTextId: reserved.
+929 DialogTextId: reserved.
+930 DialogTextId: reserved.
+931 DialogTextId: reserved.
+932 DialogTextId: reserved.
+933 DialogTextId: reserved.
+934 DialogTextId: reserved.
+935 DialogTextId: reserved.
+936 DialogTextId: reserved.
+937 DialogTextId: reserved.
+938 DialogTextId: reserved.
+939 DialogTextId: reserved.
+940 DialogTextId: reserved.
+941 DialogTextId: reserved.
+942 DialogTextId: reserved.
+943 DialogTextId: reserved.
+944 DialogTextId: reserved.
+945 DialogTextId: reserved.
+946 DialogTextId: reserved.
+947 DialogTextId: reserved.
+948 DialogTextId: reserved.
+949 DialogTextId: reserved.
+950 DialogTextId: reserved.
+951 DialogTextId: reserved.
+952 DialogTextId: reserved.
+953 DialogTextId: reserved.
+954 DialogTextId: reserved.
+955 DialogTextId: reserved.
+956 DialogTextId: reserved.
+957 DialogTextId: reserved.
+958 DialogTextId: reserved.
+959 DialogTextId: reserved.
+960 DialogTextId: reserved.
+961 DialogTextId: reserved.
+962 DialogTextId: reserved.
+963 DialogTextId: reserved.
+964 DialogTextId: reserved.
+965 DialogTextId: reserved.
+966 DialogTextId: reserved.
+967 DialogTextId: reserved.
+968 DialogTextId: reserved.
+969 DialogTextId: reserved.
+970 DialogTextId: reserved.
+971 DialogTextId: reserved.
+972 DialogTextId: reserved.
+973 DialogTextId: reserved.
+974 DialogTextId: reserved.
+975 DialogTextId: reserved.
+976 DialogTextId: reserved.
+977 DialogTextId: reserved.
+978 DialogTextId: reserved.
+979 DialogTextId: reserved.
+980 DialogTextId: reserved.
+981 DialogTextId: reserved.
+982 DialogTextId: reserved.
+983 DialogTextId: reserved.
+984 DialogTextId: reserved.
+985 DialogTextId: reserved.
+986 DialogTextId: reserved.
+987 DialogTextId: reserved.
+988 DialogTextId: reserved.
+989 DialogTextId: reserved.
+990 DialogTextId: reserved.
+991 DialogTextId: reserved.
+992 DialogTextId: reserved.
+993 DialogTextId: reserved.
+994 DialogTextId: reserved.
+995 DialogTextId: reserved.
+996 DialogTextId: reserved.
+997 DialogTextId: reserved.
+998 DialogTextId: reserved.
+999 DialogTextId: reserved.
+1000 DialogTextId: [Unknown]
+1001 DialogTextId: There are no cards.
+1002 DialogTextId: Your Fusion Deck:
+1003 DialogTextId: Opponent Fusion Deck
+1004 DialogTextId: Your Deck:
+1005 DialogTextId: Opponent Deck
+1006 DialogTextId: Your Graveyard:
+1007 DialogTextId: Opponent Graveyard:
+1008 DialogTextId: Your Removed Cards:
+1009 DialogTextId: Opponent Removed Cards:
+1010 DialogTextId: Chain : Activating
+1011 DialogTextId: Chain : Resolving
+1012 DialogTextId: BLOCK
+1013 DialogTextId: Trunk
+1014 DialogTextId: reserved.
+1015 DialogTextId: reserved.
+1016 DialogTextId: reserved.
+1017 DialogTextId: reserved.
+1018 DialogTextId: reserved.
+1019 DialogTextId: reserved.
+1020 DialogTextId: Opposite
+1021 DialogTextId: Yours
+1022 DialogTextId: Destroyed
+1023 DialogTextId: Invalidated
+1024 DialogTextId: reserved.
+1025 DialogTextId: reserved.
+1026 DialogTextId: reserved.
+1027 DialogTextId: reserved.
+1028 DialogTextId: reserved.
+1029 DialogTextId: reserved.
+1030 DialogTextId: turn past
+1031 DialogTextId: turns past
+1032 DialogTextId: reserved.
+1033 DialogTextId: reserved.
+1034 DialogTextId: reserved.
+1035 DialogTextId: reserved.
+1036 DialogTextId: reserved.
+1037 DialogTextId: reserved.
+1038 DialogTextId: reserved.
+1039 DialogTextId: reserved.
+1040 DialogTextId: reserved.
+1041 DialogTextId: reserved.
+1042 DialogTextId: reserved.
+1043 DialogTextId: reserved.
+1044 DialogTextId: reserved.
+1045 DialogTextId: reserved.
+1046 DialogTextId: reserved.
+1047 DialogTextId: reserved.
+1048 DialogTextId: reserved.
+1049 DialogTextId: reserved.
+1050 DialogTextId: reserved.
+1051 DialogTextId: reserved.
+1052 DialogTextId: reserved.
+1053 DialogTextId: reserved.
+1054 DialogTextId: reserved.
+1055 DialogTextId: reserved.
+1056 DialogTextId: reserved.
+1057 DialogTextId: reserved.
+1058 DialogTextId: reserved.
+1059 DialogTextId: reserved.
+1060 DialogTextId: reserved.
+1061 DialogTextId: reserved.
+1062 DialogTextId: reserved.
+1063 DialogTextId: reserved.
+1064 DialogTextId: reserved.
+1065 DialogTextId: reserved.
+1066 DialogTextId: reserved.
+1067 DialogTextId: reserved.
+1068 DialogTextId: reserved.
+1069 DialogTextId: reserved.
+1070 DialogTextId: reserved.
+1071 DialogTextId: reserved.
+1072 DialogTextId: reserved.
+1073 DialogTextId: reserved.
+1074 DialogTextId: reserved.
+1075 DialogTextId: reserved.
+1076 DialogTextId: reserved.
+1077 DialogTextId: reserved.
+1078 DialogTextId: reserved.
+1079 DialogTextId: reserved.
+1080 DialogTextId: reserved.
+1081 DialogTextId: reserved.
+1082 DialogTextId: reserved.
+1083 DialogTextId: reserved.
+1084 DialogTextId: reserved.
+1085 DialogTextId: reserved.
+1086 DialogTextId: reserved.
+1087 DialogTextId: reserved.
+1088 DialogTextId: reserved.
+1089 DialogTextId: reserved.
+1090 DialogTextId: reserved.
+1091 DialogTextId: reserved.
+1092 DialogTextId: reserved.
+1093 DialogTextId: reserved.
+1094 DialogTextId: reserved.
+1095 DialogTextId: reserved.
+1096 DialogTextId: reserved.
+1097 DialogTextId: reserved.
+1098 DialogTextId: reserved.
+1099 DialogTextId: reserved.
+1100 DialogTextId: Cannot be used in duel.
+1101 DialogTextId: This is not a card.
+1102 DialogTextId: reserved.
+1103 DialogTextId: reserved.
+1104 DialogTextId: reserved.
+1105 DialogTextId: reserved.
+1106 DialogTextId: reserved.
+1107 DialogTextId: reserved.
+1108 DialogTextId: reserved.
+1109 DialogTextId: reserved.
+1110 DialogTextId: reserved.
+1111 DialogTextId: reserved.
+1112 DialogTextId: reserved.
+1113 DialogTextId: reserved.
+1114 DialogTextId: reserved.
+1115 DialogTextId: reserved.
+1116 DialogTextId: reserved.
+1117 DialogTextId: reserved.
+1118 DialogTextId: reserved.
+1119 DialogTextId: reserved.
+1120 DialogTextId: reserved.
+1121 DialogTextId: reserved.
+1122 DialogTextId: reserved.
+1123 DialogTextId: reserved.
+1124 DialogTextId: reserved.
+1125 DialogTextId: reserved.
+1126 DialogTextId: reserved.
+1127 DialogTextId: reserved.
+1128 DialogTextId: reserved.
+1129 DialogTextId: reserved.
+1130 DialogTextId: reserved.
+1131 DialogTextId: reserved.
+1132 DialogTextId: reserved.
+1133 DialogTextId: reserved.
+1134 DialogTextId: reserved.
+1135 DialogTextId: reserved.
+1136 DialogTextId: reserved.
+1137 DialogTextId: reserved.
+1138 DialogTextId: reserved.
+1139 DialogTextId: reserved.
+1140 DialogTextId: reserved.
+1141 DialogTextId: reserved.
+1142 DialogTextId: reserved.
+1143 DialogTextId: reserved.
+1144 DialogTextId: reserved.
+1145 DialogTextId: reserved.
+1146 DialogTextId: reserved.
+1147 DialogTextId: reserved.
+1148 DialogTextId: reserved.
+1149 DialogTextId: reserved.
+1150 DialogTextId: reserved.
+1151 DialogTextId: reserved.
+1152 DialogTextId: reserved.
+1153 DialogTextId: reserved.
+1154 DialogTextId: reserved.
+1155 DialogTextId: reserved.
+1156 DialogTextId: reserved.
+1157 DialogTextId: reserved.
+1158 DialogTextId: reserved.
+1159 DialogTextId: reserved.
+1160 DialogTextId: reserved.
+1161 DialogTextId: reserved.
+1162 DialogTextId: reserved.
+1163 DialogTextId: reserved.
+1164 DialogTextId: reserved.
+1165 DialogTextId: reserved.
+1166 DialogTextId: reserved.
+1167 DialogTextId: reserved.
+1168 DialogTextId: reserved.
+1169 DialogTextId: reserved.
+1170 DialogTextId: reserved.
+1171 DialogTextId: reserved.
+1172 DialogTextId: reserved.
+1173 DialogTextId: reserved.
+1174 DialogTextId: reserved.
+1175 DialogTextId: reserved.
+1176 DialogTextId: reserved.
+1177 DialogTextId: reserved.
+1178 DialogTextId: reserved.
+1179 DialogTextId: reserved.
+1180 DialogTextId: reserved.
+1181 DialogTextId: reserved.
+1182 DialogTextId: reserved.
+1183 DialogTextId: reserved.
+1184 DialogTextId: reserved.
+1185 DialogTextId: reserved.
+1186 DialogTextId: reserved.
+1187 DialogTextId: reserved.
+1188 DialogTextId: reserved.
+1189 DialogTextId: reserved.
+1190 DialogTextId: reserved.
+1191 DialogTextId: reserved.
+1192 DialogTextId: reserved.
+1193 DialogTextId: reserved.
+1194 DialogTextId: reserved.
+1195 DialogTextId: reserved.
+1196 DialogTextId: reserved.
+1197 DialogTextId: reserved.
+1198 DialogTextId: reserved.
+1199 DialogTextId: reserved.
+1200 DialogTextId: reserved.
+1201 DialogTextId: reserved.
+1202 DialogTextId: reserved.
+1203 DialogTextId: reserved.
+1204 DialogTextId: reserved.
+1205 DialogTextId: reserved.
+1206 DialogTextId: reserved.
+1207 DialogTextId: reserved.
+1208 DialogTextId: reserved.
+1209 DialogTextId: reserved.
+1210 DialogTextId: reserved.
+1211 DialogTextId: reserved.
+1212 DialogTextId: reserved.
+1213 DialogTextId: reserved.
+1214 DialogTextId: reserved.
+1215 DialogTextId: reserved.
+1216 DialogTextId: reserved.
+1217 DialogTextId: reserved.
+1218 DialogTextId: reserved.
+1219 DialogTextId: reserved.
+1220 DialogTextId: reserved.
+1221 DialogTextId: reserved.
+1222 DialogTextId: reserved.
+1223 DialogTextId: reserved.
+1224 DialogTextId: reserved.
+1225 DialogTextId: reserved.
+1226 DialogTextId: reserved.
+1227 DialogTextId: reserved.
+1228 DialogTextId: reserved.
+1229 DialogTextId: reserved.
+1230 DialogTextId: reserved.
+1231 DialogTextId: reserved.
+1232 DialogTextId: reserved.
+1233 DialogTextId: reserved.
+1234 DialogTextId: reserved.
+1235 DialogTextId: reserved.
+1236 DialogTextId: reserved.
+1237 DialogTextId: reserved.
+1238 DialogTextId: reserved.
+1239 DialogTextId: reserved.
+1240 DialogTextId: reserved.
+1241 DialogTextId: reserved.
+1242 DialogTextId: reserved.
+1243 DialogTextId: reserved.
+1244 DialogTextId: reserved.
+1245 DialogTextId: reserved.
+1246 DialogTextId: reserved.
+1247 DialogTextId: reserved.
+1248 DialogTextId: reserved.
+1249 DialogTextId: reserved.
+1250 DialogTextId: reserved.
+1251 DialogTextId: reserved.
+1252 DialogTextId: reserved.
+1253 DialogTextId: reserved.
+1254 DialogTextId: reserved.
+1255 DialogTextId: reserved.
+1256 DialogTextId: reserved.
+1257 DialogTextId: reserved.
+1258 DialogTextId: reserved.
+1259 DialogTextId: reserved.
+1260 DialogTextId: reserved.
+1261 DialogTextId: reserved.
+1262 DialogTextId: reserved.
+1263 DialogTextId: reserved.
+1264 DialogTextId: reserved.
+1265 DialogTextId: reserved.
+1266 DialogTextId: reserved.
+1267 DialogTextId: reserved.
+1268 DialogTextId: reserved.
+1269 DialogTextId: reserved.
+1270 DialogTextId: reserved.
+1271 DialogTextId: reserved.
+1272 DialogTextId: reserved.
+1273 DialogTextId: reserved.
+1274 DialogTextId: reserved.
+1275 DialogTextId: reserved.
+1276 DialogTextId: reserved.
+1277 DialogTextId: reserved.
+1278 DialogTextId: reserved.
+1279 DialogTextId: reserved.
+1280 DialogTextId: reserved.
+1281 DialogTextId: reserved.
+1282 DialogTextId: reserved.
+1283 DialogTextId: reserved.
+1284 DialogTextId: reserved.
+1285 DialogTextId: reserved.
+1286 DialogTextId: reserved.
+1287 DialogTextId: reserved.
+1288 DialogTextId: reserved.
+1289 DialogTextId: reserved.
+1290 DialogTextId: reserved.
+1291 DialogTextId: reserved.
+1292 DialogTextId: reserved.
+1293 DialogTextId: reserved.
+1294 DialogTextId: reserved.
+1295 DialogTextId: reserved.
+1296 DialogTextId: reserved.
+1297 DialogTextId: reserved.
+1298 DialogTextId: reserved.
+1299 DialogTextId: reserved.
+1300 DialogTextId: reserved.
+1301 DialogTextId: reserved.
+1302 DialogTextId: reserved.
+1303 DialogTextId: reserved.
+1304 DialogTextId: reserved.
+1305 DialogTextId: reserved.
+1306 DialogTextId: reserved.
+1307 DialogTextId: reserved.
+1308 DialogTextId: reserved.
+1309 DialogTextId: reserved.
+1310 DialogTextId: reserved.
+1311 DialogTextId: reserved.
+1312 DialogTextId: reserved.
+1313 DialogTextId: reserved.
+1314 DialogTextId: reserved.
+1315 DialogTextId: reserved.
+1316 DialogTextId: reserved.
+1317 DialogTextId: reserved.
+1318 DialogTextId: reserved.
+1319 DialogTextId: reserved.
+1320 DialogTextId: reserved.
+1321 DialogTextId: reserved.
+1322 DialogTextId: reserved.
+1323 DialogTextId: reserved.
+1324 DialogTextId: reserved.
+1325 DialogTextId: reserved.
+1326 DialogTextId: reserved.
+1327 DialogTextId: reserved.
+1328 DialogTextId: reserved.
+1329 DialogTextId: reserved.
+1330 DialogTextId: reserved.
+1331 DialogTextId: reserved.
+1332 DialogTextId: reserved.
+1333 DialogTextId: reserved.
+1334 DialogTextId: reserved.
+1335 DialogTextId: reserved.
+1336 DialogTextId: reserved.
+1337 DialogTextId: reserved.
+1338 DialogTextId: reserved.
+1339 DialogTextId: reserved.
+1340 DialogTextId: reserved.
+1341 DialogTextId: reserved.
+1342 DialogTextId: reserved.
+1343 DialogTextId: reserved.
+1344 DialogTextId: reserved.
+1345 DialogTextId: reserved.
+1346 DialogTextId: reserved.
+1347 DialogTextId: reserved.
+1348 DialogTextId: reserved.
+1349 DialogTextId: reserved.
+1350 DialogTextId: reserved.
+1351 DialogTextId: reserved.
+1352 DialogTextId: reserved.
+1353 DialogTextId: reserved.
+1354 DialogTextId: reserved.
+1355 DialogTextId: reserved.
+1356 DialogTextId: reserved.
+1357 DialogTextId: reserved.
+1358 DialogTextId: reserved.
+1359 DialogTextId: reserved.
+1360 DialogTextId: reserved.
+1361 DialogTextId: reserved.
+1362 DialogTextId: reserved.
+1363 DialogTextId: reserved.
+1364 DialogTextId: reserved.
+1365 DialogTextId: reserved.
+1366 DialogTextId: reserved.
+1367 DialogTextId: reserved.
+1368 DialogTextId: reserved.
+1369 DialogTextId: reserved.
+1370 DialogTextId: reserved.
+1371 DialogTextId: reserved.
+1372 DialogTextId: reserved.
+1373 DialogTextId: reserved.
+1374 DialogTextId: reserved.
+1375 DialogTextId: reserved.
+1376 DialogTextId: reserved.
+1377 DialogTextId: reserved.
+1378 DialogTextId: reserved.
+1379 DialogTextId: reserved.
+1380 DialogTextId: reserved.
+1381 DialogTextId: reserved.
+1382 DialogTextId: reserved.
+1383 DialogTextId: reserved.
+1384 DialogTextId: reserved.
+1385 DialogTextId: reserved.
+1386 DialogTextId: reserved.
+1387 DialogTextId: reserved.
+1388 DialogTextId: reserved.
+1389 DialogTextId: reserved.
+1390 DialogTextId: reserved.
+1391 DialogTextId: reserved.
+1392 DialogTextId: reserved.
+1393 DialogTextId: reserved.
+1394 DialogTextId: reserved.
+1395 DialogTextId: reserved.
+1396 DialogTextId: reserved.
+1397 DialogTextId: reserved.
+1398 DialogTextId: reserved.
+1399 DialogTextId: reserved.
+1400 DialogTextId: reserved.
+1401 DialogTextId: reserved.
+1402 DialogTextId: reserved.
+1403 DialogTextId: reserved.
+1404 DialogTextId: reserved.
+1405 DialogTextId: reserved.
+1406 DialogTextId: reserved.
+1407 DialogTextId: reserved.
+1408 DialogTextId: reserved.
+1409 DialogTextId: reserved.
+1410 DialogTextId: reserved.
+1411 DialogTextId: reserved.
+1412 DialogTextId: reserved.
+1413 DialogTextId: reserved.
+1414 DialogTextId: reserved.
+1415 DialogTextId: reserved.
+1416 DialogTextId: reserved.
+1417 DialogTextId: reserved.
+1418 DialogTextId: reserved.
+1419 DialogTextId: reserved.
+1420 DialogTextId: reserved.
+1421 DialogTextId: reserved.
+1422 DialogTextId: reserved.
+1423 DialogTextId: reserved.
+1424 DialogTextId: reserved.
+1425 DialogTextId: reserved.
+1426 DialogTextId: reserved.
+1427 DialogTextId: reserved.
+1428 DialogTextId: reserved.
+1429 DialogTextId: reserved.
+1430 DialogTextId: reserved.
+1431 DialogTextId: reserved.
+1432 DialogTextId: reserved.
+1433 DialogTextId: reserved.
+1434 DialogTextId: reserved.
+1435 DialogTextId: reserved.
+1436 DialogTextId: reserved.
+1437 DialogTextId: reserved.
+1438 DialogTextId: reserved.
+1439 DialogTextId: reserved.
+1440 DialogTextId: reserved.
+1441 DialogTextId: reserved.
+1442 DialogTextId: reserved.
+1443 DialogTextId: reserved.
+1444 DialogTextId: reserved.
+1445 DialogTextId: reserved.
+1446 DialogTextId: reserved.
+1447 DialogTextId: reserved.
+1448 DialogTextId: reserved.
+1449 DialogTextId: reserved.
+1450 DialogTextId: reserved.
+1451 DialogTextId: reserved.
+1452 DialogTextId: reserved.
+1453 DialogTextId: reserved.
+1454 DialogTextId: reserved.
+1455 DialogTextId: reserved.
+1456 DialogTextId: reserved.
+1457 DialogTextId: reserved.
+1458 DialogTextId: reserved.
+1459 DialogTextId: reserved.
+1460 DialogTextId: reserved.
+1461 DialogTextId: reserved.
+1462 DialogTextId: reserved.
+1463 DialogTextId: reserved.
+1464 DialogTextId: reserved.
+1465 DialogTextId: reserved.
+1466 DialogTextId: reserved.
+1467 DialogTextId: reserved.
+1468 DialogTextId: reserved.
+1469 DialogTextId: reserved.
+1470 DialogTextId: reserved.
+1471 DialogTextId: reserved.
+1472 DialogTextId: reserved.
+1473 DialogTextId: reserved.
+1474 DialogTextId: reserved.
+1475 DialogTextId: reserved.
+1476 DialogTextId: reserved.
+1477 DialogTextId: reserved.
+1478 DialogTextId: reserved.
+1479 DialogTextId: reserved.
+1480 DialogTextId: reserved.
+1481 DialogTextId: reserved.
+1482 DialogTextId: reserved.
+1483 DialogTextId: reserved.
+1484 DialogTextId: reserved.
+1485 DialogTextId: reserved.
+1486 DialogTextId: reserved.
+1487 DialogTextId: reserved.
+1488 DialogTextId: reserved.
+1489 DialogTextId: reserved.
+1490 DialogTextId: reserved.
+1491 DialogTextId: reserved.
+1492 DialogTextId: reserved.
+1493 DialogTextId: reserved.
+1494 DialogTextId: reserved.
+1495 DialogTextId: reserved.
+1496 DialogTextId: reserved.
+1497 DialogTextId: reserved.
+1498 DialogTextId: reserved.
+1499 DialogTextId: reserved.
+1500 DialogTextId: Are you sure you want to delete all saved data off this Game Pak? 
+Pressing START deletes all data and begins a new game, 
+or press the B Button to go back to the previous screen.
+1501 DialogTextId: === CAUTION ===
+1502 DialogTextId: reserved.
+1503 DialogTextId: reserved.
+1504 DialogTextId: reserved.
+1505 DialogTextId: reserved.
+1506 DialogTextId: reserved.
+1507 DialogTextId: reserved.
+1508 DialogTextId: reserved.
+1509 DialogTextId: reserved.
+1510 DialogTextId: reserved.
+1511 DialogTextId: reserved.
+1512 DialogTextId: reserved.
+1513 DialogTextId: reserved.
+1514 DialogTextId: reserved.
+1515 DialogTextId: reserved.
+1516 DialogTextId: reserved.
+1517 DialogTextId: reserved.
+1518 DialogTextId: reserved.
+1519 DialogTextId: reserved.
+1520 DialogTextId: reserved.
+1521 DialogTextId: reserved.
+1522 DialogTextId: reserved.
+1523 DialogTextId: reserved.
+1524 DialogTextId: reserved.
+1525 DialogTextId: reserved.
+1526 DialogTextId: reserved.
+1527 DialogTextId: reserved.
+1528 DialogTextId: reserved.
+1529 DialogTextId: reserved.
+1530 DialogTextId: reserved.
+1531 DialogTextId: reserved.
+1532 DialogTextId: reserved.
+1533 DialogTextId: reserved.
+1534 DialogTextId: reserved.
+1535 DialogTextId: reserved.
+1536 DialogTextId: reserved.
+1537 DialogTextId: reserved.
+1538 DialogTextId: reserved.
+1539 DialogTextId: reserved.
+1540 DialogTextId: reserved.
+1541 DialogTextId: reserved.
+1542 DialogTextId: reserved.
+1543 DialogTextId: reserved.
+1544 DialogTextId: reserved.
+1545 DialogTextId: reserved.
+1546 DialogTextId: reserved.
+1547 DialogTextId: reserved.
+1548 DialogTextId: reserved.
+1549 DialogTextId: reserved.
+1550 DialogTextId: reserved.
+1551 DialogTextId: reserved.
+1552 DialogTextId: reserved.
+1553 DialogTextId: reserved.
+1554 DialogTextId: reserved.
+1555 DialogTextId: reserved.
+1556 DialogTextId: reserved.
+1557 DialogTextId: reserved.
+1558 DialogTextId: reserved.
+1559 DialogTextId: reserved.
+1560 DialogTextId: reserved.
+1561 DialogTextId: reserved.
+1562 DialogTextId: reserved.
+1563 DialogTextId: reserved.
+1564 DialogTextId: reserved.
+1565 DialogTextId: reserved.
+1566 DialogTextId: reserved.
+1567 DialogTextId: reserved.
+1568 DialogTextId: reserved.
+1569 DialogTextId: reserved.
+1570 DialogTextId: reserved.
+1571 DialogTextId: reserved.
+1572 DialogTextId: reserved.
+1573 DialogTextId: reserved.
+1574 DialogTextId: reserved.
+1575 DialogTextId: reserved.
+1576 DialogTextId: reserved.
+1577 DialogTextId: reserved.
+1578 DialogTextId: reserved.
+1579 DialogTextId: reserved.
+1580 DialogTextId: reserved.
+1581 DialogTextId: reserved.
+1582 DialogTextId: reserved.
+1583 DialogTextId: reserved.
+1584 DialogTextId: reserved.
+1585 DialogTextId: reserved.
+1586 DialogTextId: reserved.
+1587 DialogTextId: reserved.
+1588 DialogTextId: reserved.
+1589 DialogTextId: reserved.
+1590 DialogTextId: reserved.
+1591 DialogTextId: reserved.
+1592 DialogTextId: reserved.
+1593 DialogTextId: reserved.
+1594 DialogTextId: reserved.
+1595 DialogTextId: reserved.
+1596 DialogTextId: reserved.
+1597 DialogTextId: reserved.
+1598 DialogTextId: reserved.
+1599 DialogTextId: reserved.
+1600 DialogTextId: reserved.
+1601 DialogTextId: reserved.
+1602 DialogTextId: reserved.
+1603 DialogTextId: reserved.
+1604 DialogTextId: reserved.
+1605 DialogTextId: reserved.
+1606 DialogTextId: reserved.
+1607 DialogTextId: reserved.
+1608 DialogTextId: reserved.
+1609 DialogTextId: reserved.
+1610 DialogTextId: reserved.
+1611 DialogTextId: reserved.
+1612 DialogTextId: reserved.
+1613 DialogTextId: reserved.
+1614 DialogTextId: reserved.
+1615 DialogTextId: reserved.
+1616 DialogTextId: reserved.
+1617 DialogTextId: reserved.
+1618 DialogTextId: reserved.
+1619 DialogTextId: reserved.
+1620 DialogTextId: reserved.
+1621 DialogTextId: reserved.
+1622 DialogTextId: reserved.
+1623 DialogTextId: reserved.
+1624 DialogTextId: reserved.
+1625 DialogTextId: reserved.
+1626 DialogTextId: reserved.
+1627 DialogTextId: reserved.
+1628 DialogTextId: reserved.
+1629 DialogTextId: reserved.
+1630 DialogTextId: reserved.
+1631 DialogTextId: reserved.
+1632 DialogTextId: reserved.
+1633 DialogTextId: reserved.
+1634 DialogTextId: reserved.
+1635 DialogTextId: reserved.
+1636 DialogTextId: reserved.
+1637 DialogTextId: reserved.
+1638 DialogTextId: reserved.
+1639 DialogTextId: reserved.
+1640 DialogTextId: reserved.
+1641 DialogTextId: reserved.
+1642 DialogTextId: reserved.
+1643 DialogTextId: reserved.
+1644 DialogTextId: reserved.
+1645 DialogTextId: reserved.
+1646 DialogTextId: reserved.
+1647 DialogTextId: reserved.
+1648 DialogTextId: reserved.
+1649 DialogTextId: reserved.
+1650 DialogTextId: reserved.
+1651 DialogTextId: reserved.
+1652 DialogTextId: reserved.
+1653 DialogTextId: reserved.
+1654 DialogTextId: reserved.
+1655 DialogTextId: reserved.
+1656 DialogTextId: reserved.
+1657 DialogTextId: reserved.
+1658 DialogTextId: reserved.
+1659 DialogTextId: reserved.
+1660 DialogTextId: reserved.
+1661 DialogTextId: reserved.
+1662 DialogTextId: reserved.
+1663 DialogTextId: reserved.
+1664 DialogTextId: reserved.
+1665 DialogTextId: reserved.
+1666 DialogTextId: reserved.
+1667 DialogTextId: reserved.
+1668 DialogTextId: reserved.
+1669 DialogTextId: reserved.
+1670 DialogTextId: reserved.
+1671 DialogTextId: reserved.
+1672 DialogTextId: reserved.
+1673 DialogTextId: reserved.
+1674 DialogTextId: reserved.
+1675 DialogTextId: reserved.
+1676 DialogTextId: reserved.
+1677 DialogTextId: reserved.
+1678 DialogTextId: reserved.
+1679 DialogTextId: reserved.
+1680 DialogTextId: reserved.
+1681 DialogTextId: reserved.
+1682 DialogTextId: reserved.
+1683 DialogTextId: reserved.
+1684 DialogTextId: reserved.
+1685 DialogTextId: reserved.
+1686 DialogTextId: reserved.
+1687 DialogTextId: reserved.
+1688 DialogTextId: reserved.
+1689 DialogTextId: reserved.
+1690 DialogTextId: reserved.
+1691 DialogTextId: reserved.
+1692 DialogTextId: reserved.
+1693 DialogTextId: reserved.
+1694 DialogTextId: reserved.
+1695 DialogTextId: reserved.
+1696 DialogTextId: reserved.
+1697 DialogTextId: reserved.
+1698 DialogTextId: reserved.
+1699 DialogTextId: reserved.
+1700 DialogTextId: reserved.
+1701 DialogTextId: reserved.
+1702 DialogTextId: reserved.
+1703 DialogTextId: reserved.
+1704 DialogTextId: reserved.
+1705 DialogTextId: reserved.
+1706 DialogTextId: reserved.
+1707 DialogTextId: reserved.
+1708 DialogTextId: reserved.
+1709 DialogTextId: reserved.
+1710 DialogTextId: reserved.
+1711 DialogTextId: reserved.
+1712 DialogTextId: reserved.
+1713 DialogTextId: reserved.
+1714 DialogTextId: reserved.
+1715 DialogTextId: reserved.
+1716 DialogTextId: reserved.
+1717 DialogTextId: reserved.
+1718 DialogTextId: reserved.
+1719 DialogTextId: reserved.
+1720 DialogTextId: reserved.
+1721 DialogTextId: reserved.
+1722 DialogTextId: reserved.
+1723 DialogTextId: reserved.
+1724 DialogTextId: reserved.
+1725 DialogTextId: reserved.
+1726 DialogTextId: reserved.
+1727 DialogTextId: reserved.
+1728 DialogTextId: reserved.
+1729 DialogTextId: reserved.
+1730 DialogTextId: reserved.
+1731 DialogTextId: reserved.
+1732 DialogTextId: reserved.
+1733 DialogTextId: reserved.
+1734 DialogTextId: reserved.
+1735 DialogTextId: reserved.
+1736 DialogTextId: reserved.
+1737 DialogTextId: reserved.
+1738 DialogTextId: reserved.
+1739 DialogTextId: reserved.
+1740 DialogTextId: reserved.
+1741 DialogTextId: reserved.
+1742 DialogTextId: reserved.
+1743 DialogTextId: reserved.
+1744 DialogTextId: reserved.
+1745 DialogTextId: reserved.
+1746 DialogTextId: reserved.
+1747 DialogTextId: reserved.
+1748 DialogTextId: reserved.
+1749 DialogTextId: reserved.
+1750 DialogTextId: reserved.
+1751 DialogTextId: reserved.
+1752 DialogTextId: reserved.
+1753 DialogTextId: reserved.
+1754 DialogTextId: reserved.
+1755 DialogTextId: reserved.
+1756 DialogTextId: reserved.
+1757 DialogTextId: reserved.
+1758 DialogTextId: reserved.
+1759 DialogTextId: reserved.
+1760 DialogTextId: reserved.
+1761 DialogTextId: reserved.
+1762 DialogTextId: reserved.
+1763 DialogTextId: reserved.
+1764 DialogTextId: reserved.
+1765 DialogTextId: reserved.
+1766 DialogTextId: reserved.
+1767 DialogTextId: reserved.
+1768 DialogTextId: reserved.
+1769 DialogTextId: reserved.
+1770 DialogTextId: reserved.
+1771 DialogTextId: reserved.
+1772 DialogTextId: reserved.
+1773 DialogTextId: reserved.
+1774 DialogTextId: reserved.
+1775 DialogTextId: reserved.
+1776 DialogTextId: reserved.
+1777 DialogTextId: reserved.
+1778 DialogTextId: reserved.
+1779 DialogTextId: reserved.
+1780 DialogTextId: reserved.
+1781 DialogTextId: reserved.
+1782 DialogTextId: reserved.
+1783 DialogTextId: reserved.
+1784 DialogTextId: reserved.
+1785 DialogTextId: reserved.
+1786 DialogTextId: reserved.
+1787 DialogTextId: reserved.
+1788 DialogTextId: reserved.
+1789 DialogTextId: reserved.
+1790 DialogTextId: reserved.
+1791 DialogTextId: reserved.
+1792 DialogTextId: reserved.
+1793 DialogTextId: reserved.
+1794 DialogTextId: reserved.
+1795 DialogTextId: reserved.
+1796 DialogTextId: reserved.
+1797 DialogTextId: reserved.
+1798 DialogTextId: reserved.
+1799 DialogTextId: reserved.
+1800 DialogTextId: reserved.
+1801 DialogTextId: reserved.
+1802 DialogTextId: reserved.
+1803 DialogTextId: reserved.
+1804 DialogTextId: reserved.
+1805 DialogTextId: reserved.
+1806 DialogTextId: reserved.
+1807 DialogTextId: reserved.
+1808 DialogTextId: reserved.
+1809 DialogTextId: reserved.
+1810 DialogTextId: reserved.
+1811 DialogTextId: reserved.
+1812 DialogTextId: reserved.
+1813 DialogTextId: reserved.
+1814 DialogTextId: reserved.
+1815 DialogTextId: reserved.
+1816 DialogTextId: reserved.
+1817 DialogTextId: reserved.
+1818 DialogTextId: reserved.
+1819 DialogTextId: reserved.
+1820 DialogTextId: reserved.
+1821 DialogTextId: reserved.
+1822 DialogTextId: reserved.
+1823 DialogTextId: reserved.
+1824 DialogTextId: reserved.
+1825 DialogTextId: reserved.
+1826 DialogTextId: reserved.
+1827 DialogTextId: reserved.
+1828 DialogTextId: reserved.
+1829 DialogTextId: reserved.
+1830 DialogTextId: reserved.
+1831 DialogTextId: reserved.
+1832 DialogTextId: reserved.
+1833 DialogTextId: reserved.
+1834 DialogTextId: reserved.
+1835 DialogTextId: reserved.
+1836 DialogTextId: reserved.
+1837 DialogTextId: reserved.
+1838 DialogTextId: reserved.
+1839 DialogTextId: reserved.
+1840 DialogTextId: reserved.
+1841 DialogTextId: reserved.
+1842 DialogTextId: reserved.
+1843 DialogTextId: reserved.
+1844 DialogTextId: reserved.
+1845 DialogTextId: reserved.
+1846 DialogTextId: reserved.
+1847 DialogTextId: reserved.
+1848 DialogTextId: reserved.
+1849 DialogTextId: reserved.
+1850 DialogTextId: reserved.
+1851 DialogTextId: reserved.
+1852 DialogTextId: reserved.
+1853 DialogTextId: reserved.
+1854 DialogTextId: reserved.
+1855 DialogTextId: reserved.
+1856 DialogTextId: reserved.
+1857 DialogTextId: reserved.
+1858 DialogTextId: reserved.
+1859 DialogTextId: reserved.
+1860 DialogTextId: reserved.
+1861 DialogTextId: reserved.
+1862 DialogTextId: reserved.
+1863 DialogTextId: reserved.
+1864 DialogTextId: reserved.
+1865 DialogTextId: reserved.
+1866 DialogTextId: reserved.
+1867 DialogTextId: reserved.
+1868 DialogTextId: reserved.
+1869 DialogTextId: reserved.
+1870 DialogTextId: reserved.
+1871 DialogTextId: reserved.
+1872 DialogTextId: reserved.
+1873 DialogTextId: reserved.
+1874 DialogTextId: reserved.
+1875 DialogTextId: reserved.
+1876 DialogTextId: reserved.
+1877 DialogTextId: reserved.
+1878 DialogTextId: reserved.
+1879 DialogTextId: reserved.
+1880 DialogTextId: reserved.
+1881 DialogTextId: reserved.
+1882 DialogTextId: reserved.
+1883 DialogTextId: reserved.
+1884 DialogTextId: reserved.
+1885 DialogTextId: reserved.
+1886 DialogTextId: reserved.
+1887 DialogTextId: reserved.
+1888 DialogTextId: reserved.
+1889 DialogTextId: reserved.
+1890 DialogTextId: reserved.
+1891 DialogTextId: reserved.
+1892 DialogTextId: reserved.
+1893 DialogTextId: reserved.
+1894 DialogTextId: reserved.
+1895 DialogTextId: reserved.
+1896 DialogTextId: reserved.
+1897 DialogTextId: reserved.
+1898 DialogTextId: reserved.
+1899 DialogTextId: reserved.
+1900 DialogTextId: reserved.
+1901 DialogTextId: reserved.
+1902 DialogTextId: reserved.
+1903 DialogTextId: reserved.
+1904 DialogTextId: reserved.
+1905 DialogTextId: reserved.
+1906 DialogTextId: reserved.
+1907 DialogTextId: reserved.
+1908 DialogTextId: reserved.
+1909 DialogTextId: reserved.
+1910 DialogTextId: reserved.
+1911 DialogTextId: reserved.
+1912 DialogTextId: reserved.
+1913 DialogTextId: reserved.
+1914 DialogTextId: reserved.
+1915 DialogTextId: reserved.
+1916 DialogTextId: reserved.
+1917 DialogTextId: reserved.
+1918 DialogTextId: reserved.
+1919 DialogTextId: reserved.
+1920 DialogTextId: reserved.
+1921 DialogTextId: reserved.
+1922 DialogTextId: reserved.
+1923 DialogTextId: reserved.
+1924 DialogTextId: reserved.
+1925 DialogTextId: reserved.
+1926 DialogTextId: reserved.
+1927 DialogTextId: reserved.
+1928 DialogTextId: reserved.
+1929 DialogTextId: reserved.
+1930 DialogTextId: reserved.
+1931 DialogTextId: reserved.
+1932 DialogTextId: reserved.
+1933 DialogTextId: reserved.
+1934 DialogTextId: reserved.
+1935 DialogTextId: reserved.
+1936 DialogTextId: reserved.
+1937 DialogTextId: reserved.
+1938 DialogTextId: reserved.
+1939 DialogTextId: reserved.
+1940 DialogTextId: reserved.
+1941 DialogTextId: reserved.
+1942 DialogTextId: reserved.
+1943 DialogTextId: reserved.
+1944 DialogTextId: reserved.
+1945 DialogTextId: reserved.
+1946 DialogTextId: reserved.
+1947 DialogTextId: reserved.
+1948 DialogTextId: reserved.
+1949 DialogTextId: reserved.
+1950 DialogTextId: reserved.
+1951 DialogTextId: reserved.
+1952 DialogTextId: reserved.
+1953 DialogTextId: reserved.
+1954 DialogTextId: reserved.
+1955 DialogTextId: reserved.
+1956 DialogTextId: reserved.
+1957 DialogTextId: reserved.
+1958 DialogTextId: reserved.
+1959 DialogTextId: reserved.
+1960 DialogTextId: reserved.
+1961 DialogTextId: reserved.
+1962 DialogTextId: reserved.
+1963 DialogTextId: reserved.
+1964 DialogTextId: reserved.
+1965 DialogTextId: reserved.
+1966 DialogTextId: reserved.
+1967 DialogTextId: reserved.
+1968 DialogTextId: reserved.
+1969 DialogTextId: reserved.
+1970 DialogTextId: reserved.
+1971 DialogTextId: reserved.
+1972 DialogTextId: reserved.
+1973 DialogTextId: reserved.
+1974 DialogTextId: reserved.
+1975 DialogTextId: reserved.
+1976 DialogTextId: reserved.
+1977 DialogTextId: reserved.
+1978 DialogTextId: reserved.
+1979 DialogTextId: reserved.
+1980 DialogTextId: reserved.
+1981 DialogTextId: reserved.
+1982 DialogTextId: reserved.
+1983 DialogTextId: reserved.
+1984 DialogTextId: reserved.
+1985 DialogTextId: reserved.
+1986 DialogTextId: reserved.
+1987 DialogTextId: reserved.
+1988 DialogTextId: reserved.
+1989 DialogTextId: reserved.
+1990 DialogTextId: reserved.
+1991 DialogTextId: reserved.
+1992 DialogTextId: reserved.
+1993 DialogTextId: reserved.
+1994 DialogTextId: reserved.
+1995 DialogTextId: reserved.
+1996 DialogTextId: reserved.
+1997 DialogTextId: reserved.
+1998 DialogTextId: reserved.
+1999 DialogTextId: reserved.
+2000 DialogTextId: New Game
+2001 DialogTextId: Continue
+2002 DialogTextId: YES
+2003 DialogTextId: NO
+2004 DialogTextId: OK
+2005 DialogTextId: Cancel
+2006 DialogTextId: reserved.
+2007 DialogTextId: reserved.
+2008 DialogTextId: reserved.
+2009 DialogTextId: reserved.
+2010 DialogTextId: ATK
+2011 DialogTextId: DEF
+2012 DialogTextId: reserved.
+2013 DialogTextId: reserved.
+2014 DialogTextId: reserved.
+2015 DialogTextId: reserved.
+2016 DialogTextId: reserved.
+2017 DialogTextId: reserved.
+2018 DialogTextId: reserved.
+2019 DialogTextId: reserved.
+2020 DialogTextId: reserved.
+2021 DialogTextId: reserved.
+2022 DialogTextId: reserved.
+2023 DialogTextId: reserved.
+2024 DialogTextId: reserved.
+2025 DialogTextId: reserved.
+2026 DialogTextId: reserved.
+2027 DialogTextId: reserved.
+2028 DialogTextId: reserved.
+2029 DialogTextId: reserved.
+2030 DialogTextId: reserved.
+2031 DialogTextId: reserved.
+2032 DialogTextId: reserved.
+2033 DialogTextId: reserved.
+2034 DialogTextId: reserved.
+2035 DialogTextId: reserved.
+2036 DialogTextId: reserved.
+2037 DialogTextId: reserved.
+2038 DialogTextId: reserved.
+2039 DialogTextId: reserved.
+2040 DialogTextId: reserved.
+2041 DialogTextId: reserved.
+2042 DialogTextId: reserved.
+2043 DialogTextId: reserved.
+2044 DialogTextId: reserved.
+2045 DialogTextId: reserved.
+2046 DialogTextId: reserved.
+2047 DialogTextId: reserved.
+2048 DialogTextId: reserved.
+2049 DialogTextId: reserved.
+2050 DialogTextId: reserved.
+2051 DialogTextId: reserved.
+2052 DialogTextId: reserved.
+2053 DialogTextId: reserved.
+2054 DialogTextId: reserved.
+2055 DialogTextId: reserved.
+2056 DialogTextId: reserved.
+2057 DialogTextId: reserved.
+2058 DialogTextId: reserved.
+2059 DialogTextId: reserved.
+2060 DialogTextId: reserved.
+2061 DialogTextId: reserved.
+2062 DialogTextId: reserved.
+2063 DialogTextId: reserved.
+2064 DialogTextId: reserved.
+2065 DialogTextId: reserved.
+2066 DialogTextId: reserved.
+2067 DialogTextId: reserved.
+2068 DialogTextId: reserved.
+2069 DialogTextId: reserved.
+2070 DialogTextId: reserved.
+2071 DialogTextId: reserved.
+2072 DialogTextId: reserved.
+2073 DialogTextId: reserved.
+2074 DialogTextId: reserved.
+2075 DialogTextId: reserved.
+2076 DialogTextId: reserved.
+2077 DialogTextId: reserved.
+2078 DialogTextId: reserved.
+2079 DialogTextId: reserved.
+2080 DialogTextId: reserved.
+2081 DialogTextId: reserved.
+2082 DialogTextId: reserved.
+2083 DialogTextId: reserved.
+2084 DialogTextId: reserved.
+2085 DialogTextId: reserved.
+2086 DialogTextId: reserved.
+2087 DialogTextId: reserved.
+2088 DialogTextId: reserved.
+2089 DialogTextId: reserved.
+2090 DialogTextId: reserved.
+2091 DialogTextId: reserved.
+2092 DialogTextId: reserved.
+2093 DialogTextId: reserved.
+2094 DialogTextId: reserved.
+2095 DialogTextId: reserved.
+2096 DialogTextId: reserved.
+2097 DialogTextId: reserved.
+2098 DialogTextId: reserved.
+2099 DialogTextId: reserved.
+2100 DialogTextId: LICENSED BY NINTENDO
+2101 DialogTextId: reserved.
+2102 DialogTextId: reserved.
+2103 DialogTextId: reserved.
+2104 DialogTextId: reserved.
+2105 DialogTextId: reserved.
+2106 DialogTextId: reserved.
+2107 DialogTextId: reserved.
+2108 DialogTextId: reserved.
+2109 DialogTextId: reserved.
+2110 DialogTextId: reserved.
+2111 DialogTextId: reserved.
+2112 DialogTextId: reserved.
+2113 DialogTextId: reserved.
+2114 DialogTextId: reserved.
+2115 DialogTextId: reserved.
+2116 DialogTextId: reserved.
+2117 DialogTextId: reserved.
+2118 DialogTextId: reserved.
+2119 DialogTextId: reserved.
+2120 DialogTextId: reserved.
+2121 DialogTextId: reserved.
+2122 DialogTextId: reserved.
+2123 DialogTextId: reserved.
+2124 DialogTextId: reserved.
+2125 DialogTextId: reserved.
+2126 DialogTextId: reserved.
+2127 DialogTextId: reserved.
+2128 DialogTextId: reserved.
+2129 DialogTextId: reserved.
+2130 DialogTextId: reserved.
+2131 DialogTextId: reserved.
+2132 DialogTextId: reserved.
+2133 DialogTextId: reserved.
+2134 DialogTextId: reserved.
+2135 DialogTextId: reserved.
+2136 DialogTextId: reserved.
+2137 DialogTextId: reserved.
+2138 DialogTextId: reserved.
+2139 DialogTextId: reserved.
+2140 DialogTextId: reserved.
+2141 DialogTextId: reserved.
+2142 DialogTextId: reserved.
+2143 DialogTextId: reserved.
+2144 DialogTextId: reserved.
+2145 DialogTextId: reserved.
+2146 DialogTextId: reserved.
+2147 DialogTextId: reserved.
+2148 DialogTextId: reserved.
+2149 DialogTextId: reserved.
+2150 DialogTextId: reserved.
+2151 DialogTextId: reserved.
+2152 DialogTextId: reserved.
+2153 DialogTextId: reserved.
+2154 DialogTextId: reserved.
+2155 DialogTextId: reserved.
+2156 DialogTextId: reserved.
+2157 DialogTextId: reserved.
+2158 DialogTextId: reserved.
+2159 DialogTextId: reserved.
+2160 DialogTextId: reserved.
+2161 DialogTextId: reserved.
+2162 DialogTextId: reserved.
+2163 DialogTextId: reserved.
+2164 DialogTextId: reserved.
+2165 DialogTextId: reserved.
+2166 DialogTextId: reserved.
+2167 DialogTextId: reserved.
+2168 DialogTextId: reserved.
+2169 DialogTextId: reserved.
+2170 DialogTextId: reserved.
+2171 DialogTextId: reserved.
+2172 DialogTextId: reserved.
+2173 DialogTextId: reserved.
+2174 DialogTextId: reserved.
+2175 DialogTextId: reserved.
+2176 DialogTextId: reserved.
+2177 DialogTextId: reserved.
+2178 DialogTextId: reserved.
+2179 DialogTextId: reserved.
+2180 DialogTextId: reserved.
+2181 DialogTextId: reserved.
+2182 DialogTextId: reserved.
+2183 DialogTextId: reserved.
+2184 DialogTextId: reserved.
+2185 DialogTextId: reserved.
+2186 DialogTextId: reserved.
+2187 DialogTextId: reserved.
+2188 DialogTextId: reserved.
+2189 DialogTextId: reserved.
+2190 DialogTextId: reserved.
+2191 DialogTextId: reserved.
+2192 DialogTextId: reserved.
+2193 DialogTextId: reserved.
+2194 DialogTextId: reserved.
+2195 DialogTextId: reserved.
+2196 DialogTextId: reserved.
+2197 DialogTextId: reserved.
+2198 DialogTextId: reserved.
+2199 DialogTextId: reserved.
+2200 DialogTextId: reserved.
+2201 DialogTextId: reserved.
+2202 DialogTextId: reserved.
+2203 DialogTextId: reserved.
+2204 DialogTextId: reserved.
+2205 DialogTextId: reserved.
+2206 DialogTextId: reserved.
+2207 DialogTextId: reserved.
+2208 DialogTextId: reserved.
+2209 DialogTextId: reserved.
+2210 DialogTextId: reserved.
+2211 DialogTextId: reserved.
+2212 DialogTextId: reserved.
+2213 DialogTextId: reserved.
+2214 DialogTextId: reserved.
+2215 DialogTextId: reserved.
+2216 DialogTextId: reserved.
+2217 DialogTextId: reserved.
+2218 DialogTextId: reserved.
+2219 DialogTextId: reserved.
+2220 DialogTextId: reserved.
+2221 DialogTextId: reserved.
+2222 DialogTextId: reserved.
+2223 DialogTextId: reserved.
+2224 DialogTextId: reserved.
+2225 DialogTextId: reserved.
+2226 DialogTextId: reserved.
+2227 DialogTextId: reserved.
+2228 DialogTextId: reserved.
+2229 DialogTextId: reserved.
+2230 DialogTextId: reserved.
+2231 DialogTextId: reserved.
+2232 DialogTextId: reserved.
+2233 DialogTextId: reserved.
+2234 DialogTextId: reserved.
+2235 DialogTextId: reserved.
+2236 DialogTextId: reserved.
+2237 DialogTextId: reserved.
+2238 DialogTextId: reserved.
+2239 DialogTextId: reserved.
+2240 DialogTextId: reserved.
+2241 DialogTextId: reserved.
+2242 DialogTextId: reserved.
+2243 DialogTextId: reserved.
+2244 DialogTextId: reserved.
+2245 DialogTextId: reserved.
+2246 DialogTextId: reserved.
+2247 DialogTextId: reserved.
+2248 DialogTextId: reserved.
+2249 DialogTextId: reserved.
+2250 DialogTextId: reserved.
+2251 DialogTextId: reserved.
+2252 DialogTextId: reserved.
+2253 DialogTextId: reserved.
+2254 DialogTextId: reserved.
+2255 DialogTextId: reserved.
+2256 DialogTextId: reserved.
+2257 DialogTextId: reserved.
+2258 DialogTextId: reserved.
+2259 DialogTextId: reserved.
+2260 DialogTextId: reserved.
+2261 DialogTextId: reserved.
+2262 DialogTextId: reserved.
+2263 DialogTextId: reserved.
+2264 DialogTextId: reserved.
+2265 DialogTextId: reserved.
+2266 DialogTextId: reserved.
+2267 DialogTextId: reserved.
+2268 DialogTextId: reserved.
+2269 DialogTextId: reserved.
+2270 DialogTextId: reserved.
+2271 DialogTextId: reserved.
+2272 DialogTextId: reserved.
+2273 DialogTextId: reserved.
+2274 DialogTextId: reserved.
+2275 DialogTextId: reserved.
+2276 DialogTextId: reserved.
+2277 DialogTextId: reserved.
+2278 DialogTextId: reserved.
+2279 DialogTextId: reserved.
+2280 DialogTextId: reserved.
+2281 DialogTextId: reserved.
+2282 DialogTextId: reserved.
+2283 DialogTextId: reserved.
+2284 DialogTextId: reserved.
+2285 DialogTextId: reserved.
+2286 DialogTextId: reserved.
+2287 DialogTextId: reserved.
+2288 DialogTextId: reserved.
+2289 DialogTextId: reserved.
+2290 DialogTextId: reserved.
+2291 DialogTextId: reserved.
+2292 DialogTextId: reserved.
+2293 DialogTextId: reserved.
+2294 DialogTextId: reserved.
+2295 DialogTextId: reserved.
+2296 DialogTextId: reserved.
+2297 DialogTextId: reserved.
+2298 DialogTextId: reserved.
+2299 DialogTextId: reserved.
+2300 DialogTextId: reserved.
+2301 DialogTextId: reserved.
+2302 DialogTextId: reserved.
+2303 DialogTextId: reserved.
+2304 DialogTextId: reserved.
+2305 DialogTextId: reserved.
+2306 DialogTextId: reserved.
+2307 DialogTextId: reserved.
+2308 DialogTextId: reserved.
+2309 DialogTextId: reserved.
+2310 DialogTextId: reserved.
+2311 DialogTextId: reserved.
+2312 DialogTextId: reserved.
+2313 DialogTextId: reserved.
+2314 DialogTextId: reserved.
+2315 DialogTextId: reserved.
+2316 DialogTextId: reserved.
+2317 DialogTextId: reserved.
+2318 DialogTextId: reserved.
+2319 DialogTextId: reserved.
+2320 DialogTextId: reserved.
+2321 DialogTextId: reserved.
+2322 DialogTextId: reserved.
+2323 DialogTextId: reserved.
+2324 DialogTextId: reserved.
+2325 DialogTextId: reserved.
+2326 DialogTextId: reserved.
+2327 DialogTextId: reserved.
+2328 DialogTextId: reserved.
+2329 DialogTextId: reserved.
+2330 DialogTextId: reserved.
+2331 DialogTextId: reserved.
+2332 DialogTextId: reserved.
+2333 DialogTextId: reserved.
+2334 DialogTextId: reserved.
+2335 DialogTextId: reserved.
+2336 DialogTextId: reserved.
+2337 DialogTextId: reserved.
+2338 DialogTextId: reserved.
+2339 DialogTextId: reserved.
+2340 DialogTextId: reserved.
+2341 DialogTextId: reserved.
+2342 DialogTextId: reserved.
+2343 DialogTextId: reserved.
+2344 DialogTextId: reserved.
+2345 DialogTextId: reserved.
+2346 DialogTextId: reserved.
+2347 DialogTextId: reserved.
+2348 DialogTextId: reserved.
+2349 DialogTextId: reserved.
+2350 DialogTextId: reserved.
+2351 DialogTextId: reserved.
+2352 DialogTextId: reserved.
+2353 DialogTextId: reserved.
+2354 DialogTextId: reserved.
+2355 DialogTextId: reserved.
+2356 DialogTextId: reserved.
+2357 DialogTextId: reserved.
+2358 DialogTextId: reserved.
+2359 DialogTextId: reserved.
+2360 DialogTextId: reserved.
+2361 DialogTextId: reserved.
+2362 DialogTextId: reserved.
+2363 DialogTextId: reserved.
+2364 DialogTextId: reserved.
+2365 DialogTextId: reserved.
+2366 DialogTextId: reserved.
+2367 DialogTextId: reserved.
+2368 DialogTextId: reserved.
+2369 DialogTextId: reserved.
+2370 DialogTextId: reserved.
+2371 DialogTextId: reserved.
+2372 DialogTextId: reserved.
+2373 DialogTextId: reserved.
+2374 DialogTextId: reserved.
+2375 DialogTextId: reserved.
+2376 DialogTextId: reserved.
+2377 DialogTextId: reserved.
+2378 DialogTextId: reserved.
+2379 DialogTextId: reserved.
+2380 DialogTextId: reserved.
+2381 DialogTextId: reserved.
+2382 DialogTextId: reserved.
+2383 DialogTextId: reserved.
+2384 DialogTextId: reserved.
+2385 DialogTextId: reserved.
+2386 DialogTextId: reserved.
+2387 DialogTextId: reserved.
+2388 DialogTextId: reserved.
+2389 DialogTextId: reserved.
+2390 DialogTextId: reserved.
+2391 DialogTextId: reserved.
+2392 DialogTextId: reserved.
+2393 DialogTextId: reserved.
+2394 DialogTextId: reserved.
+2395 DialogTextId: reserved.
+2396 DialogTextId: reserved.
+2397 DialogTextId: reserved.
+2398 DialogTextId: reserved.
+2399 DialogTextId: reserved.
+2400 DialogTextId: reserved.
+2401 DialogTextId: reserved.
+2402 DialogTextId: reserved.
+2403 DialogTextId: reserved.
+2404 DialogTextId: reserved.
+2405 DialogTextId: reserved.
+2406 DialogTextId: reserved.
+2407 DialogTextId: reserved.
+2408 DialogTextId: reserved.
+2409 DialogTextId: reserved.
+2410 DialogTextId: reserved.
+2411 DialogTextId: reserved.
+2412 DialogTextId: reserved.
+2413 DialogTextId: reserved.
+2414 DialogTextId: reserved.
+2415 DialogTextId: reserved.
+2416 DialogTextId: reserved.
+2417 DialogTextId: reserved.
+2418 DialogTextId: reserved.
+2419 DialogTextId: reserved.
+2420 DialogTextId: reserved.
+2421 DialogTextId: reserved.
+2422 DialogTextId: reserved.
+2423 DialogTextId: reserved.
+2424 DialogTextId: reserved.
+2425 DialogTextId: reserved.
+2426 DialogTextId: reserved.
+2427 DialogTextId: reserved.
+2428 DialogTextId: reserved.
+2429 DialogTextId: reserved.
+2430 DialogTextId: reserved.
+2431 DialogTextId: reserved.
+2432 DialogTextId: reserved.
+2433 DialogTextId: reserved.
+2434 DialogTextId: reserved.
+2435 DialogTextId: reserved.
+2436 DialogTextId: reserved.
+2437 DialogTextId: reserved.
+2438 DialogTextId: reserved.
+2439 DialogTextId: reserved.
+2440 DialogTextId: reserved.
+2441 DialogTextId: reserved.
+2442 DialogTextId: reserved.
+2443 DialogTextId: reserved.
+2444 DialogTextId: reserved.
+2445 DialogTextId: reserved.
+2446 DialogTextId: reserved.
+2447 DialogTextId: reserved.
+2448 DialogTextId: reserved.
+2449 DialogTextId: reserved.
+2450 DialogTextId: reserved.
+2451 DialogTextId: reserved.
+2452 DialogTextId: reserved.
+2453 DialogTextId: reserved.
+2454 DialogTextId: reserved.
+2455 DialogTextId: reserved.
+2456 DialogTextId: reserved.
+2457 DialogTextId: reserved.
+2458 DialogTextId: reserved.
+2459 DialogTextId: reserved.
+2460 DialogTextId: reserved.
+2461 DialogTextId: reserved.
+2462 DialogTextId: reserved.
+2463 DialogTextId: reserved.
+2464 DialogTextId: reserved.
+2465 DialogTextId: reserved.
+2466 DialogTextId: reserved.
+2467 DialogTextId: reserved.
+2468 DialogTextId: reserved.
+2469 DialogTextId: reserved.
+2470 DialogTextId: reserved.
+2471 DialogTextId: reserved.
+2472 DialogTextId: reserved.
+2473 DialogTextId: reserved.
+2474 DialogTextId: reserved.
+2475 DialogTextId: reserved.
+2476 DialogTextId: reserved.
+2477 DialogTextId: reserved.
+2478 DialogTextId: reserved.
+2479 DialogTextId: reserved.
+2480 DialogTextId: reserved.
+2481 DialogTextId: reserved.
+2482 DialogTextId: reserved.
+2483 DialogTextId: reserved.
+2484 DialogTextId: reserved.
+2485 DialogTextId: reserved.
+2486 DialogTextId: reserved.
+2487 DialogTextId: reserved.
+2488 DialogTextId: reserved.
+2489 DialogTextId: reserved.
+2490 DialogTextId: reserved.
+2491 DialogTextId: reserved.
+2492 DialogTextId: reserved.
+2493 DialogTextId: reserved.
+2494 DialogTextId: reserved.
+2495 DialogTextId: reserved.
+2496 DialogTextId: reserved.
+2497 DialogTextId: reserved.
+2498 DialogTextId: reserved.
+2499 DialogTextId: reserved.
+2500 DialogTextId: reserved.
+2501 DialogTextId: reserved.
+2502 DialogTextId: reserved.
+2503 DialogTextId: reserved.
+2504 DialogTextId: reserved.
+2505 DialogTextId: reserved.
+2506 DialogTextId: reserved.
+2507 DialogTextId: reserved.
+2508 DialogTextId: reserved.
+2509 DialogTextId: reserved.
+2510 DialogTextId: reserved.
+2511 DialogTextId: reserved.
+2512 DialogTextId: reserved.
+2513 DialogTextId: reserved.
+2514 DialogTextId: reserved.
+2515 DialogTextId: reserved.
+2516 DialogTextId: reserved.
+2517 DialogTextId: reserved.
+2518 DialogTextId: reserved.
+2519 DialogTextId: reserved.
+2520 DialogTextId: reserved.
+2521 DialogTextId: reserved.
+2522 DialogTextId: reserved.
+2523 DialogTextId: reserved.
+2524 DialogTextId: reserved.
+2525 DialogTextId: reserved.
+2526 DialogTextId: reserved.
+2527 DialogTextId: reserved.
+2528 DialogTextId: reserved.
+2529 DialogTextId: reserved.
+2530 DialogTextId: reserved.
+2531 DialogTextId: reserved.
+2532 DialogTextId: reserved.
+2533 DialogTextId: reserved.
+2534 DialogTextId: reserved.
+2535 DialogTextId: reserved.
+2536 DialogTextId: reserved.
+2537 DialogTextId: reserved.
+2538 DialogTextId: reserved.
+2539 DialogTextId: reserved.
+2540 DialogTextId: reserved.
+2541 DialogTextId: reserved.
+2542 DialogTextId: reserved.
+2543 DialogTextId: reserved.
+2544 DialogTextId: reserved.
+2545 DialogTextId: reserved.
+2546 DialogTextId: reserved.
+2547 DialogTextId: reserved.
+2548 DialogTextId: reserved.
+2549 DialogTextId: reserved.
+2550 DialogTextId: reserved.
+2551 DialogTextId: reserved.
+2552 DialogTextId: reserved.
+2553 DialogTextId: reserved.
+2554 DialogTextId: reserved.
+2555 DialogTextId: reserved.
+2556 DialogTextId: reserved.
+2557 DialogTextId: reserved.
+2558 DialogTextId: reserved.
+2559 DialogTextId: reserved.
+2560 DialogTextId: reserved.
+2561 DialogTextId: reserved.
+2562 DialogTextId: reserved.
+2563 DialogTextId: reserved.
+2564 DialogTextId: reserved.
+2565 DialogTextId: reserved.
+2566 DialogTextId: reserved.
+2567 DialogTextId: reserved.
+2568 DialogTextId: reserved.
+2569 DialogTextId: reserved.
+2570 DialogTextId: reserved.
+2571 DialogTextId: reserved.
+2572 DialogTextId: reserved.
+2573 DialogTextId: reserved.
+2574 DialogTextId: reserved.
+2575 DialogTextId: reserved.
+2576 DialogTextId: reserved.
+2577 DialogTextId: reserved.
+2578 DialogTextId: reserved.
+2579 DialogTextId: reserved.
+2580 DialogTextId: reserved.
+2581 DialogTextId: reserved.
+2582 DialogTextId: reserved.
+2583 DialogTextId: reserved.
+2584 DialogTextId: reserved.
+2585 DialogTextId: reserved.
+2586 DialogTextId: reserved.
+2587 DialogTextId: reserved.
+2588 DialogTextId: reserved.
+2589 DialogTextId: reserved.
+2590 DialogTextId: reserved.
+2591 DialogTextId: reserved.
+2592 DialogTextId: reserved.
+2593 DialogTextId: reserved.
+2594 DialogTextId: reserved.
+2595 DialogTextId: reserved.
+2596 DialogTextId: reserved.
+2597 DialogTextId: reserved.
+2598 DialogTextId: reserved.
+2599 DialogTextId: reserved.
+2600 DialogTextId: reserved.
+2601 DialogTextId: reserved.
+2602 DialogTextId: reserved.
+2603 DialogTextId: reserved.
+2604 DialogTextId: reserved.
+2605 DialogTextId: reserved.
+2606 DialogTextId: reserved.
+2607 DialogTextId: reserved.
+2608 DialogTextId: reserved.
+2609 DialogTextId: reserved.
+2610 DialogTextId: reserved.
+2611 DialogTextId: reserved.
+2612 DialogTextId: reserved.
+2613 DialogTextId: reserved.
+2614 DialogTextId: reserved.
+2615 DialogTextId: reserved.
+2616 DialogTextId: reserved.
+2617 DialogTextId: reserved.
+2618 DialogTextId: reserved.
+2619 DialogTextId: reserved.
+2620 DialogTextId: reserved.
+2621 DialogTextId: reserved.
+2622 DialogTextId: reserved.
+2623 DialogTextId: reserved.
+2624 DialogTextId: reserved.
+2625 DialogTextId: reserved.
+2626 DialogTextId: reserved.
+2627 DialogTextId: reserved.
+2628 DialogTextId: reserved.
+2629 DialogTextId: reserved.
+2630 DialogTextId: reserved.
+2631 DialogTextId: reserved.
+2632 DialogTextId: reserved.
+2633 DialogTextId: reserved.
+2634 DialogTextId: reserved.
+2635 DialogTextId: reserved.
+2636 DialogTextId: reserved.
+2637 DialogTextId: reserved.
+2638 DialogTextId: reserved.
+2639 DialogTextId: reserved.
+2640 DialogTextId: reserved.
+2641 DialogTextId: reserved.
+2642 DialogTextId: reserved.
+2643 DialogTextId: reserved.
+2644 DialogTextId: reserved.
+2645 DialogTextId: reserved.
+2646 DialogTextId: reserved.
+2647 DialogTextId: reserved.
+2648 DialogTextId: reserved.
+2649 DialogTextId: reserved.
+2650 DialogTextId: reserved.
+2651 DialogTextId: reserved.
+2652 DialogTextId: reserved.
+2653 DialogTextId: reserved.
+2654 DialogTextId: reserved.
+2655 DialogTextId: reserved.
+2656 DialogTextId: reserved.
+2657 DialogTextId: reserved.
+2658 DialogTextId: reserved.
+2659 DialogTextId: reserved.
+2660 DialogTextId: reserved.
+2661 DialogTextId: reserved.
+2662 DialogTextId: reserved.
+2663 DialogTextId: reserved.
+2664 DialogTextId: reserved.
+2665 DialogTextId: reserved.
+2666 DialogTextId: reserved.
+2667 DialogTextId: reserved.
+2668 DialogTextId: reserved.
+2669 DialogTextId: reserved.
+2670 DialogTextId: reserved.
+2671 DialogTextId: reserved.
+2672 DialogTextId: reserved.
+2673 DialogTextId: reserved.
+2674 DialogTextId: reserved.
+2675 DialogTextId: reserved.
+2676 DialogTextId: reserved.
+2677 DialogTextId: reserved.
+2678 DialogTextId: reserved.
+2679 DialogTextId: reserved.
+2680 DialogTextId: reserved.
+2681 DialogTextId: reserved.
+2682 DialogTextId: reserved.
+2683 DialogTextId: reserved.
+2684 DialogTextId: reserved.
+2685 DialogTextId: reserved.
+2686 DialogTextId: reserved.
+2687 DialogTextId: reserved.
+2688 DialogTextId: reserved.
+2689 DialogTextId: reserved.
+2690 DialogTextId: reserved.
+2691 DialogTextId: reserved.
+2692 DialogTextId: reserved.
+2693 DialogTextId: reserved.
+2694 DialogTextId: reserved.
+2695 DialogTextId: reserved.
+2696 DialogTextId: reserved.
+2697 DialogTextId: reserved.
+2698 DialogTextId: reserved.
+2699 DialogTextId: reserved.
+2700 DialogTextId: reserved.
+2701 DialogTextId: reserved.
+2702 DialogTextId: reserved.
+2703 DialogTextId: reserved.
+2704 DialogTextId: reserved.
+2705 DialogTextId: reserved.
+2706 DialogTextId: reserved.
+2707 DialogTextId: reserved.
+2708 DialogTextId: reserved.
+2709 DialogTextId: reserved.
+2710 DialogTextId: reserved.
+2711 DialogTextId: reserved.
+2712 DialogTextId: reserved.
+2713 DialogTextId: reserved.
+2714 DialogTextId: reserved.
+2715 DialogTextId: reserved.
+2716 DialogTextId: reserved.
+2717 DialogTextId: reserved.
+2718 DialogTextId: reserved.
+2719 DialogTextId: reserved.
+2720 DialogTextId: reserved.
+2721 DialogTextId: reserved.
+2722 DialogTextId: reserved.
+2723 DialogTextId: reserved.
+2724 DialogTextId: reserved.
+2725 DialogTextId: reserved.
+2726 DialogTextId: reserved.
+2727 DialogTextId: reserved.
+2728 DialogTextId: reserved.
+2729 DialogTextId: reserved.
+2730 DialogTextId: reserved.
+2731 DialogTextId: reserved.
+2732 DialogTextId: reserved.
+2733 DialogTextId: reserved.
+2734 DialogTextId: reserved.
+2735 DialogTextId: reserved.
+2736 DialogTextId: reserved.
+2737 DialogTextId: reserved.
+2738 DialogTextId: reserved.
+2739 DialogTextId: reserved.
+2740 DialogTextId: reserved.
+2741 DialogTextId: reserved.
+2742 DialogTextId: reserved.
+2743 DialogTextId: reserved.
+2744 DialogTextId: reserved.
+2745 DialogTextId: reserved.
+2746 DialogTextId: reserved.
+2747 DialogTextId: reserved.
+2748 DialogTextId: reserved.
+2749 DialogTextId: reserved.
+2750 DialogTextId: reserved.
+2751 DialogTextId: reserved.
+2752 DialogTextId: reserved.
+2753 DialogTextId: reserved.
+2754 DialogTextId: reserved.
+2755 DialogTextId: reserved.
+2756 DialogTextId: reserved.
+2757 DialogTextId: reserved.
+2758 DialogTextId: reserved.
+2759 DialogTextId: reserved.
+2760 DialogTextId: reserved.
+2761 DialogTextId: reserved.
+2762 DialogTextId: reserved.
+2763 DialogTextId: reserved.
+2764 DialogTextId: reserved.
+2765 DialogTextId: reserved.
+2766 DialogTextId: reserved.
+2767 DialogTextId: reserved.
+2768 DialogTextId: reserved.
+2769 DialogTextId: reserved.
+2770 DialogTextId: reserved.
+2771 DialogTextId: reserved.
+2772 DialogTextId: reserved.
+2773 DialogTextId: reserved.
+2774 DialogTextId: reserved.
+2775 DialogTextId: reserved.
+2776 DialogTextId: reserved.
+2777 DialogTextId: reserved.
+2778 DialogTextId: reserved.
+2779 DialogTextId: reserved.
+2780 DialogTextId: reserved.
+2781 DialogTextId: reserved.
+2782 DialogTextId: reserved.
+2783 DialogTextId: reserved.
+2784 DialogTextId: reserved.
+2785 DialogTextId: reserved.
+2786 DialogTextId: reserved.
+2787 DialogTextId: reserved.
+2788 DialogTextId: reserved.
+2789 DialogTextId: reserved.
+2790 DialogTextId: reserved.
+2791 DialogTextId: reserved.
+2792 DialogTextId: reserved.
+2793 DialogTextId: reserved.
+2794 DialogTextId: reserved.
+2795 DialogTextId: reserved.
+2796 DialogTextId: reserved.
+2797 DialogTextId: reserved.
+2798 DialogTextId: reserved.
+2799 DialogTextId: reserved.
+2800 DialogTextId: reserved.
+2801 DialogTextId: reserved.
+2802 DialogTextId: reserved.
+2803 DialogTextId: reserved.
+2804 DialogTextId: reserved.
+2805 DialogTextId: reserved.
+2806 DialogTextId: reserved.
+2807 DialogTextId: reserved.
+2808 DialogTextId: reserved.
+2809 DialogTextId: reserved.
+2810 DialogTextId: reserved.
+2811 DialogTextId: reserved.
+2812 DialogTextId: reserved.
+2813 DialogTextId: reserved.
+2814 DialogTextId: reserved.
+2815 DialogTextId: reserved.
+2816 DialogTextId: reserved.
+2817 DialogTextId: reserved.
+2818 DialogTextId: reserved.
+2819 DialogTextId: reserved.
+2820 DialogTextId: reserved.
+2821 DialogTextId: reserved.
+2822 DialogTextId: reserved.
+2823 DialogTextId: reserved.
+2824 DialogTextId: reserved.
+2825 DialogTextId: reserved.
+2826 DialogTextId: reserved.
+2827 DialogTextId: reserved.
+2828 DialogTextId: reserved.
+2829 DialogTextId: reserved.
+2830 DialogTextId: reserved.
+2831 DialogTextId: reserved.
+2832 DialogTextId: reserved.
+2833 DialogTextId: reserved.
+2834 DialogTextId: reserved.
+2835 DialogTextId: reserved.
+2836 DialogTextId: reserved.
+2837 DialogTextId: reserved.
+2838 DialogTextId: reserved.
+2839 DialogTextId: reserved.
+2840 DialogTextId: reserved.
+2841 DialogTextId: reserved.
+2842 DialogTextId: reserved.
+2843 DialogTextId: reserved.
+2844 DialogTextId: reserved.
+2845 DialogTextId: reserved.
+2846 DialogTextId: reserved.
+2847 DialogTextId: reserved.
+2848 DialogTextId: reserved.
+2849 DialogTextId: reserved.
+2850 DialogTextId: reserved.
+2851 DialogTextId: reserved.
+2852 DialogTextId: reserved.
+2853 DialogTextId: reserved.
+2854 DialogTextId: reserved.
+2855 DialogTextId: reserved.
+2856 DialogTextId: reserved.
+2857 DialogTextId: reserved.
+2858 DialogTextId: reserved.
+2859 DialogTextId: reserved.
+2860 DialogTextId: reserved.
+2861 DialogTextId: reserved.
+2862 DialogTextId: reserved.
+2863 DialogTextId: reserved.
+2864 DialogTextId: reserved.
+2865 DialogTextId: reserved.
+2866 DialogTextId: reserved.
+2867 DialogTextId: reserved.
+2868 DialogTextId: reserved.
+2869 DialogTextId: reserved.
+2870 DialogTextId: reserved.
+2871 DialogTextId: reserved.
+2872 DialogTextId: reserved.
+2873 DialogTextId: reserved.
+2874 DialogTextId: reserved.
+2875 DialogTextId: reserved.
+2876 DialogTextId: reserved.
+2877 DialogTextId: reserved.
+2878 DialogTextId: reserved.
+2879 DialogTextId: reserved.
+2880 DialogTextId: reserved.
+2881 DialogTextId: reserved.
+2882 DialogTextId: reserved.
+2883 DialogTextId: reserved.
+2884 DialogTextId: reserved.
+2885 DialogTextId: reserved.
+2886 DialogTextId: reserved.
+2887 DialogTextId: reserved.
+2888 DialogTextId: reserved.
+2889 DialogTextId: reserved.
+2890 DialogTextId: reserved.
+2891 DialogTextId: reserved.
+2892 DialogTextId: reserved.
+2893 DialogTextId: reserved.
+2894 DialogTextId: reserved.
+2895 DialogTextId: reserved.
+2896 DialogTextId: reserved.
+2897 DialogTextId: reserved.
+2898 DialogTextId: reserved.
+2899 DialogTextId: reserved.
+2900 DialogTextId: reserved.
+2901 DialogTextId: reserved.
+2902 DialogTextId: reserved.
+2903 DialogTextId: reserved.
+2904 DialogTextId: reserved.
+2905 DialogTextId: reserved.
+2906 DialogTextId: reserved.
+2907 DialogTextId: reserved.
+2908 DialogTextId: reserved.
+2909 DialogTextId: reserved.
+2910 DialogTextId: reserved.
+2911 DialogTextId: reserved.
+2912 DialogTextId: reserved.
+2913 DialogTextId: reserved.
+2914 DialogTextId: reserved.
+2915 DialogTextId: reserved.
+2916 DialogTextId: reserved.
+2917 DialogTextId: reserved.
+2918 DialogTextId: reserved.
+2919 DialogTextId: reserved.
+2920 DialogTextId: reserved.
+2921 DialogTextId: reserved.
+2922 DialogTextId: reserved.
+2923 DialogTextId: reserved.
+2924 DialogTextId: reserved.
+2925 DialogTextId: reserved.
+2926 DialogTextId: reserved.
+2927 DialogTextId: reserved.
+2928 DialogTextId: reserved.
+2929 DialogTextId: reserved.
+2930 DialogTextId: reserved.
+2931 DialogTextId: reserved.
+2932 DialogTextId: reserved.
+2933 DialogTextId: reserved.
+2934 DialogTextId: reserved.
+2935 DialogTextId: reserved.
+2936 DialogTextId: reserved.
+2937 DialogTextId: reserved.
+2938 DialogTextId: reserved.
+2939 DialogTextId: reserved.
+2940 DialogTextId: reserved.
+2941 DialogTextId: reserved.
+2942 DialogTextId: reserved.
+2943 DialogTextId: reserved.
+2944 DialogTextId: reserved.
+2945 DialogTextId: reserved.
+2946 DialogTextId: reserved.
+2947 DialogTextId: reserved.
+2948 DialogTextId: reserved.
+2949 DialogTextId: reserved.
+2950 DialogTextId: reserved.
+2951 DialogTextId: reserved.
+2952 DialogTextId: reserved.
+2953 DialogTextId: reserved.
+2954 DialogTextId: reserved.
+2955 DialogTextId: reserved.
+2956 DialogTextId: reserved.
+2957 DialogTextId: reserved.
+2958 DialogTextId: reserved.
+2959 DialogTextId: reserved.
+2960 DialogTextId: reserved.
+2961 DialogTextId: reserved.
+2962 DialogTextId: reserved.
+2963 DialogTextId: reserved.
+2964 DialogTextId: reserved.
+2965 DialogTextId: reserved.
+2966 DialogTextId: reserved.
+2967 DialogTextId: reserved.
+2968 DialogTextId: reserved.
+2969 DialogTextId: reserved.
+2970 DialogTextId: reserved.
+2971 DialogTextId: reserved.
+2972 DialogTextId: reserved.
+2973 DialogTextId: reserved.
+2974 DialogTextId: reserved.
+2975 DialogTextId: reserved.
+2976 DialogTextId: reserved.
+2977 DialogTextId: reserved.
+2978 DialogTextId: reserved.
+2979 DialogTextId: reserved.
+2980 DialogTextId: reserved.
+2981 DialogTextId: reserved.
+2982 DialogTextId: reserved.
+2983 DialogTextId: reserved.
+2984 DialogTextId: reserved.
+2985 DialogTextId: reserved.
+2986 DialogTextId: reserved.
+2987 DialogTextId: reserved.
+2988 DialogTextId: reserved.
+2989 DialogTextId: reserved.
+2990 DialogTextId: reserved.
+2991 DialogTextId: reserved.
+2992 DialogTextId: reserved.
+2993 DialogTextId: reserved.
+2994 DialogTextId: reserved.
+2995 DialogTextId: reserved.
+2996 DialogTextId: reserved.
+2997 DialogTextId: reserved.
+2998 DialogTextId: reserved.
+2999 DialogTextId: reserved.
+3000 DialogTextId: Duelist Weekly
+3001 DialogTextId: Duelist Magazine
+3002 DialogTextId: Weekend Duel
+3003 DialogTextId: National Championship - 1st Round
+3004 DialogTextId: National Championship - 2nd Round
+3005 DialogTextId: National Championship - Semi Final
+3006 DialogTextId: National Championship - Final
+3007 DialogTextId: Grandpa Cup - Qualifying Round
+3008 DialogTextId: Grandpa Cup - Final
+3009 DialogTextId: reserved.
+3010 DialogTextId: reserved.
+3011 DialogTextId: reserved.
+3012 DialogTextId: reserved.
+3013 DialogTextId: reserved.
+3014 DialogTextId: reserved.
+3015 DialogTextId: reserved.
+3016 DialogTextId: reserved.
+3017 DialogTextId: reserved.
+3018 DialogTextId: reserved.
+3019 DialogTextId: reserved.
+3020 DialogTextId: reserved.
+3021 DialogTextId: reserved.
+3022 DialogTextId: reserved.
+3023 DialogTextId: reserved.
+3024 DialogTextId: reserved.
+3025 DialogTextId: reserved.
+3026 DialogTextId: reserved.
+3027 DialogTextId: reserved.
+3028 DialogTextId: reserved.
+3029 DialogTextId: reserved.
+3030 DialogTextId: reserved.
+3031 DialogTextId: reserved.
+3032 DialogTextId: reserved.
+3033 DialogTextId: reserved.
+3034 DialogTextId: reserved.
+3035 DialogTextId: reserved.
+3036 DialogTextId: reserved.
+3037 DialogTextId: reserved.
+3038 DialogTextId: reserved.
+3039 DialogTextId: reserved.
+3040 DialogTextId: reserved.
+3041 DialogTextId: reserved.
+3042 DialogTextId: reserved.
+3043 DialogTextId: reserved.
+3044 DialogTextId: reserved.
+3045 DialogTextId: reserved.
+3046 DialogTextId: reserved.
+3047 DialogTextId: reserved.
+3048 DialogTextId: reserved.
+3049 DialogTextId: reserved.
+3050 DialogTextId: reserved.
+3051 DialogTextId: reserved.
+3052 DialogTextId: reserved.
+3053 DialogTextId: reserved.
+3054 DialogTextId: reserved.
+3055 DialogTextId: reserved.
+3056 DialogTextId: reserved.
+3057 DialogTextId: reserved.
+3058 DialogTextId: reserved.
+3059 DialogTextId: reserved.
+3060 DialogTextId: reserved.
+3061 DialogTextId: reserved.
+3062 DialogTextId: reserved.
+3063 DialogTextId: reserved.
+3064 DialogTextId: reserved.
+3065 DialogTextId: reserved.
+3066 DialogTextId: reserved.
+3067 DialogTextId: reserved.
+3068 DialogTextId: reserved.
+3069 DialogTextId: reserved.
+3070 DialogTextId: reserved.
+3071 DialogTextId: reserved.
+3072 DialogTextId: reserved.
+3073 DialogTextId: reserved.
+3074 DialogTextId: reserved.
+3075 DialogTextId: reserved.
+3076 DialogTextId: reserved.
+3077 DialogTextId: reserved.
+3078 DialogTextId: reserved.
+3079 DialogTextId: reserved.
+3080 DialogTextId: reserved.
+3081 DialogTextId: reserved.
+3082 DialogTextId: reserved.
+3083 DialogTextId: reserved.
+3084 DialogTextId: reserved.
+3085 DialogTextId: reserved.
+3086 DialogTextId: reserved.
+3087 DialogTextId: reserved.
+3088 DialogTextId: reserved.
+3089 DialogTextId: reserved.
+3090 DialogTextId: reserved.
+3091 DialogTextId: reserved.
+3092 DialogTextId: reserved.
+3093 DialogTextId: reserved.
+3094 DialogTextId: reserved.
+3095 DialogTextId: reserved.
+3096 DialogTextId: reserved.
+3097 DialogTextId: reserved.
+3098 DialogTextId: reserved.
+3099 DialogTextId: reserved.
+3100 DialogTextId: reserved.
+3101 DialogTextId: January
+3102 DialogTextId: February
+3103 DialogTextId: March
+3104 DialogTextId: April
+3105 DialogTextId: May
+3106 DialogTextId: June
+3107 DialogTextId: July
+3108 DialogTextId: August
+3109 DialogTextId: September
+3110 DialogTextId: October
+3111 DialogTextId: November
+3112 DialogTextId: December
+3113 DialogTextId: reserved.
+3114 DialogTextId: reserved.
+3115 DialogTextId: reserved.
+3116 DialogTextId: reserved.
+3117 DialogTextId: reserved.
+3118 DialogTextId: reserved.
+3119 DialogTextId: reserved.
+3120 DialogTextId: reserved.
+3121 DialogTextId: reserved.
+3122 DialogTextId: reserved.
+3123 DialogTextId: reserved.
+3124 DialogTextId: reserved.
+3125 DialogTextId: reserved.
+3126 DialogTextId: reserved.
+3127 DialogTextId: reserved.
+3128 DialogTextId: reserved.
+3129 DialogTextId: reserved.
+3130 DialogTextId: reserved.
+3131 DialogTextId: reserved.
+3132 DialogTextId: reserved.
+3133 DialogTextId: reserved.
+3134 DialogTextId: reserved.
+3135 DialogTextId: reserved.
+3136 DialogTextId: reserved.
+3137 DialogTextId: reserved.
+3138 DialogTextId: reserved.
+3139 DialogTextId: reserved.
+3140 DialogTextId: reserved.
+3141 DialogTextId: reserved.
+3142 DialogTextId: reserved.
+3143 DialogTextId: reserved.
+3144 DialogTextId: reserved.
+3145 DialogTextId: reserved.
+3146 DialogTextId: reserved.
+3147 DialogTextId: reserved.
+3148 DialogTextId: reserved.
+3149 DialogTextId: reserved.
+3150 DialogTextId: reserved.
+3151 DialogTextId: reserved.
+3152 DialogTextId: reserved.
+3153 DialogTextId: reserved.
+3154 DialogTextId: reserved.
+3155 DialogTextId: reserved.
+3156 DialogTextId: reserved.
+3157 DialogTextId: reserved.
+3158 DialogTextId: reserved.
+3159 DialogTextId: reserved.
+3160 DialogTextId: reserved.
+3161 DialogTextId: reserved.
+3162 DialogTextId: reserved.
+3163 DialogTextId: reserved.
+3164 DialogTextId: reserved.
+3165 DialogTextId: reserved.
+3166 DialogTextId: reserved.
+3167 DialogTextId: reserved.
+3168 DialogTextId: reserved.
+3169 DialogTextId: reserved.
+3170 DialogTextId: reserved.
+3171 DialogTextId: reserved.
+3172 DialogTextId: reserved.
+3173 DialogTextId: reserved.
+3174 DialogTextId: reserved.
+3175 DialogTextId: reserved.
+3176 DialogTextId: reserved.
+3177 DialogTextId: reserved.
+3178 DialogTextId: reserved.
+3179 DialogTextId: reserved.
+3180 DialogTextId: reserved.
+3181 DialogTextId: reserved.
+3182 DialogTextId: reserved.
+3183 DialogTextId: reserved.
+3184 DialogTextId: reserved.
+3185 DialogTextId: reserved.
+3186 DialogTextId: reserved.
+3187 DialogTextId: reserved.
+3188 DialogTextId: reserved.
+3189 DialogTextId: reserved.
+3190 DialogTextId: reserved.
+3191 DialogTextId: reserved.
+3192 DialogTextId: reserved.
+3193 DialogTextId: reserved.
+3194 DialogTextId: reserved.
+3195 DialogTextId: reserved.
+3196 DialogTextId: reserved.
+3197 DialogTextId: reserved.
+3198 DialogTextId: reserved.
+3199 DialogTextId: reserved.
+3200 DialogTextId: Sun
+3201 DialogTextId: Mon
+3202 DialogTextId: Tue
+3203 DialogTextId: Wed
+3204 DialogTextId: Thr
+3205 DialogTextId: Fri
+3206 DialogTextId: Sat
+3207 DialogTextId: reserved.
+3208 DialogTextId: reserved.
+3209 DialogTextId: reserved.
+3210 DialogTextId: Sunday
+3211 DialogTextId: Monday
+3212 DialogTextId: Tuesday
+3213 DialogTextId: Wednesday
+3214 DialogTextId: Thursday
+3215 DialogTextId: Friday
+3216 DialogTextId: Saturday
+3217 DialogTextId: reserved.
+3218 DialogTextId: reserved.
+3219 DialogTextId: reserved.
+3220 DialogTextId: Win
+3221 DialogTextId: Lose
+3222 DialogTextId: Draw
+3223 DialogTextId: reserved.
+3224 DialogTextId: reserved.
+3225 DialogTextId: reserved.
+3226 DialogTextId: reserved.
+3227 DialogTextId: reserved.
+3228 DialogTextId: reserved.
+3229 DialogTextId: reserved.
+3230 DialogTextId: reserved.
+3231 DialogTextId: reserved.
+3232 DialogTextId: reserved.
+3233 DialogTextId: reserved.
+3234 DialogTextId: reserved.
+3235 DialogTextId: reserved.
+3236 DialogTextId: reserved.
+3237 DialogTextId: reserved.
+3238 DialogTextId: reserved.
+3239 DialogTextId: reserved.
+3240 DialogTextId: reserved.
+3241 DialogTextId: reserved.
+3242 DialogTextId: reserved.
+3243 DialogTextId: reserved.
+3244 DialogTextId: reserved.
+3245 DialogTextId: reserved.
+3246 DialogTextId: reserved.
+3247 DialogTextId: reserved.
+3248 DialogTextId: reserved.
+3249 DialogTextId: reserved.
+3250 DialogTextId: reserved.
+3251 DialogTextId: reserved.
+3252 DialogTextId: reserved.
+3253 DialogTextId: reserved.
+3254 DialogTextId: reserved.
+3255 DialogTextId: reserved.
+3256 DialogTextId: reserved.
+3257 DialogTextId: reserved.
+3258 DialogTextId: reserved.
+3259 DialogTextId: reserved.
+3260 DialogTextId: reserved.
+3261 DialogTextId: reserved.
+3262 DialogTextId: reserved.
+3263 DialogTextId: reserved.
+3264 DialogTextId: reserved.
+3265 DialogTextId: reserved.
+3266 DialogTextId: reserved.
+3267 DialogTextId: reserved.
+3268 DialogTextId: reserved.
+3269 DialogTextId: reserved.
+3270 DialogTextId: reserved.
+3271 DialogTextId: reserved.
+3272 DialogTextId: reserved.
+3273 DialogTextId: reserved.
+3274 DialogTextId: reserved.
+3275 DialogTextId: reserved.
+3276 DialogTextId: reserved.
+3277 DialogTextId: reserved.
+3278 DialogTextId: reserved.
+3279 DialogTextId: reserved.
+3280 DialogTextId: reserved.
+3281 DialogTextId: reserved.
+3282 DialogTextId: reserved.
+3283 DialogTextId: reserved.
+3284 DialogTextId: reserved.
+3285 DialogTextId: reserved.
+3286 DialogTextId: reserved.
+3287 DialogTextId: reserved.
+3288 DialogTextId: reserved.
+3289 DialogTextId: reserved.
+3290 DialogTextId: reserved.
+3291 DialogTextId: reserved.
+3292 DialogTextId: reserved.
+3293 DialogTextId: reserved.
+3294 DialogTextId: reserved.
+3295 DialogTextId: reserved.
+3296 DialogTextId: reserved.
+3297 DialogTextId: reserved.
+3298 DialogTextId: reserved.
+3299 DialogTextId: reserved.
+3300 DialogTextId: Passenger
+3301 DialogTextId: Unknown
+3302 DialogTextId: Championship
+3303 DialogTextId: Challenge
+3304 DialogTextId: K.C. Cup
+3305 DialogTextId: 1st round
+3306 DialogTextId: Semi Final
+3307 DialogTextId: Final Match
+3308 DialogTextId: TYPE limitation
+3309 DialogTextId: LEVEL limitation
+3310 DialogTextId: ATK limitation
+3311 DialogTextId: DEF limitation
+3312 DialogTextId: CARD limitation
+3313 DialogTextId: Low-level only
+3314 DialogTextId: Less than 1000
+3315 DialogTextId: Warriors
+3316 DialogTextId: EFFECT prohibited
+3317 DialogTextId: SPELL prohibited
+3318 DialogTextId: MAGIC&TRAP prohibited
+3319 DialogTextId: reserved.
+3320 DialogTextId: reserved.
+3321 DialogTextId: reserved.
+3322 DialogTextId: reserved.
+3323 DialogTextId: reserved.
+3324 DialogTextId: reserved.
+3325 DialogTextId: reserved.
+3326 DialogTextId: reserved.
+3327 DialogTextId: reserved.
+3328 DialogTextId: reserved.
+3329 DialogTextId: reserved.
+3330 DialogTextId: reserved.
+3331 DialogTextId: reserved.
+3332 DialogTextId: reserved.
+3333 DialogTextId: reserved.
+3334 DialogTextId: reserved.
+3335 DialogTextId: reserved.
+3336 DialogTextId: reserved.
+3337 DialogTextId: reserved.
+3338 DialogTextId: reserved.
+3339 DialogTextId: reserved.
+3340 DialogTextId: reserved.
+3341 DialogTextId: reserved.
+3342 DialogTextId: reserved.
+3343 DialogTextId: reserved.
+3344 DialogTextId: reserved.
+3345 DialogTextId: reserved.
+3346 DialogTextId: reserved.
+3347 DialogTextId: reserved.
+3348 DialogTextId: reserved.
+3349 DialogTextId: reserved.
+3350 DialogTextId: reserved.
+3351 DialogTextId: reserved.
+3352 DialogTextId: reserved.
+3353 DialogTextId: reserved.
+3354 DialogTextId: reserved.
+3355 DialogTextId: reserved.
+3356 DialogTextId: reserved.
+3357 DialogTextId: reserved.
+3358 DialogTextId: reserved.
+3359 DialogTextId: reserved.
+3360 DialogTextId: reserved.
+3361 DialogTextId: reserved.
+3362 DialogTextId: reserved.
+3363 DialogTextId: reserved.
+3364 DialogTextId: reserved.
+3365 DialogTextId: reserved.
+3366 DialogTextId: reserved.
+3367 DialogTextId: reserved.
+3368 DialogTextId: reserved.
+3369 DialogTextId: reserved.
+3370 DialogTextId: reserved.
+3371 DialogTextId: reserved.
+3372 DialogTextId: reserved.
+3373 DialogTextId: reserved.
+3374 DialogTextId: reserved.
+3375 DialogTextId: reserved.
+3376 DialogTextId: reserved.
+3377 DialogTextId: reserved.
+3378 DialogTextId: reserved.
+3379 DialogTextId: reserved.
+3380 DialogTextId: reserved.
+3381 DialogTextId: reserved.
+3382 DialogTextId: reserved.
+3383 DialogTextId: reserved.
+3384 DialogTextId: reserved.
+3385 DialogTextId: reserved.
+3386 DialogTextId: reserved.
+3387 DialogTextId: reserved.
+3388 DialogTextId: reserved.
+3389 DialogTextId: reserved.
+3390 DialogTextId: reserved.
+3391 DialogTextId: reserved.
+3392 DialogTextId: reserved.
+3393 DialogTextId: reserved.
+3394 DialogTextId: reserved.
+3395 DialogTextId: reserved.
+3396 DialogTextId: reserved.
+3397 DialogTextId: reserved.
+3398 DialogTextId: reserved.
+3399 DialogTextId: reserved.
+3400 DialogTextId: reserved.
+3401 DialogTextId: reserved.
+3402 DialogTextId: reserved.
+3403 DialogTextId: reserved.
+3404 DialogTextId: reserved.
+3405 DialogTextId: reserved.
+3406 DialogTextId: reserved.
+3407 DialogTextId: reserved.
+3408 DialogTextId: reserved.
+3409 DialogTextId: reserved.
+3410 DialogTextId: reserved.
+3411 DialogTextId: reserved.
+3412 DialogTextId: reserved.
+3413 DialogTextId: reserved.
+3414 DialogTextId: reserved.
+3415 DialogTextId: reserved.
+3416 DialogTextId: reserved.
+3417 DialogTextId: reserved.
+3418 DialogTextId: reserved.
+3419 DialogTextId: reserved.
+3420 DialogTextId: reserved.
+3421 DialogTextId: reserved.
+3422 DialogTextId: reserved.
+3423 DialogTextId: reserved.
+3424 DialogTextId: reserved.
+3425 DialogTextId: reserved.
+3426 DialogTextId: reserved.
+3427 DialogTextId: reserved.
+3428 DialogTextId: reserved.
+3429 DialogTextId: reserved.
+3430 DialogTextId: reserved.
+3431 DialogTextId: reserved.
+3432 DialogTextId: reserved.
+3433 DialogTextId: reserved.
+3434 DialogTextId: reserved.
+3435 DialogTextId: reserved.
+3436 DialogTextId: reserved.
+3437 DialogTextId: reserved.
+3438 DialogTextId: reserved.
+3439 DialogTextId: reserved.
+3440 DialogTextId: reserved.
+3441 DialogTextId: reserved.
+3442 DialogTextId: reserved.
+3443 DialogTextId: reserved.
+3444 DialogTextId: reserved.
+3445 DialogTextId: reserved.
+3446 DialogTextId: reserved.
+3447 DialogTextId: reserved.
+3448 DialogTextId: reserved.
+3449 DialogTextId: reserved.
+3450 DialogTextId: reserved.
+3451 DialogTextId: reserved.
+3452 DialogTextId: reserved.
+3453 DialogTextId: reserved.
+3454 DialogTextId: reserved.
+3455 DialogTextId: reserved.
+3456 DialogTextId: reserved.
+3457 DialogTextId: reserved.
+3458 DialogTextId: reserved.
+3459 DialogTextId: reserved.
+3460 DialogTextId: reserved.
+3461 DialogTextId: reserved.
+3462 DialogTextId: reserved.
+3463 DialogTextId: reserved.
+3464 DialogTextId: reserved.
+3465 DialogTextId: reserved.
+3466 DialogTextId: reserved.
+3467 DialogTextId: reserved.
+3468 DialogTextId: reserved.
+3469 DialogTextId: reserved.
+3470 DialogTextId: reserved.
+3471 DialogTextId: reserved.
+3472 DialogTextId: reserved.
+3473 DialogTextId: reserved.
+3474 DialogTextId: reserved.
+3475 DialogTextId: reserved.
+3476 DialogTextId: reserved.
+3477 DialogTextId: reserved.
+3478 DialogTextId: reserved.
+3479 DialogTextId: reserved.
+3480 DialogTextId: reserved.
+3481 DialogTextId: reserved.
+3482 DialogTextId: reserved.
+3483 DialogTextId: reserved.
+3484 DialogTextId: reserved.
+3485 DialogTextId: reserved.
+3486 DialogTextId: reserved.
+3487 DialogTextId: reserved.
+3488 DialogTextId: reserved.
+3489 DialogTextId: reserved.
+3490 DialogTextId: reserved.
+3491 DialogTextId: reserved.
+3492 DialogTextId: reserved.
+3493 DialogTextId: reserved.
+3494 DialogTextId: reserved.
+3495 DialogTextId: reserved.
+3496 DialogTextId: reserved.
+3497 DialogTextId: reserved.
+3498 DialogTextId: reserved.
+3499 DialogTextId: reserved.
+3500 DialogTextId: reserved.
+3501 DialogTextId: reserved.
+3502 DialogTextId: reserved.
+3503 DialogTextId: reserved.
+3504 DialogTextId: reserved.
+3505 DialogTextId: reserved.
+3506 DialogTextId: reserved.
+3507 DialogTextId: reserved.
+3508 DialogTextId: reserved.
+3509 DialogTextId: reserved.
+3510 DialogTextId: reserved.
+3511 DialogTextId: reserved.
+3512 DialogTextId: reserved.
+3513 DialogTextId: reserved.
+3514 DialogTextId: reserved.
+3515 DialogTextId: reserved.
+3516 DialogTextId: reserved.
+3517 DialogTextId: reserved.
+3518 DialogTextId: reserved.
+3519 DialogTextId: reserved.
+3520 DialogTextId: reserved.
+3521 DialogTextId: reserved.
+3522 DialogTextId: reserved.
+3523 DialogTextId: reserved.
+3524 DialogTextId: reserved.
+3525 DialogTextId: reserved.
+3526 DialogTextId: reserved.
+3527 DialogTextId: reserved.
+3528 DialogTextId: reserved.
+3529 DialogTextId: reserved.
+3530 DialogTextId: reserved.
+3531 DialogTextId: reserved.
+3532 DialogTextId: reserved.
+3533 DialogTextId: reserved.
+3534 DialogTextId: reserved.
+3535 DialogTextId: reserved.
+3536 DialogTextId: reserved.
+3537 DialogTextId: reserved.
+3538 DialogTextId: reserved.
+3539 DialogTextId: reserved.
+3540 DialogTextId: reserved.
+3541 DialogTextId: reserved.
+3542 DialogTextId: reserved.
+3543 DialogTextId: reserved.
+3544 DialogTextId: reserved.
+3545 DialogTextId: reserved.
+3546 DialogTextId: reserved.
+3547 DialogTextId: reserved.
+3548 DialogTextId: reserved.
+3549 DialogTextId: reserved.
+3550 DialogTextId: reserved.
+3551 DialogTextId: reserved.
+3552 DialogTextId: reserved.
+3553 DialogTextId: reserved.
+3554 DialogTextId: reserved.
+3555 DialogTextId: reserved.
+3556 DialogTextId: reserved.
+3557 DialogTextId: reserved.
+3558 DialogTextId: reserved.
+3559 DialogTextId: reserved.
+3560 DialogTextId: reserved.
+3561 DialogTextId: reserved.
+3562 DialogTextId: reserved.
+3563 DialogTextId: reserved.
+3564 DialogTextId: reserved.
+3565 DialogTextId: reserved.
+3566 DialogTextId: reserved.
+3567 DialogTextId: reserved.
+3568 DialogTextId: reserved.
+3569 DialogTextId: reserved.
+3570 DialogTextId: reserved.
+3571 DialogTextId: reserved.
+3572 DialogTextId: reserved.
+3573 DialogTextId: reserved.
+3574 DialogTextId: reserved.
+3575 DialogTextId: reserved.
+3576 DialogTextId: reserved.
+3577 DialogTextId: reserved.
+3578 DialogTextId: reserved.
+3579 DialogTextId: reserved.
+3580 DialogTextId: reserved.
+3581 DialogTextId: reserved.
+3582 DialogTextId: reserved.
+3583 DialogTextId: reserved.
+3584 DialogTextId: reserved.
+3585 DialogTextId: reserved.
+3586 DialogTextId: reserved.
+3587 DialogTextId: reserved.
+3588 DialogTextId: reserved.
+3589 DialogTextId: reserved.
+3590 DialogTextId: reserved.
+3591 DialogTextId: reserved.
+3592 DialogTextId: reserved.
+3593 DialogTextId: reserved.
+3594 DialogTextId: reserved.
+3595 DialogTextId: reserved.
+3596 DialogTextId: reserved.
+3597 DialogTextId: reserved.
+3598 DialogTextId: reserved.
+3599 DialogTextId: reserved.
+3600 DialogTextId: reserved.
+3601 DialogTextId: reserved.
+3602 DialogTextId: reserved.
+3603 DialogTextId: reserved.
+3604 DialogTextId: reserved.
+3605 DialogTextId: reserved.
+3606 DialogTextId: reserved.
+3607 DialogTextId: reserved.
+3608 DialogTextId: reserved.
+3609 DialogTextId: reserved.
+3610 DialogTextId: reserved.
+3611 DialogTextId: reserved.
+3612 DialogTextId: reserved.
+3613 DialogTextId: reserved.
+3614 DialogTextId: reserved.
+3615 DialogTextId: reserved.
+3616 DialogTextId: reserved.
+3617 DialogTextId: reserved.
+3618 DialogTextId: reserved.
+3619 DialogTextId: reserved.
+3620 DialogTextId: reserved.
+3621 DialogTextId: reserved.
+3622 DialogTextId: reserved.
+3623 DialogTextId: reserved.
+3624 DialogTextId: reserved.
+3625 DialogTextId: reserved.
+3626 DialogTextId: reserved.
+3627 DialogTextId: reserved.
+3628 DialogTextId: reserved.
+3629 DialogTextId: reserved.
+3630 DialogTextId: reserved.
+3631 DialogTextId: reserved.
+3632 DialogTextId: reserved.
+3633 DialogTextId: reserved.
+3634 DialogTextId: reserved.
+3635 DialogTextId: reserved.
+3636 DialogTextId: reserved.
+3637 DialogTextId: reserved.
+3638 DialogTextId: reserved.
+3639 DialogTextId: reserved.
+3640 DialogTextId: reserved.
+3641 DialogTextId: reserved.
+3642 DialogTextId: reserved.
+3643 DialogTextId: reserved.
+3644 DialogTextId: reserved.
+3645 DialogTextId: reserved.
+3646 DialogTextId: reserved.
+3647 DialogTextId: reserved.
+3648 DialogTextId: reserved.
+3649 DialogTextId: reserved.
+3650 DialogTextId: reserved.
+3651 DialogTextId: reserved.
+3652 DialogTextId: reserved.
+3653 DialogTextId: reserved.
+3654 DialogTextId: reserved.
+3655 DialogTextId: reserved.
+3656 DialogTextId: reserved.
+3657 DialogTextId: reserved.
+3658 DialogTextId: reserved.
+3659 DialogTextId: reserved.
+3660 DialogTextId: reserved.
+3661 DialogTextId: reserved.
+3662 DialogTextId: reserved.
+3663 DialogTextId: reserved.
+3664 DialogTextId: reserved.
+3665 DialogTextId: reserved.
+3666 DialogTextId: reserved.
+3667 DialogTextId: reserved.
+3668 DialogTextId: reserved.
+3669 DialogTextId: reserved.
+3670 DialogTextId: reserved.
+3671 DialogTextId: reserved.
+3672 DialogTextId: reserved.
+3673 DialogTextId: reserved.
+3674 DialogTextId: reserved.
+3675 DialogTextId: reserved.
+3676 DialogTextId: reserved.
+3677 DialogTextId: reserved.
+3678 DialogTextId: reserved.
+3679 DialogTextId: reserved.
+3680 DialogTextId: reserved.
+3681 DialogTextId: reserved.
+3682 DialogTextId: reserved.
+3683 DialogTextId: reserved.
+3684 DialogTextId: reserved.
+3685 DialogTextId: reserved.
+3686 DialogTextId: reserved.
+3687 DialogTextId: reserved.
+3688 DialogTextId: reserved.
+3689 DialogTextId: reserved.
+3690 DialogTextId: reserved.
+3691 DialogTextId: reserved.
+3692 DialogTextId: reserved.
+3693 DialogTextId: reserved.
+3694 DialogTextId: reserved.
+3695 DialogTextId: reserved.
+3696 DialogTextId: reserved.
+3697 DialogTextId: reserved.
+3698 DialogTextId: reserved.
+3699 DialogTextId: reserved.
+3700 DialogTextId: reserved.
+3701 DialogTextId: reserved.
+3702 DialogTextId: reserved.
+3703 DialogTextId: reserved.
+3704 DialogTextId: reserved.
+3705 DialogTextId: reserved.
+3706 DialogTextId: reserved.
+3707 DialogTextId: reserved.
+3708 DialogTextId: reserved.
+3709 DialogTextId: reserved.
+3710 DialogTextId: reserved.
+3711 DialogTextId: reserved.
+3712 DialogTextId: reserved.
+3713 DialogTextId: reserved.
+3714 DialogTextId: reserved.
+3715 DialogTextId: reserved.
+3716 DialogTextId: reserved.
+3717 DialogTextId: reserved.
+3718 DialogTextId: reserved.
+3719 DialogTextId: reserved.
+3720 DialogTextId: reserved.
+3721 DialogTextId: reserved.
+3722 DialogTextId: reserved.
+3723 DialogTextId: reserved.
+3724 DialogTextId: reserved.
+3725 DialogTextId: reserved.
+3726 DialogTextId: reserved.
+3727 DialogTextId: reserved.
+3728 DialogTextId: reserved.
+3729 DialogTextId: reserved.
+3730 DialogTextId: reserved.
+3731 DialogTextId: reserved.
+3732 DialogTextId: reserved.
+3733 DialogTextId: reserved.
+3734 DialogTextId: reserved.
+3735 DialogTextId: reserved.
+3736 DialogTextId: reserved.
+3737 DialogTextId: reserved.
+3738 DialogTextId: reserved.
+3739 DialogTextId: reserved.
+3740 DialogTextId: reserved.
+3741 DialogTextId: reserved.
+3742 DialogTextId: reserved.
+3743 DialogTextId: reserved.
+3744 DialogTextId: reserved.
+3745 DialogTextId: reserved.
+3746 DialogTextId: reserved.
+3747 DialogTextId: reserved.
+3748 DialogTextId: reserved.
+3749 DialogTextId: reserved.
+3750 DialogTextId: reserved.
+3751 DialogTextId: reserved.
+3752 DialogTextId: reserved.
+3753 DialogTextId: reserved.
+3754 DialogTextId: reserved.
+3755 DialogTextId: reserved.
+3756 DialogTextId: reserved.
+3757 DialogTextId: reserved.
+3758 DialogTextId: reserved.
+3759 DialogTextId: reserved.
+3760 DialogTextId: reserved.
+3761 DialogTextId: reserved.
+3762 DialogTextId: reserved.
+3763 DialogTextId: reserved.
+3764 DialogTextId: reserved.
+3765 DialogTextId: reserved.
+3766 DialogTextId: reserved.
+3767 DialogTextId: reserved.
+3768 DialogTextId: reserved.
+3769 DialogTextId: reserved.
+3770 DialogTextId: reserved.
+3771 DialogTextId: reserved.
+3772 DialogTextId: reserved.
+3773 DialogTextId: reserved.
+3774 DialogTextId: reserved.
+3775 DialogTextId: reserved.
+3776 DialogTextId: reserved.
+3777 DialogTextId: reserved.
+3778 DialogTextId: reserved.
+3779 DialogTextId: reserved.
+3780 DialogTextId: reserved.
+3781 DialogTextId: reserved.
+3782 DialogTextId: reserved.
+3783 DialogTextId: reserved.
+3784 DialogTextId: reserved.
+3785 DialogTextId: reserved.
+3786 DialogTextId: reserved.
+3787 DialogTextId: reserved.
+3788 DialogTextId: reserved.
+3789 DialogTextId: reserved.
+3790 DialogTextId: reserved.
+3791 DialogTextId: reserved.
+3792 DialogTextId: reserved.
+3793 DialogTextId: reserved.
+3794 DialogTextId: reserved.
+3795 DialogTextId: reserved.
+3796 DialogTextId: reserved.
+3797 DialogTextId: reserved.
+3798 DialogTextId: reserved.
+3799 DialogTextId: reserved.
+3800 DialogTextId: reserved.
+3801 DialogTextId: reserved.
+3802 DialogTextId: reserved.
+3803 DialogTextId: reserved.
+3804 DialogTextId: reserved.
+3805 DialogTextId: reserved.
+3806 DialogTextId: reserved.
+3807 DialogTextId: reserved.
+3808 DialogTextId: reserved.
+3809 DialogTextId: reserved.
+3810 DialogTextId: reserved.
+3811 DialogTextId: reserved.
+3812 DialogTextId: reserved.
+3813 DialogTextId: reserved.
+3814 DialogTextId: reserved.
+3815 DialogTextId: reserved.
+3816 DialogTextId: reserved.
+3817 DialogTextId: reserved.
+3818 DialogTextId: reserved.
+3819 DialogTextId: reserved.
+3820 DialogTextId: reserved.
+3821 DialogTextId: reserved.
+3822 DialogTextId: reserved.
+3823 DialogTextId: reserved.
+3824 DialogTextId: reserved.
+3825 DialogTextId: reserved.
+3826 DialogTextId: reserved.
+3827 DialogTextId: reserved.
+3828 DialogTextId: reserved.
+3829 DialogTextId: reserved.
+3830 DialogTextId: reserved.
+3831 DialogTextId: reserved.
+3832 DialogTextId: reserved.
+3833 DialogTextId: reserved.
+3834 DialogTextId: reserved.
+3835 DialogTextId: reserved.
+3836 DialogTextId: reserved.
+3837 DialogTextId: reserved.
+3838 DialogTextId: reserved.
+3839 DialogTextId: reserved.
+3840 DialogTextId: reserved.
+3841 DialogTextId: reserved.
+3842 DialogTextId: reserved.
+3843 DialogTextId: reserved.
+3844 DialogTextId: reserved.
+3845 DialogTextId: reserved.
+3846 DialogTextId: reserved.
+3847 DialogTextId: reserved.
+3848 DialogTextId: reserved.
+3849 DialogTextId: reserved.
+3850 DialogTextId: reserved.
+3851 DialogTextId: reserved.
+3852 DialogTextId: reserved.
+3853 DialogTextId: reserved.
+3854 DialogTextId: reserved.
+3855 DialogTextId: reserved.
+3856 DialogTextId: reserved.
+3857 DialogTextId: reserved.
+3858 DialogTextId: reserved.
+3859 DialogTextId: reserved.
+3860 DialogTextId: reserved.
+3861 DialogTextId: reserved.
+3862 DialogTextId: reserved.
+3863 DialogTextId: reserved.
+3864 DialogTextId: reserved.
+3865 DialogTextId: reserved.
+3866 DialogTextId: reserved.
+3867 DialogTextId: reserved.
+3868 DialogTextId: reserved.
+3869 DialogTextId: reserved.
+3870 DialogTextId: reserved.
+3871 DialogTextId: reserved.
+3872 DialogTextId: reserved.
+3873 DialogTextId: reserved.
+3874 DialogTextId: reserved.
+3875 DialogTextId: reserved.
+3876 DialogTextId: reserved.
+3877 DialogTextId: reserved.
+3878 DialogTextId: reserved.
+3879 DialogTextId: reserved.
+3880 DialogTextId: reserved.
+3881 DialogTextId: reserved.
+3882 DialogTextId: reserved.
+3883 DialogTextId: reserved.
+3884 DialogTextId: reserved.
+3885 DialogTextId: reserved.
+3886 DialogTextId: reserved.
+3887 DialogTextId: reserved.
+3888 DialogTextId: reserved.
+3889 DialogTextId: reserved.
+3890 DialogTextId: reserved.
+3891 DialogTextId: reserved.
+3892 DialogTextId: reserved.
+3893 DialogTextId: reserved.
+3894 DialogTextId: reserved.
+3895 DialogTextId: reserved.
+3896 DialogTextId: reserved.
+3897 DialogTextId: reserved.
+3898 DialogTextId: reserved.
+3899 DialogTextId: reserved.
+3900 DialogTextId: reserved.
+3901 DialogTextId: reserved.
+3902 DialogTextId: reserved.
+3903 DialogTextId: reserved.
+3904 DialogTextId: reserved.
+3905 DialogTextId: reserved.
+3906 DialogTextId: reserved.
+3907 DialogTextId: reserved.
+3908 DialogTextId: reserved.
+3909 DialogTextId: reserved.
+3910 DialogTextId: reserved.
+3911 DialogTextId: reserved.
+3912 DialogTextId: reserved.
+3913 DialogTextId: reserved.
+3914 DialogTextId: reserved.
+3915 DialogTextId: reserved.
+3916 DialogTextId: reserved.
+3917 DialogTextId: reserved.
+3918 DialogTextId: reserved.
+3919 DialogTextId: reserved.
+3920 DialogTextId: reserved.
+3921 DialogTextId: reserved.
+3922 DialogTextId: reserved.
+3923 DialogTextId: reserved.
+3924 DialogTextId: reserved.
+3925 DialogTextId: reserved.
+3926 DialogTextId: reserved.
+3927 DialogTextId: reserved.
+3928 DialogTextId: reserved.
+3929 DialogTextId: reserved.
+3930 DialogTextId: reserved.
+3931 DialogTextId: reserved.
+3932 DialogTextId: reserved.
+3933 DialogTextId: reserved.
+3934 DialogTextId: reserved.
+3935 DialogTextId: reserved.
+3936 DialogTextId: reserved.
+3937 DialogTextId: reserved.
+3938 DialogTextId: reserved.
+3939 DialogTextId: reserved.
+3940 DialogTextId: reserved.
+3941 DialogTextId: reserved.
+3942 DialogTextId: reserved.
+3943 DialogTextId: reserved.
+3944 DialogTextId: reserved.
+3945 DialogTextId: reserved.
+3946 DialogTextId: reserved.
+3947 DialogTextId: reserved.
+3948 DialogTextId: reserved.
+3949 DialogTextId: reserved.
+3950 DialogTextId: reserved.
+3951 DialogTextId: reserved.
+3952 DialogTextId: reserved.
+3953 DialogTextId: reserved.
+3954 DialogTextId: reserved.
+3955 DialogTextId: reserved.
+3956 DialogTextId: reserved.
+3957 DialogTextId: reserved.
+3958 DialogTextId: reserved.
+3959 DialogTextId: reserved.
+3960 DialogTextId: reserved.
+3961 DialogTextId: reserved.
+3962 DialogTextId: reserved.
+3963 DialogTextId: reserved.
+3964 DialogTextId: reserved.
+3965 DialogTextId: reserved.
+3966 DialogTextId: reserved.
+3967 DialogTextId: reserved.
+3968 DialogTextId: reserved.
+3969 DialogTextId: reserved.
+3970 DialogTextId: reserved.
+3971 DialogTextId: reserved.
+3972 DialogTextId: reserved.
+3973 DialogTextId: reserved.
+3974 DialogTextId: reserved.
+3975 DialogTextId: reserved.
+3976 DialogTextId: reserved.
+3977 DialogTextId: reserved.
+3978 DialogTextId: reserved.
+3979 DialogTextId: reserved.
+3980 DialogTextId: reserved.
+3981 DialogTextId: reserved.
+3982 DialogTextId: reserved.
+3983 DialogTextId: reserved.
+3984 DialogTextId: reserved.
+3985 DialogTextId: reserved.
+3986 DialogTextId: reserved.
+3987 DialogTextId: reserved.
+3988 DialogTextId: reserved.
+3989 DialogTextId: reserved.
+3990 DialogTextId: reserved.
+3991 DialogTextId: reserved.
+3992 DialogTextId: reserved.
+3993 DialogTextId: reserved.
+3994 DialogTextId: reserved.
+3995 DialogTextId: reserved.
+3996 DialogTextId: reserved.
+3997 DialogTextId: reserved.
+3998 DialogTextId: reserved.
+3999 DialogTextId: reserved.
+4000 DialogTextId: Japanese
+4001 DialogTextId: English
+4002 DialogTextId: German
+4003 DialogTextId: French
+4004 DialogTextId: Italian
+4005 DialogTextId: Spanish
+4006 DialogTextId: reserved.
+4007 DialogTextId: reserved.
+4008 DialogTextId: reserved.
+4009 DialogTextId: reserved.
+4010 DialogTextId: reserved.
+4011 DialogTextId: reserved.
+4012 DialogTextId: reserved.
+4013 DialogTextId: reserved.
+4014 DialogTextId: reserved.
+4015 DialogTextId: reserved.
+4016 DialogTextId: reserved.
+4017 DialogTextId: reserved.
+4018 DialogTextId: reserved.
+4019 DialogTextId: reserved.
+4020 DialogTextId: reserved.
+4021 DialogTextId: reserved.
+4022 DialogTextId: reserved.
+4023 DialogTextId: reserved.
+4024 DialogTextId: reserved.
+4025 DialogTextId: reserved.
+4026 DialogTextId: reserved.
+4027 DialogTextId: reserved.
+4028 DialogTextId: reserved.
+4029 DialogTextId: reserved.
+4030 DialogTextId: reserved.
+4031 DialogTextId: reserved.
+4032 DialogTextId: reserved.
+4033 DialogTextId: reserved.
+4034 DialogTextId: reserved.
+4035 DialogTextId: reserved.
+4036 DialogTextId: reserved.
+4037 DialogTextId: reserved.
+4038 DialogTextId: reserved.
+4039 DialogTextId: reserved.
+4040 DialogTextId: reserved.
+4041 DialogTextId: reserved.
+4042 DialogTextId: reserved.
+4043 DialogTextId: reserved.
+4044 DialogTextId: reserved.
+4045 DialogTextId: reserved.
+4046 DialogTextId: reserved.
+4047 DialogTextId: reserved.
+4048 DialogTextId: reserved.
+4049 DialogTextId: reserved.
+4050 DialogTextId: reserved.
+4051 DialogTextId: reserved.
+4052 DialogTextId: reserved.
+4053 DialogTextId: reserved.
+4054 DialogTextId: reserved.
+4055 DialogTextId: reserved.
+4056 DialogTextId: reserved.
+4057 DialogTextId: reserved.
+4058 DialogTextId: reserved.
+4059 DialogTextId: reserved.
+4060 DialogTextId: reserved.
+4061 DialogTextId: reserved.
+4062 DialogTextId: reserved.
+4063 DialogTextId: reserved.
+4064 DialogTextId: reserved.
+4065 DialogTextId: reserved.
+4066 DialogTextId: reserved.
+4067 DialogTextId: reserved.
+4068 DialogTextId: reserved.
+4069 DialogTextId: reserved.
+4070 DialogTextId: reserved.
+4071 DialogTextId: reserved.
+4072 DialogTextId: reserved.
+4073 DialogTextId: reserved.
+4074 DialogTextId: reserved.
+4075 DialogTextId: reserved.
+4076 DialogTextId: reserved.
+4077 DialogTextId: reserved.
+4078 DialogTextId: reserved.
+4079 DialogTextId: reserved.
+4080 DialogTextId: reserved.
+4081 DialogTextId: reserved.
+4082 DialogTextId: reserved.
+4083 DialogTextId: reserved.
+4084 DialogTextId: reserved.
+4085 DialogTextId: reserved.
+4086 DialogTextId: reserved.
+4087 DialogTextId: reserved.
+4088 DialogTextId: reserved.
+4089 DialogTextId: reserved.
+4090 DialogTextId: reserved.
+4091 DialogTextId: reserved.
+4092 DialogTextId: reserved.
+4093 DialogTextId: reserved.
+4094 DialogTextId: reserved.
+4095 DialogTextId: reserved.
+4096 DialogTextId: reserved.
+4097 DialogTextId: reserved.
+4098 DialogTextId: reserved.
+4099 DialogTextId: reserved.
+4100 DialogTextId: reserved.
+4101 DialogTextId: Kaiba Mokuba
+4102 DialogTextId: Tea Gardner
+4103 DialogTextId: Rex Raptor
+4104 DialogTextId: Espa Roba
+4105 DialogTextId: Trusdale
+4106 DialogTextId: Duke Devlin
+4107 DialogTextId: Mako Tsunami
+4108 DialogTextId: Weevil Underwood
+4109 DialogTextId: Mai Valentine
+4110 DialogTextId: Bandit Keith
+4111 DialogTextId: Joey Wheeler
+4112 DialogTextId: reserved.
+4113 DialogTextId: Rare Hunter
+4114 DialogTextId: Arkana
+4115 DialogTextId: Strings
+4116 DialogTextId: Umbra & Lumis
+4117 DialogTextId: Odion
+4118 DialogTextId: reserved.
+4119 DialogTextId: Maximillion Pegasus
+4120 DialogTextId: Marik Ishtar
+4121 DialogTextId: Bakura Ryou
+4122 DialogTextId: Ishizu Ishtar
+4123 DialogTextId: Kaiba Seto
+4124 DialogTextId: Shadi
+4125 DialogTextId: Yugi Muto
+4126 DialogTextId: Ghouls
+4127 DialogTextId: Umbra
+4128 DialogTextId: Lumis
+4129 DialogTextId: Yami Bakura
+4130 DialogTextId: Yami Yugi
+4131 DialogTextId: Tristan Taylor
+4132 DialogTextId: This is a trial version. 90 days after installation, the game is no longer playable.
+4133 DialogTextId: Even if re-installation is attempted, the game cannot be played.
+4134 DialogTextId: Attention
+4135 DialogTextId: Trial was out of date.
+4136 DialogTextId: Failed to export file.
+4137 DialogTextId: Failed to import file.<BR>The file may be corrupted.
+4138 DialogTextId: Failed to import file.<BR>Unable to reconstruct deck using current cards.
+4139 DialogTextId: Failed to import file.<BR>This save file is invalid.
+4140 DialogTextId: Failed to save file.
+4141 DialogTextId: Failed to load file.<BR>The file may be corrupted.
+4142 DialogTextId: Failed to load file.<BR>This save file is invalid.
+4143 DialogTextId: reserved.
+4144 DialogTextId: reserved.
+4145 DialogTextId: reserved.
+4146 DialogTextId: reserved.
+4147 DialogTextId: reserved.
+4148 DialogTextId: reserved.
+4149 DialogTextId: reserved.
+4150 DialogTextId: reserved.
+4151 DialogTextId: reserved.
+4152 DialogTextId: reserved.
+4153 DialogTextId: reserved.
+4154 DialogTextId: reserved.
+4155 DialogTextId: reserved.
+4156 DialogTextId: reserved.
+4157 DialogTextId: reserved.
+4158 DialogTextId: reserved.
+4159 DialogTextId: reserved.
+4160 DialogTextId: reserved.
+4161 DialogTextId: reserved.
+4162 DialogTextId: reserved.
+4163 DialogTextId: reserved.
+4164 DialogTextId: reserved.
+4165 DialogTextId: reserved.
+4166 DialogTextId: reserved.
+4167 DialogTextId: reserved.
+4168 DialogTextId: reserved.
+4169 DialogTextId: reserved.
+4170 DialogTextId: reserved.
+4171 DialogTextId: reserved.
+4172 DialogTextId: reserved.
+4173 DialogTextId: reserved.
+4174 DialogTextId: reserved.
+4175 DialogTextId: reserved.
+4176 DialogTextId: reserved.
+4177 DialogTextId: reserved.
+4178 DialogTextId: reserved.
+4179 DialogTextId: reserved.
+4180 DialogTextId: reserved.
+4181 DialogTextId: reserved.
+4182 DialogTextId: reserved.
+4183 DialogTextId: reserved.
+4184 DialogTextId: reserved.
+4185 DialogTextId: reserved.
+4186 DialogTextId: reserved.
+4187 DialogTextId: reserved.
+4188 DialogTextId: reserved.
+4189 DialogTextId: 
+4190 DialogTextId: I'll teach you everything you need to know about the Duel Field.<HR>
+4191 DialogTextId: Each duel is divided into 6 phases.<BR>Let’s take a closer look at how they break down.<HR>
+4192 DialogTextId: Now, I’ll teach you about Card Decks.<HR>
+4193 DialogTextId: Next, I'll explain Limited Cards.<HR>
+4194 DialogTextId: reserved.
+4195 DialogTextId: reserved.
+4196 DialogTextId: reserved.
+4197 DialogTextId: reserved.
+4198 DialogTextId: reserved.
+4199 DialogTextId: 
+4200 DialogTextId: Once you learn this, you're well on your way to becoming a master duelist!<HR>
+4201 DialogTextId: Let's start off with the Deck.<HR>Obviously, you can't duel without a Deck.<HR>Your Deck must contain at least 40 cards.<HR>Also, you can only have a maximum of 3 copies of each card, so don't think you can put 40 copies of the same card in your Deck!<HR>
+4202 DialogTextId: This is the Graveyard.<HR>This is where you place destroyed Monster Cards and used Spell and Trap Cards.<HR>During a Duel, you're allowed to check the cards in your opponent's Graveyard.<HR>This can be very helpful because you'll know which cards your opponent has already played!<HR>
+4203 DialogTextId: This is the Field Card Zone.<HR>This is where you Set or activate Field Magic Cards.<HR>If your opponent Sets or activates a new Field Magic Card when you already have one in play, your Field Magic Card is destroyed.<HR>That means there can only be one Field Magic Card in play during a Duel!<HR>
+4204 DialogTextId: This is the Fusion Deck Zone.<HR>This is where you place your Fusion Deck.<HR>Your Fusion Deck is made up of Fusion Monster Cards only.<HR>Be careful: the cards in your Fusion Deck do not count towards the 40-card minimum requirement of your Deck.<HR>
+4205 DialogTextId: This is the Monster Card Zone.<HR>This is where you Set or Summon Monster Cards.<HR>You can only have a maximum of 5 monsters on your Field at the same time.<HR>That means if your Monster Card Zone is full with 5 Monster Cards, you can't Set or Summon another monster until one of your Monster Cards is destroyed or a Spell or Trap Card sends it to the Graveyard.<HR>Make sure to think thoroughly before summoning a monster because your space is limited!<HR>
+4206 DialogTextId: Last, but certainly not least, is the Spell and Trap Card Zone.<HR>This is where you place your Spell and Trap Cards!<HR>You can only have a maximum of 5 cards in the Spell and Trap Card Zone at the same time.<HR>I'll explain in detail later, but Continuous Spell Cards and Equip Spell Cards remain on the Field, so think carefully when using these cards because they use up a slot on your Spell and Trap Card Zone.<HR>
+4207 DialogTextId: That's everything you need to know about the Duel Field!<HR>
+4208 DialogTextId: reserved.
+4209 DialogTextId: 
+4210 DialogTextId: Now, let's learn about the 6 phases that make up a Duel.<HR>The 6 phases are…Actually, instead of just talking about the phases of a Duel, I think it's more fun to play a Duel!<HR>You're going first!  It's time to duel!<HR>
+4211 DialogTextId: The first phase is the "Draw Phase."<HR>
+4212 DialogTextId: In this phase, you draw 1 card from the top of your Deck and add it to your hand!<HR>
+4213 DialogTextId: If you can't draw a card from your Deck during this phase, YOU LOSE!<HR>
+4214 DialogTextId: The next phase is the "Standby Phase."<HR>
+4215 DialogTextId: During this phase, certain card effects are activated and costs for maintaining existing card effects are paid.<HR>However, we don't have any of those cards right now, so let's go on to the next phase.<HR>
+4216 DialogTextId: Now comes a really important phase of the duel - "Main Phase 1!"<HR>
+4217 DialogTextId: During this phase, you can Normal Summon or Set Monsters, change card positions, and Set or activate Spell and Trap Cards.<HR>In other words, all your brilliant strategies come into play during this phase.<HR>
+4218 DialogTextId: OK, let's try Summoning "Baron of the Field Sword" in Attack Position.<HR>Move your cursor to the "Baron of the Field Sword" card.<HR>The word "Summon" appears.<HR>
+4219 DialogTextId: Right-click your mouse, and the word changes to "Set."<HR>
+4220 DialogTextId: Right-click again to go back to "Summon."<HR>
+4221 DialogTextId: Select the "Summon" command to summon the Monster Card in "Attack Position."<HR>The monster you summoned is placed face-up and vertically on the Field.<HR>If you choose the "Set" command, the Monster Card will be placed on the Field in "Defense Position."<HR>Cards in "Defense Position" are placed face-down and horizontally on the Field.<HR>
+4222 DialogTextId: Well then, it's your turn to try to summon "Baron of the Fiend Sword!"<HR>Just do as I taught you!<HR>
+4223 DialogTextId: Left-click your mouse while "Summon" is on screen.<HR>
+4224 DialogTextId: You did it!<HR>While you're at it, why don't you try Setting "Trap Hole."<HR>
+4225 DialogTextId: When you move your cursor on to "Trap Hole," the "Set" command appears.<HR>
+4226 DialogTextId: Before you're allowed to activate a Trap Card, you must first Set it on the Field during your turn.<HR>
+4227 DialogTextId: There's nothing left to do during this phase, so let's end Main Phase 1.<HR>You're doing great so far!<HR>
+4228 DialogTextId: Right-click on the Field where there are no cards.<HR>
+4229 DialogTextId: A window with 3 commands should have popped up.<BR>Select "Enter Battle Phase" so that we can get to the action-packed Battle Phase!<HR>
+4230 DialogTextId: See how there's a sword icon on that monster on the Field?<HR>Only monsters with this icon can take part in attacks.<HR>In other words, only cards in Attack Position can attack.<HR>Makes sense, right?<HR>
+4231 DialogTextId: Move your cursor on to "Baron of the Fiend Sword."<HR>
+4232 DialogTextId: The "Attack!" command appears.<HR>Left-click your mouse to start your attack!<HR>
+4233 DialogTextId: It's time for you to pick which monster to attack.<HR>Hmm…  Your opponent has 4 monsters on the Field…<HR>Which one should you attack to deal damage to your opponent's Life Points?<HR>
+4234 DialogTextId: I hate to do this, but you're going to have to choose for yourself.<HR>That's the only way you'll learn!<HR>Pick which monster "Baron of the Fiend Sword" is going to attack!<HR>
+4235 DialogTextId: Great!<HR>"Baron of the Fiend Sword" has 1550 ATK.<BR>Your opponent's monster's ATK is only 1200.<HR>That means your monster is stronger, so your opponent's monster is destroyed!<HR>1550 minus 1200 equals 350 points of damage to your opponent's Life Points!  Excellent work!<HR>
+4236 DialogTextId: All right, let's see what happens.<HR>"Baron of the Fiend Sword" has 1550 ATK.<BR>Your opponent's monster has 1500 DEF.<HR>That means 1550 minus 1500 equals 50 points of damage to your opponent's Life Points, right?<HR>Not so fast!  That's wrong!<HR>Your opponent's monster is in Defense Position, so though it's destroyed, your opponent doesn't take any damage!<HR>You have to think very carefully and learn all about Attack and Defense Positions!<HR>
+4237 DialogTextId: Oh no!<HR>"Baron of the Fiend Sword" has 1550 ATK.<BR>Your opponent's monster is in Defense Position with 2000 DEF.<HR>2000 minus 1550 equals a whopping 450 points of damage to your Life Points!<HR>It's a good thing that your monster wasn't destroyed because your opponent's monster was in Defense Position.<HR>It would have been horrible if you lost a monster in addition to your Life Points!<HR>
+4238 DialogTextId: Hey!  What are you doing!<BR>There's no way you'll ever win if you duel like this!<HR>"Baron of the Fiend Sword" has 1550 ATK.<BR>Your opponent's monster is in Attack Position with 1600 ATK.  Your opponent's monster has higher ATK!<HR>Not only does that mean 1600 minus 1550 equals 50 points of damage to your Life Points, but your monster is also destroyed!<HR>BE CAREFUL!<HR>
+4239 DialogTextId: Normally, you're not allowed to redo your move during a Duel, but I'll give you another chance.<HR>Think hard and try again!<HR>
+4240 DialogTextId: That's the end of the Battle Phase.<HR>Right-click on any part of the Field where there are no cards.<HR>
+4241 DialogTextId: A window with 3 commands should have popped up.<BR>Select "Proceed to Main Phase 2" to move on to Main Phase 2!<HR>
+4242 DialogTextId: In Main Phase 2, you can do the same things that I explained for Main Phase 1.<HR>
+4243 DialogTextId: However, there's nothing else you can do this turn, so that's the end of Main Phase 2.<HR>
+4244 DialogTextId: Right-click on the Field where there are no cards.<HR>
+4245 DialogTextId: Select "YES" to end your turn!<HR>
+4246 DialogTextId: During the "End Phase," due to certain card effects, there might be something you have to do.<HR>However, since you don't have any of those cards on the Field, that's the end of the End Phase.<HR>
+4247 DialogTextId: That ends your turn.<HR>Now it's your opponent's turn: Draw Phase, Standby Phase, and so on.<HR>Keep alternating turns until the Duel is over.<HR>
+4248 DialogTextId: That's it for Phases.<HR>
+4249 DialogTextId: 
+4250 DialogTextId: There are 3 types of decks:<BR>The Deck, the Side Deck, and the Fusion Deck.<HR>
+4251 DialogTextId: Your Deck is made up of 40 or more cards.<HR>However, remember that Fusion Monster Cards are NOT counted toward your 40-card minimum requirement.<HR>
+4252 DialogTextId: Also, you can only have 3 copies of each card in your Deck, so you really have to think about what cards you're going to play with when you're constructing your Deck.<HR>
+4253 DialogTextId: Oh, there's this other rule about Limited Cards…<HR>Well, I'll explain that in the next step.<BR>I'm getting ahead of myself.<HR>
+4254 DialogTextId: The Side Deck is used for a Match.<HR>After one Duel is complete, you're allowed to use your Side Deck to adjust the contents of your Deck.<HR>
+4255 DialogTextId: For every Side Deck card you put in your Deck, you have to take a card from your Deck and put it into your Side Deck.<HR>For example, if you put 2 cards from your Side Deck into your Deck, you have to take 2 cards out of your Deck and put them into your Side Deck.<HR>
+4256 DialogTextId: Your Fusion Deck is made up of Fusion Monster Cards only.<HR>Remember, these Fusion Monster Cards don't count towards the 40-card minimum requirement of your Deck.<HR>
+4257 DialogTextId: That's everything about Decks!<HR>
+4258 DialogTextId: reserved.
+4259 DialogTextId: 
+4260 DialogTextId: During Step 3, I explained that your Deck can have a maximum of 3 copies of each card.<HR>
+4261 DialogTextId: Well, there are exceptions to this rule.<HR>For some cards, there's a special limit on the number of copies you can have in your Deck.<HR>These cards are called Limited Cards.<HR>
+4262 DialogTextId: There are 2 types: Semi-Limited Cards and Limited Cards.
+You can only have 2 copies of each Semi-Limited Card in your Deck.<HR>You can only have 1 copy of each Limited Card in your Deck.<HR>
+4263 DialogTextId: These are Limited Cards.<HR>You can only have 1 copy of each Limited Card in your Deck.<HR>
+4264 DialogTextId: These are Semi-Limited Cards.<HR>You can only have 2 copies of each Semi-Limited Card in your Deck.<HR>
+4265 DialogTextId: There's also a category called Forbidden Cards.<HR>You can't have any Forbidden Cards in your Deck, not even one!<HR>However, there aren't any Forbidden Cards at this time, so you don't have to worry.<BR>Phew!<HR>
+4266 DialogTextId: That's it for Limited Cards.<HR>
+4267 DialogTextId: reserved.
+4268 DialogTextId: reserved.
+4269 DialogTextId: reserved.
+4270 DialogTextId: reserved.
+4271 DialogTextId: reserved.
+4272 DialogTextId: reserved.
+4273 DialogTextId: reserved.
+4274 DialogTextId: reserved.
+4275 DialogTextId: reserved.
+4276 DialogTextId: reserved.
+4277 DialogTextId: reserved.
+4278 DialogTextId: reserved.
+4279 DialogTextId: reserved.
+4280 DialogTextId: reserved.
+4281 DialogTextId: reserved.
+4282 DialogTextId: reserved.
+4283 DialogTextId: reserved.
+4284 DialogTextId: reserved.
+4285 DialogTextId: reserved.
+4286 DialogTextId: reserved.
+4287 DialogTextId: reserved.
+4288 DialogTextId: reserved.
+4289 DialogTextId: reserved.
+4290 DialogTextId: reserved.
+4291 DialogTextId: reserved.
+4292 DialogTextId: reserved.
+4293 DialogTextId: reserved.
+4294 DialogTextId: reserved.
+4295 DialogTextId: reserved.
+4296 DialogTextId: reserved.
+4297 DialogTextId: reserved.
+4298 DialogTextId: reserved.
+4299 DialogTextId: 
+4300 DialogTextId: 
+</pre>
