@@ -1,7 +1,10 @@
 ## Information corner for Yu-Gi-Oh Online 2: Duel Evolution (aka YGOV2)
 
 # Assets & Updates
-[The page moved over to lostmedia Wiki for better visibility.](https://lostmediawiki.com/Yu-Gi-Oh_Online_(partially_found_defunct_online_game;_2004-2012))
+
+[Builds data](https://lostmediawiki.com/Yu-Gi-Oh_Online_(partially_found_defunct_online_game;_2004-2012))
+
+[Content data](https://github.com/derplayer/YuGiOh-DuelEvolution-OfflineMod/wiki/YGO:-Official-changelog-(v2))
 
 # NPC Data
 NPC data was streamed from server to client at runtime to the client (BIN format, decks, rewards and so on, not GFX), so those are basically lost forever. But they can be recreated more or less because many pages wrote down how the NPCs were structured.
