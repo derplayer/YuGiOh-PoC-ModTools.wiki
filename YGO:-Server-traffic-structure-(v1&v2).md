@@ -5,9 +5,11 @@ Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (bu
 The Yu-Gi-Oh 2 Online 2008 ver. has gigantic RTTI signature leaks, but also the most API calls.
 
 # GATE endpoint:
+> YGO1
 > * GATE endpoint: "yugi-gate01.yugioh-online.net"
 > * GATE port: "5730"
 
+> YGO2
 > * GATE endpoint "yugi-gate02.yugioh-online.net"
 > * GATE port: "5730"
 
