@@ -4,12 +4,16 @@ It's very nice, that every server related call has a debug output message.
 Also: The Yu-Gi-Oh 2 Online 2006 ver. was build with all debug stuff intact. (but server pipeline is bigger.)
 The Yu-Gi-Oh 2 Online 2008 ver. has gigantic RTTI signature leaks, but also the most API calls.
 
-# Server endpoint:
-> * Server endpoint: "yugi-gate01.yugioh-online.net"
-> * Server port: "5730"
+# GATE endpoint:
+> * GATE endpoint: "yugi-gate01.yugioh-online.net"
+> * GATE port: "5730"
 
-> * Server endpoint (YGO2 2008-01 version only): "yugi-gate02.yugioh-online.net"
-> * Server port: "5730"
+> * GATE endpoint "yugi-gate02.yugioh-online.net"
+> * GATE port: "5730"
+
+<pre>
+Default GATE address and port are set by system.dat. (encrypted). The function of the gate is to foward the client to the real GAME server. It returns an IP and PORT for it.
+</pre>
 
 ## Traffic flow for 2004-09 build (with domain redirect, without it will wait for a server answer forever until timeout kicks in (minutes))
 > Compiled with: Visual C (.NET 2002) or Visual C (.NET 2003)
