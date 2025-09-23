@@ -16,9 +16,8 @@ Notes
 one is enough and will be used as a fallback when other one is not there but selected over region.dat
 
 # BIN/TXT files
-## $\color{Yellow}\large{\textbf{WARNING ⚠}}$
-
-The specifications described here apply to files that are ALREADY decompressed! By default, the BIN/TXT are compressed, so when you use extracted files from other mods, be aware that they are not always decompressed, because the tools weren't there yet at the time.
+> [!WARNING]
+> The specifications described here apply to files that are ALREADY decompressed! By default, the BIN/TXT are compressed, so when you use extracted files from other mods, be aware that they are not always decompressed, because the tools weren't there yet at the time.
 
 ## list_card.txt
 Not in the bin folder (`data\card\list_card.txt`) but contains data from the `.BIN` files and assigns information to those.
