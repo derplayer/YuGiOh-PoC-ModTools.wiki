@@ -135,7 +135,8 @@ Working but*
 Contains [passcodes](https://yugioh.fandom.com/wiki/Passcode) to enable cards by entering those. 4 bytes (INT) per card. The hex value as decimal number is the password. This file is unused in all three Y/K/J versions. But, it seems, that it was planned at the time of development. For more info, visit the Cut content page.
 
 ## card_prop.bin
-`TODO: describe the structure fully`
+`TODO: describe and explain the structure as text.`
+>For raw datastructure implementation click [here.](https://github.com/derplayer/OpenJoey/blob/master/src/system/cards/CBinSystem.h#L92)
 
 Contains all the card properties like ATK, DEF, TYPE, etc. `4 bytes` per card entry.
 
