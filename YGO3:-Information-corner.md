@@ -7,4 +7,4 @@ YGO3 is not my focus, so this page is a bit barebone.
 [Content data](https://github.com/derplayer/YuGiOh-DuelEvolution-OfflineMod/wiki/YGO:-Official-changelog-(v3))
 
 # Profile/Duellogs data (archived by players)
-[ygo3_profile_dubina.zip](https://github.com/user-attachments/files/25132635/ygo3_profile_dubina.zip) - with duellogs
+[ygo3_profile_dubina.zip](https://github.com/user-attachments/files/25132635/ygo3_profile_dubina.zip) - data pack for 19 accounts with duellogs 
