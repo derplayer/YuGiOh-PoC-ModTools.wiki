@@ -1,7 +1,7 @@
 ## Information corner for Yu-Gi-Oh Online: Phase 1/2 (aka YGO1)
 
-# Data
-Duellogs goes here
+# Profile/Duellogs data (archived by players)
+data goes here
 
 # Scene ID enumeration
 ```
