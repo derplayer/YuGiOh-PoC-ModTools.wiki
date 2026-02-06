@@ -2,13 +2,15 @@ Welome on the Power of Chaos mod wiki.
 This wiki contains information about the Yu-Gi-Oh: Power of Chaos and Yu-Gi-Oh: Online games.
 This home page is mostly used by me as a note page for important information.
 
-Useful Power of Chaos Modding Resources
+This wiki focues on code/data structures. For content documentation of "YGO1/2/3" please go to the [CONTENT WIKI](https://github.com/derplayer/YuGiOh-DuelEvolution-OfflineMod/wiki)
+
+# Useful Power of Chaos Modding Resources
 * [Kaiba Corporation Workstation with offline patch](https://archive.org/details/kaiba-corporation-workstation-yu-gi-oh-poc) (not implemented yet into ModTools)
 * [Kaiba Corporation Workstation tutorial (Changing Card Attack, Defense, Type, Values and Stars)](https://www.youtube.com/watch?v=3VejnnqkFDs)
 * [Power of Chaos modding tutorial series](https://www.youtube.com/playlist?list=PLFjKV3y-QNnW-YM5q28Waeok1PYb7z1qh)
 
-# Open source libraries used in the game
-Power of Chaos v1 (Y/K/JTP) and v2 (Online) engine is in reality the public domain [yaneSDK engine](https://github.com/derplayer/OpenJoey) combined with a few smaller libraries (YGO only) like `libjpeg`, `libpng`, `zlib`, etc. The UI/SWF files seem to use the [SWF-File lib](https://metacpan.org/dist/SWF-File) mixed together with yaneSDK UI functions. (Example: The debug menu is done in raw yaneSDK UI, but there are flash files for it, but they gave up on implementing it). The used graphic effects for example are basically a 1:1 copy and paste from yaneSDK v2 examples.
+# Open source libraries used in the games
+Power of Chaos v1 (Y/K/JTP) and v2 (Online) engine is in reality the public domain [yaneSDK engine](https://github.com/derplayer/OpenJoey) combined with a few smaller libraries (YGO only) like `libjpeg`, `libpng`, `zlib`, etc. The UI/SWF files seem to use the [SWF-File lib](https://metacpan.org/dist/SWF-File) (that was ported to C++) mixed together with yaneSDK UI functions. (Example: The debug menu is done in raw yaneSDK UI, but there are flash files for it, but they gave up on implementing it). The used graphic effects for example are basically a 1:1 copy and paste from yaneSDK v2 examples.
 
 The SDK version that was used in Y/K/JTP and YGO1 is based on the SDKv2 branch.
 The SDK version that was used in YGO2 is probably a SDKv2/SDKv3 hybrid version (for example, the audio system is from SDK v2, but the task system is from SDK v3).
