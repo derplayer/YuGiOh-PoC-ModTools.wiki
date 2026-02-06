@@ -1,3 +1,9 @@
+## Information corner for Yu-Gi-Oh Online: Phase 1/2 (aka YGO1)
+
+# Data
+Duellogs goes here
+
+# Scene ID enumeration
 ```
 Scene ID for (2006-02) - 004A7FA9
 
