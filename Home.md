@@ -25,7 +25,7 @@ The "Yu-Gi-Oh! Online" executable still has leftover references to files, that d
 
 [Check out the YGO archive for available freeware installer here!](https://archive.org/details/yu-gi-oh-online-archive)
 
-# Status
+# Repo status
 * Yu-Gi-Oh! Yugi/Kaiba/JTP is 100% supported.
 * Yu-Gi-Oh! Online is 100% supported.
 * Yu-Gi-Oh! Online: Duel Evolution is ~75% supported. (no support for flash files)
