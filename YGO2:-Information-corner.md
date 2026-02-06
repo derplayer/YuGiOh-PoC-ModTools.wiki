@@ -8,7 +8,7 @@
 # Profile/Duellogs data (archived by players)
 [duellogs_cyberponix.zip (2007-08)](https://github.com/user-attachments/files/16982027/duellogs_cyberponix.zip)
 
-[duellogs_dubina.zip (2008-2009)](https://github.com/user-attachments/files/16982010/duellogs_dubina.zip)
+[duellogs_dubina.zip (2008-2009)](https://github.com/user-attachments/files/16982010/duellogs_dubina.zip) - duellogs only
 
 # YGO2 Decks
 Recovered decks from YGO2 clients.
