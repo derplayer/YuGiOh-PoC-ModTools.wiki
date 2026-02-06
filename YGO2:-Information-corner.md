@@ -1,10 +1,18 @@
 ## Information corner for Yu-Gi-Oh Online 2: Duel Evolution (aka YGOV2)
 
 # Assets & Updates
-
 [Builds data](https://lostmediawiki.com/Yu-Gi-Oh_Online_(partially_found_defunct_online_game;_2004-2012))
 
 [Content data](https://github.com/derplayer/YuGiOh-DuelEvolution-OfflineMod/wiki/YGO:-Official-changelog-(v2))
+
+# Profile/Duellogs data (archived by players)
+[duellogs_cyberponix.zip (2007-08)](https://github.com/user-attachments/files/16982027/duellogs_cyberponix.zip)
+
+[duellogs_dubina.zip (2008-2009)](https://github.com/user-attachments/files/16982010/duellogs_dubina.zip)
+
+# YGO2 Decks
+Recovered decks from YGO2 clients.
+[YGO2 Decks.zip](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/12042995/YGO2.Decks.zip)
 
 # NPC Data
 NPC data was streamed from server to client at runtime to the client (BIN format, decks, rewards and so on, not GFX), so those are basically lost forever. But they can be recreated more or less because many pages wrote down how the NPCs were structured.
@@ -29,15 +37,6 @@ At one time (late 2009) the [game server API duel endpoint](https://web.archive.
 [20091116092940_list.txt](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/11939684/20091116092940_list.txt)
 
 [20091217092639_list.txt](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/11939686/20091217092639_list.txt)
-
-# Duel logs (archived by players)
-[duellogs_cyberponix.zip (2007-08)](https://github.com/user-attachments/files/16982027/duellogs_cyberponix.zip)
-
-[duellogs_dubina.zip (2008-2009)](https://github.com/user-attachments/files/16982010/duellogs_dubina.zip)
-
-# YGO2 Decks
-Recovered decks from YGO2 clients.
-[YGO2 Decks.zip](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/12042995/YGO2.Decks.zip)
 
 # Hidden hotkeys (2006-10)
 * In CPU debug duel: you can give yourself any card you want by pressing Ctrl + Click on any card, then inputting the card ID in the window popup.
