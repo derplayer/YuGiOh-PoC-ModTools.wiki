@@ -1,4 +1,4 @@
-Total different to previous ones. Uses lib for simple binary tcp recv/send.
+Total different to previous YGO1/2 ones. They share nothing in common. Uses a (custom?) lib for simple binary tcp recv/send.
 Someone captured a few decrypted packages before they closed the server back then.
 
 [packets.txt](https://github.com/derplayer/YuGiOh-PoC-ModTools/files/11941826/packets.txt)
