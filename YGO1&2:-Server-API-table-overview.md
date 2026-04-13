@@ -1,6 +1,5 @@
 # Used Domains
-The endpoint server domain is not hardcoded in the executable, but stored in system.dat in encryped form. YGO1/2 come with a default system.dat configuration that points to "yugi-gate01" (master server?) or "yugi-gate02" (beta server?) set. It contains way more property fields like "Port" for example.
-
+Redirect example
 * 127.0.0.1 yugioh-online.net
 * 127.0.0.1 www.yugioh-online.net
 * 127.0.0.1 download.yugioh-online.net
