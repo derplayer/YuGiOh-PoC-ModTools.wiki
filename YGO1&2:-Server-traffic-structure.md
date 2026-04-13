@@ -15,7 +15,8 @@ The Yu-Gi-Oh 2 Online 2008 ver. has gigantic RTTI signature leaks, but also the 
 
 <pre>
 Default GATE address and port are set by system.dat. (encrypted). It is NOT hardcoded in the executable!
-YGO1/2 come with a default system.dat configuration that points to "yugi-gate01" (master server?) or "yugi-gate02" (beta server?) set.
+YGO1/2 comes with a default system.dat configuration.
+It points to "yugi-gate01" (master server?) or "yugi-gate02" (beta server?) set.
 It contains way more property fields like "GATEPORT" for example.
 The function of the gate is to foward the client to the real GAME server.
 The GATE server returns an IP and PORT message for it.
