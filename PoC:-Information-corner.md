@@ -1,3 +1,10 @@
+# kiemkhach Docs
+* [USER_GUIDE.md](https://github.com/kiemkhach/YugiohEditor/blob/master/USER_GUIDE.md) — illustrated end-user guide for creating/loading projects, editing resources and cards, building, and running the modified game.
+* [ARCHITECTURE.md](https://github.com/kiemkhach/YugiohEditor/blob/master/ARCHITECTURE.md) — application structure, responsibilities, and data flows.
+* [FILE_FORMATS.md](https://github.com/kiemkhach/YugiohEditor/blob/master/FILE_FORMATS.md) — container, LZSS, deck, card, text, and workspace formats.
+* [DEVELOPMENT.md](https://github.com/kiemkhach/YugiohEditor/blob/master/DEVELOPMENT.md) — development workflow, conventions, testing, and extension guides.
+* [JOEY_EXECUTABLE_ARCHITECTURE.md](https://github.com/kiemkhach/YugiohEditor/blob/master/JOEY_EXECUTABLE_ARCHITECTURE.md) — executable baseline, extended card-capacity runtime, patch points, and card-effect architecture.
+
 # Documentation of Folder Structure in data.dat/J ###
 
 * bust_up - Animation Engine Graphics (Joey)
