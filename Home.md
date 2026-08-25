@@ -5,8 +5,8 @@ This home page is mostly used by me as a note page for important information.
 This wiki focues on code/data structures. For content documentation of "YGO1/2/3" please go to the [CONTENT WIKI](https://github.com/derplayer/YuGiOh-DuelEvolution-OfflineMod/wiki)
 
 # Useful Power of Chaos Modding Resources
-* [The YGO-PoC-Toolset](https://github.com/bitemydusto/YGO-PoC-Toolset) (alternative to PoC-ModTools, allows Card Editing and has Modloader)
-* [kiemkhach's app for inspecting, editing, and rebuilding Power of Chaos: JTP files](https://github.com/kiemkhach/YugiohEditor)
+* [bitemydusto's YGO-PoC-Toolset](https://github.com/bitemydusto/YGO-PoC-Toolset) (alternative to PoC-ModTools, allows Card effect editing + Modloader)
+* [kiemkhach's tool for Power of Chaos: JTP files](https://github.com/kiemkhach/YugiohEditor) (allows to add more than 1115 cards to the exe)
 * [Kaiba Corporation Workstation with offline patch](https://archive.org/details/kaiba-corporation-workstation-yu-gi-oh-poc) (not implemented yet into ModTools)
 * [Kaiba Corporation Workstation tutorial (Changing Card Attack, Defense, Type, Values and Stars)](https://www.youtube.com/watch?v=3VejnnqkFDs)
 * [Power of Chaos modding tutorial series](https://www.youtube.com/playlist?list=PLFjKV3y-QNnW-YM5q28Waeok1PYb7z1qh)
