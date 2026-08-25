@@ -9,7 +9,7 @@ This wiki focues on code/data structures. For content documentation of "YGO1/2/3
 * [Kaiba Corporation Workstation with offline patch](https://archive.org/details/kaiba-corporation-workstation-yu-gi-oh-poc) (not implemented yet into ModTools)
 * [Kaiba Corporation Workstation tutorial (Changing Card Attack, Defense, Type, Values and Stars)](https://www.youtube.com/watch?v=3VejnnqkFDs)
 * [Power of Chaos modding tutorial series](https://www.youtube.com/playlist?list=PLFjKV3y-QNnW-YM5q28Waeok1PYb7z1qh)
-* [kiemkhach'S application for inspecting, editing, and rebuilding files used by Yu-Gi-Oh! Power of Chaos: JTP](https://github.com/kiemkhach/YugiohEditor)
+* [kiemkhach's app for inspecting, editing, and rebuilding Power of Chaos: JTP files](https://github.com/kiemkhach/YugiohEditor)
 # Open source libraries used in the games
 Power of Chaos v1 (Y/K/JTP) and v2 (Online) engine is in reality the public domain [yaneSDK engine](https://github.com/derplayer/OpenJoey) combined with a few smaller libraries (YGO only) like `libjpeg`, `libpng`, `zlib`, etc. The UI/SWF files seem to use the [SWF-File lib](https://metacpan.org/dist/SWF-File) (that was ported to C++) mixed together with yaneSDK UI functions. (Example: The debug menu is done in raw yaneSDK UI, but there are flash files for it, but they gave up on implementing it). The used graphic effects for example are basically a 1:1 copy and paste from yaneSDK v2 examples.
 
