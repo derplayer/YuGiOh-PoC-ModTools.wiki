@@ -3,7 +3,7 @@
 # Assets & Updates
 [Builds data](https://lostmediawiki.com/Yu-Gi-Oh_Online_(partially_found_defunct_online_game;_2004-2012))
 
-[Content data](https://github.com/derplayer/YuGiOh-DuelEvolution-OfflineMod/wiki/YGO:-Official-changelog-(v2))
+[Content data](https://github.com/derplayer/YuGiOh-DuelEvolution-OfflineMod/wiki/Official-changelog-(YGO2))
 
 # Profile/Duellogs data (archived by players)
 [duellogs_cyberponix.zip (2007-08)](https://github.com/user-attachments/files/16982027/duellogs_cyberponix.zip) - three profiles with some duellogs
